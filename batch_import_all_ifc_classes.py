@@ -29,11 +29,10 @@ for cls in classes:
     # === Step 1: Run Python script to fetch from bsDD ===
     print(f"📥 Fetching: {class_code}")
     try:
-    subprocess.run(["python", TTL_IMPORT_SCRIPT, "--uri", cls["uri"]], check=True)
+        subprocess.run(["python", TTL_IMPORT_SCRIPT, "--uri", cls["uri"]], check=True)
     except subprocess.CalledProcessError:
-    print(f"❌ Failed to import {class_code}")
-    continue
-
+        print(f"❌ Failed to import {class_code}")
+        continue
 
     # === Step 2: Upload to GraphDB ===
     print(f"📤 Uploading to GraphDB: {class_code}")
