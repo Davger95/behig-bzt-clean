@@ -1,0 +1,20 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:e19f4c26-5561-4a77-932a-31a2e29e9b9b a bsdd:Property ;
+    rdfs:label "SmokeControl"@en ;
+    bsdd:definition "Indicates if object prevents smoke passage"@en ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:hasUnit ex:e19f4c26-5561-4a77-432a-31a4e39e9b9b ;
+    bsdd:referenceCode "EN 1634-3" ;
+    bsdd:status "Draft" .
+
+ex:e29f4c26-5561-4a77-932a-31a2e39e9b9b a bsdd:Property ;
+    rdfs:label "FireResistance"@en ;
+    bsdd:definition "Fire rating per EN 13501-2"@en ;
+    bsdd:hasDataType "Text" ;
+    bsdd:hasUnit ex:e19f4c26-5561-4a77-932a-31a4e39e9b9b ;
+    bsdd:referenceCode "EN 13501-2" ;
+    bsdd:status "Draft" .
+

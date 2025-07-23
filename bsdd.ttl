@@ -1,0 +1,47 @@
+@prefix bsdd: <http://example.org/bsdd#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# === Property Definitions ===
+
+bsdd:Property a rdfs:Class ;
+  rdfs:label "bsDD Property"@en .
+
+bsdd:Classification a rdfs:Class ;
+  rdfs:label "bsDD Classification"@en .
+
+bsdd:hasDataType a rdf:Property ;
+  rdfs:label "has data type"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range xsd:string .
+
+bsdd:applicableTo a rdf:Property ;
+  rdfs:label "applicable to IFC class"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range rdfs:Class .
+
+bsdd:hasUnit a rdf:Property ;
+  rdfs:label "has unit"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range xsd:string .
+
+bsdd:code a rdf:Property ;
+  rdfs:label "property code"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range xsd:string .
+
+bsdd:status a rdf:Property ;
+  rdfs:label "status"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range xsd:string .
+
+bsdd:source a rdf:Property ;
+  rdfs:label "source"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range xsd:string .
+
+bsdd:isPropertyOf a rdf:Property ;
+  rdfs:label "is property of classification"@en ;
+  rdfs:domain bsdd:Property ;
+  rdfs:range bsdd:Classification .
