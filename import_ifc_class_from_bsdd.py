@@ -10,11 +10,12 @@ CLASS = Namespace("http://example.org/class/")
 
 
 def fetch_classification(class_code):
-    base_url = "https://api.bsdd.buildingsmart.org/api/Classification"
+    base_url = "https://api.bsdd.buildingsmart.org/api/Class"
     url = f"{base_url}/IFC4.3_ADD2/{class_code}" 
     response = requests.get(url)
     response.raise_for_status()
     return response.json()
+
 
 
 def fetch_properties(class_id):
