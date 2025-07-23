@@ -9,12 +9,19 @@ EX = Namespace("http://example.org/property/")
 CLASS = Namespace("http://example.org/class/")
 
 
-def fetch_classification(class_code):
-    base_url = "https://api.bsdd.buildingsmart.org/api/Class"
-    url = f"{base_url}/IFC4.3_ADD2/{class_code}" 
-    response = requests.get(url)
+def fetch_classification(class_uri):
+    api_url = "https://api.bsdd.buildingsmart.org/api/Class/v1"
+    params = {
+        "Uri": class_uri,
+        "IncludeClassProperties": True,
+        "IncludeChildClassReferences": False,
+        "IncludeClassRelations": False,
+        "IncludeReverseRelations": False
+    }
+    response = requests.get(api_url, params=params)
     response.raise_for_status()
     return response.json()
+
 
 
 
