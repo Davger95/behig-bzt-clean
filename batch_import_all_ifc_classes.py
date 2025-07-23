@@ -27,10 +27,10 @@ for cls in classes:
         continue
 
     # === Step 1: Run Python script to fetch from bsDD ===
-print(f"📥 Fetching: {class_code}")
-try:
+    print(f"📥 Fetching: {class_code}")
+    try:
     subprocess.run(["python", TTL_IMPORT_SCRIPT, "--uri", cls["uri"]], check=True)
-except subprocess.CalledProcessError:
+    except subprocess.CalledProcessError:
     print(f"❌ Failed to import {class_code}")
     continue
 
