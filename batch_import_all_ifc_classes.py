@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # === CONFIGURATION ===
-JSON_PATH = "bsdd_data/ifc_classes_minimal.json"
+JSON_PATH = "ifc_classes_minimal.json"
 TTL_OUTPUT_FOLDER = "ifc_ttl"
 GRAPHDB_ENDPOINT = "http://localhost:7200/repositories/propdict/statements"
 TTL_IMPORT_SCRIPT = "import_ifc_class_from_bsdd.py"
