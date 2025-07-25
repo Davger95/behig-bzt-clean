@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObjectDefinition> ;
+    bsdd:hasDataType "String" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObjectDefinition> ;
+    bsdd:hasDataType "String" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObjectDefinition> ;
+    bsdd:hasDataType "String" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcObjectDefinition> a bsdd:Class ;
+    rdfs:label "Object Definition"@en ;
+    bsdd:definition "An [[IfcObjectDefinition]] is the generalization of any semantically treated thing or process, either being a type or an occurrence. Object definitions can be named, using the inherited [[Name]] attribute, which should be a user recognizable label for the object occurrence. Further explanations to the object can be given using the inherited [[Description]] attribute. A context is a specific kind of object definition as it provides the project or library context in which object types and object occurrences are defined."@en .
+

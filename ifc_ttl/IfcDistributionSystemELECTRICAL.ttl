@@ -1,0 +1,456 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcceptanceDate a bsdd:Property ;
+    rdfs:label "Acceptance Date"@en ;
+    bsdd:definition "Date on which the element is accepted by the manager or administrator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AccidentResponse a bsdd:Property ;
+    rdfs:label "Accident Response"@en ;
+    bsdd:definition "Accident response chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssemblyInstruction a bsdd:Property ;
+    rdfs:label "Assembly Instruction"@en ;
+    bsdd:definition "Instructions to describe how the system / equipment / facility is assembled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> .
+
+ex:AssessmentCondition a bsdd:Property ;
+    rdfs:label "Assessment Condition"@en ;
+    bsdd:definition "The overall condition of a product based on an assessment of the contributions to the overall condition made by the various criteria considered. The meanings given to the values of assessed condition should be agreed and documented by local agreements. For instance, is overall condition measured on a scale of 1 - 10 or by assigning names such as Good, OK, Poor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentDate a bsdd:Property ;
+    rdfs:label "Assessment Date"@en ;
+    bsdd:definition "Date on which the overall condition is assessed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentDescription a bsdd:Property ;
+    rdfs:label "Assessment Description"@en ;
+    bsdd:definition "Qualitative description of the condition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentFrequency a bsdd:Property ;
+    rdfs:label "Assessment Frequency"@en ;
+    bsdd:definition "Indicates how often the equipment should be assessed, to have a clear estimation on its working state, based on which the maintenance staff can decide whether it requires maintenance or requires to be updated or replaced."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:AssessmentMethod a bsdd:Property ;
+    rdfs:label "Assessment Method"@en ;
+    bsdd:definition "External reference to assessment method or application used to perform the assessment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> .
+
+ex:AssessmentType a bsdd:Property ;
+    rdfs:label "Assessment Type"@en ;
+    bsdd:definition "[[Category]] of latest condition assessment report of the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetCriticality a bsdd:Property ;
+    rdfs:label "Asset Criticality"@en ;
+    bsdd:definition "Rating of the asset's criticality to the operation of the facility"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetFrailty a bsdd:Property ;
+    rdfs:label "Asset F Rail TY"@en ;
+    bsdd:definition "Rating of the asset's frailty to breakage or deterioration"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetPriority a bsdd:Property ;
+    rdfs:label "Asset Priority"@en ;
+    bsdd:definition "Combined criticality and frailty rating indicating the operational and maintenance priority of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedActivity a bsdd:Property ;
+    rdfs:label "Associated Activity"@en ;
+    bsdd:definition "An indication or link to any associated activity or process that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedLocation a bsdd:Property ;
+    rdfs:label "Associated Location"@en ;
+    bsdd:definition "An indication or link to any associated location or space that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedProduct a bsdd:Property ;
+    rdfs:label "Associated Product"@en ;
+    bsdd:definition "An indication or link to any associated product or material that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionDisposalLevel a bsdd:Property ;
+    rdfs:label "Condition Disposal Level"@en ;
+    bsdd:definition "Condition that will trigger a disposal process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Condition Maintenance Level"@en ;
+    bsdd:definition "Condition that will trigger maintenance"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionReplacementLevel a bsdd:Property ;
+    rdfs:label "Condition Re Placement Level"@en ;
+    bsdd:definition "Condition that will trigger a replacement process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionTargetPerformance a bsdd:Property ;
+    rdfs:label "Condition Target Performance"@en ;
+    bsdd:definition "Target condition of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:DesignLevel a bsdd:Property ;
+    rdfs:label "Design Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of design level employed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:DisposalLevel a bsdd:Property ;
+    rdfs:label "Disposal Level"@en ;
+    bsdd:definition "[[Performance]] level at which disposal takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:Diversity a bsdd:Property ;
+    rdfs:label "Diversity"@en ;
+    bsdd:definition "The ratio, expressed as a numerical; value or as a percentage, of the; simultaneous maximum demand of; a group of electrical appliances or; consumers within a specified period,; to the sum of their individual maximum; demands within the same; period. The group of electrical appliances is in this case connected to this circuit. Definition from IEC 60050, IEV 691-10-04;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:DownstreamConnections a bsdd:Property ;
+    rdfs:label "Downstream Connections"@en ;
+    bsdd:definition "Names of downstream connected equipment and spaces, if not otherwise represented"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationDisposalLevel a bsdd:Property ;
+    rdfs:label "Duration Disposal Level"@en ;
+    bsdd:definition "[[Duration]] interval at which disposal is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Duration Maintenance Level"@en ;
+    bsdd:definition "[[Duration]] interval at which maintenance is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationReplacementLevel a bsdd:Property ;
+    rdfs:label "Duration Re Placement Level"@en ;
+    bsdd:definition "[[Duration]] interval at which replacement is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationTargetPerformance a bsdd:Property ;
+    rdfs:label "Duration Target Performance"@en ;
+    bsdd:definition "Target time to failure of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ElectricalSystemCategory a bsdd:Property ;
+    rdfs:label "Electrical System Category"@en ;
+    bsdd:definition "Designates the voltage range of the circuit, according to IEC. [[HIGHVOLTAGE]] indicates >1000V AC or >1500V DV; [[LOWVOLTAGE]] indicates 50-1000V AC or 120-1500V DC; [[EXTRALOWVOLTAGE]] indicates <50V AC or <120V DC."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ElectricalSystemType a bsdd:Property ;
+    rdfs:label "Electrical System Type"@en ;
+    bsdd:definition "For certain purposes of electrical regulations, IEC 60364 defines types of system using type identifiers. Assignment of identifiers depends upon the relationship of the source, and of exposed conductive parts of the installation, to Ground (Earth).TN type system, a system having one or more points of the source of energy directly earthed, the exposed conductive parts of the installation being connected to that point by protective conductors,; TN C type system, a TN type system in which neutral and protective functions are combined in a single conductor throughout the system,; TN S type system, a TN type system having separate neutral and protective conductors throughout the system,; TN C S type system, a TN type system in which neutral and protective functions are combined in a single conductor in part of the system,; TT type system, a system having one point of the source of energy directly earthed, the exposed conductive parts of the installation being connected to earth electrodes electrically independent of the earth electrodes of the source,; IT type system, a system having no direct connection between live parts and Earth, the exposed conductive parts of the electrical installation being earthed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ElectrificationType a bsdd:Property ;
+    rdfs:label "Electrification Type"@en ;
+    bsdd:definition "Indicates the type of railway electrification."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:InUseConditions a bsdd:Property ;
+    rdfs:label "In Use Conditions"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the conditions in which components are operating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:IndoorEnvironment a bsdd:Property ;
+    rdfs:label "Indoor Environment"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the indoor environment (where appropriate)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:InstallationDate a bsdd:Property ;
+    rdfs:label "Installation Date"@en ;
+    bsdd:definition "Date on which the element is installed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:LastAssessmentReport a bsdd:Property ;
+    rdfs:label "Last Assessment Report"@en ;
+    bsdd:definition "Reference to latest condition (state of health) report."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:LongName a bsdd:Property ;
+    rdfs:label "Long Name"@en ;
+    bsdd:definition "Long name for the context as used for reference purposes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MaintenanceLevel a bsdd:Property ;
+    rdfs:label "Maintenance Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the level or degree of maintenance applied to dcomponents."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:MaximumAllowedVoltageDrop a bsdd:Property ;
+    rdfs:label "Maximum Allowed Voltage Drop"@en ;
+    bsdd:definition "The maximum voltage drop across the circuit that must not be exceeded.; There are two voltage drop limit settings that may be applied; one for sub-main circuits, and one in each Distribution Board or Consumer Unit for final circuits connected to that board. The settings should limit the overall voltage drop to the required level. Default settings of 1.5% for sub-main circuits and 2.5% for final circuits, giving an overall limit of 4% may be applied.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:MeanTimeToRepair a bsdd:Property ;
+    rdfs:label "Mean Time to Repair"@en ;
+    bsdd:definition "Mean time to repair."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:MitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Mitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Mitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Mitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the mitigation of likelihood and consequence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationPlanned a bsdd:Property ;
+    rdfs:label "Mitigation Planned"@en ;
+    bsdd:definition "The planned (agreed and irrevocable) mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationProposed a bsdd:Property ;
+    rdfs:label "Mitigation Proposed"@en ;
+    bsdd:definition "Any proposed, but not yet agreed and irrevocable, mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:MonitoringType a bsdd:Property ;
+    rdfs:label "Monitoring Type"@en ;
+    bsdd:definition "Monitoring strategy chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:NatureOfRisk a bsdd:Property ;
+    rdfs:label "Nature of Risk"@en ;
+    bsdd:definition "A description of the generic nature of the context or hazard that might be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:NetImpedance a bsdd:Property ;
+    rdfs:label "Net Impedance"@en ;
+    bsdd:definition "The maximum earth loop impedance upstream of a circuit (typically stated as the variable Zs). This value is for 55o C (130oF) Celsius usage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:NextAssessmentDate a bsdd:Property ;
+    rdfs:label "Next Assessment Date"@en ;
+    bsdd:definition "Date of next condition inspection"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:NominalVoltage a bsdd:Property ;
+    rdfs:label "Nominal Voltage"@en ;
+    bsdd:definition "The optimum voltage for the electrical appliance or system."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:NumberOfLiveConductors a bsdd:Property ;
+    rdfs:label "Number of Live Conductors"@en ;
+    bsdd:definition "Number of live conductors within this circuit. Either this property or the [[ConductorFunction]] property (if only one) may be asserted."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Integer" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:OutdoorEnvironment a bsdd:Property ;
+    rdfs:label "Outdoor Environment"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the outdoor environment (where appropriate)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:PerformanceMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Performance Maintenance Level"@en ;
+    bsdd:definition "[[Performance]] level at which maintenance takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:PowerSupplyMode a bsdd:Property ;
+    rdfs:label "Power Supply Mode"@en ;
+    bsdd:definition "[[Power]] supply mode of the equipment or system."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ProcessCapacity a bsdd:Property ;
+    rdfs:label "Process Capacity"@en ;
+    bsdd:definition "The number of units that can be processed in the time defined in [[ProcessPerformance]]"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Integer" .
+
+ex:ProcessItem a bsdd:Property ;
+    rdfs:label "Process Item"@en ;
+    bsdd:definition "The type of item (and its measurement method) being modelled within a process. This can be cargo, passengers or vehicles that pass through the system."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ProcessPerformance a bsdd:Property ;
+    rdfs:label "Process Performance"@en ;
+    bsdd:definition "Minimum time to accept or dispatch the entire item capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:PutIntoOperationDate a bsdd:Property ;
+    rdfs:label "Put Into Operation Date"@en ;
+    bsdd:definition "Date on which the element is put into operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:QualityOfComponents a bsdd:Property ;
+    rdfs:label "Quality of Components"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the quality of components used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:RatedFrequency a bsdd:Property ;
+    rdfs:label "Rated Frequency"@en ;
+    bsdd:definition "Frequency of the AC electric power supply when the device or system reaches its optimum operating condition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:RatedVoltageRange a bsdd:Property ;
+    rdfs:label "Rated Voltage Range"@en ;
+    bsdd:definition "2010, 3.3.10.5."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:RepairContent a bsdd:Property ;
+    rdfs:label "Repair Content"@en ;
+    bsdd:definition "Content of repair, reason and nature can be given, e.g. display faults, communication failure, display exchange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:RepairDate a bsdd:Property ;
+    rdfs:label "Repair Date"@en ;
+    bsdd:definition "Date on which the last repair is done on the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:ReplacementLevel a bsdd:Property ;
+    rdfs:label "Re Placement Level"@en ;
+    bsdd:definition "[[Performance]] level at which replacement takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:RiskAssessmentMethodology a bsdd:Property ;
+    rdfs:label "Risk Assessment Methodology"@en ;
+    bsdd:definition "An indication or link to the chosen risk assessment methodology, for example PAS1192-6 or a chosen ISO13100 annex."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskName a bsdd:Property ;
+    rdfs:label "Risk Name"@en ;
+    bsdd:definition "A locally unique identifier for the risk entry that can be used to track the development and mitigation of the risk throughout the project life cycle"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskType a bsdd:Property ;
+    rdfs:label "Risk Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:TargetPerformance a bsdd:Property ;
+    rdfs:label "Target Performance"@en ;
+    bsdd:definition "Target capacity or performance of the asset. Units of the performance value are specified through the propertyValue units attribute."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+ex:UnmitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the likelihood and consequence prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:UpstreamConnections a bsdd:Property ;
+    rdfs:label "Upstream Connections"@en ;
+    bsdd:definition "Names of upstream connected equipment and spaces, if not otherwise represented"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "String" .
+
+ex:WorkExecutionLevel a bsdd:Property ;
+    rdfs:label "Work Execution Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the quality of work executed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> ;
+    bsdd:hasDataType "Real" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemELECTRICAL> a bsdd:Class ;
+    rdfs:label "Electrical"@en ;
+    bsdd:definition "A circuit for delivering electrical power."@en .
+

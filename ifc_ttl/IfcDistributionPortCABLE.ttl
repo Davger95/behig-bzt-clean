@@ -1,0 +1,444 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ApparentPower a bsdd:Property ;
+    rdfs:label "Apparent Power"@en ;
+    bsdd:definition "Apparent power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:AssociatedActivity a bsdd:Property ;
+    rdfs:label "Associated Activity"@en ;
+    bsdd:definition "An indication or link to any associated activity or process that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedLocation a bsdd:Property ;
+    rdfs:label "Associated Location"@en ;
+    bsdd:definition "An indication or link to any associated location or space that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedProduct a bsdd:Property ;
+    rdfs:label "Associated Product"@en ;
+    bsdd:definition "An indication or link to any associated product or material that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ColourCode a bsdd:Property ;
+    rdfs:label "Colour Code"@en ;
+    bsdd:definition "[[Name]] of a colour for identifying the connector, if applicable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:CommunicationStandard a bsdd:Property ;
+    rdfs:label "Communication Standard"@en ;
+    bsdd:definition "Indicates the communication standard supported by the physical wired communication port."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ConductorFunction a bsdd:Property ;
+    rdfs:label "Conductor Function"@en ;
+    bsdd:definition "Indicates function of the conductors to which the load is connected. Where L1, L2 and L3 represent the phase lines according to IEC 60446 notation (sometimes phase lines may be referenced by color Red, Blue, Yellow or by number 1, 2, 3 etc). Protective Earth is sometimes also known as CPC or common protective conductor. Note that for an electrical device, a set of line conductor functions may be applied."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ConnectionGender a bsdd:Property ;
+    rdfs:label "Connection Gender"@en ;
+    bsdd:definition "The physical connection gender."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ConnectionSubtype a bsdd:Property ;
+    rdfs:label "Connection Subtype"@en ;
+    bsdd:definition "The physical port connection subtype that further qualifies the [[ConnectionType]].A, B, C, D, E, F, EF, G, H, I, J, K, L, M;Mini3P, Mini4P, Mini5P, Mini6P, Mini7P, Mini8P, Mini9P;DA15, DB25, DC37, DD50, DE9, DE15;RC5720;A, B, C;IEEE802.11g, IEEE802.11n;4P4C, 6P2C, 8P8C;E-11, E-12, E-14, E-17, E-26, E-27, E-39, E-40;TS_Mini, TS_SubMini, TRS_Mini, TRS_SubMini"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:Current a bsdd:Property ;
+    rdfs:label "Current"@en ;
+    bsdd:definition "The actual current and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:CurrentContent3rdHarmonic a bsdd:Property ;
+    rdfs:label "Current Content 3Rd Harmonic"@en ;
+    bsdd:definition "The ratio between the third harmonic current and the phase current."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:CurrentHistory a bsdd:Property ;
+    rdfs:label "Current History"@en ;
+    bsdd:definition "Log of electrical current."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:DataReceived a bsdd:Property ;
+    rdfs:label "Data Received"@en ;
+    bsdd:definition "For data ports, captures log of data received. The [[LIST]] at IfcTimeSeriesValue.Values may split out data according to [[Pset_DistributionPortTypeCable]].[[Protocols]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:DataTransmitted a bsdd:Property ;
+    rdfs:label "Data Transmitted"@en ;
+    bsdd:definition "For data ports, captures log of data transmitted. The [[LIST]] at IfcTimeSeriesValue.Values may split out data according to [[Pset_DistributionPortTypeCable]].[[Protocols]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ElectricalConnectionType a bsdd:Property ;
+    rdfs:label "Electrical Connection Type"@en ;
+    bsdd:definition "AC plug;DC plug;bare wire"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ElevationalFlatness a bsdd:Property ;
+    rdfs:label "Elevational Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the elevational surface in ZX, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:FlowDirection a bsdd:Property ;
+    rdfs:label "Flow Direction"@en ;
+    bsdd:definition "Enumeration that identifies if this port is a Sink (inlet), a Source (outlet) or both a SinkAndSource."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:GrossSurfaceArea a bsdd:Property ;
+    rdfs:label "Gross Surface Area"@en ;
+    bsdd:definition "Total gross area of the object, normally generated as perimeter * length + 2 * cross section area. It is the sum of [[OuterSurfaceArea]] + (2 x [[CrossSectionArea]]) and shall only be given, if the [[OuterSurfaceArea]] and [[CrossSectionArea]] cannot be established separately."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:GrossVolume a bsdd:Property ;
+    rdfs:label "Gross Volume"@en ;
+    bsdd:definition "Total gross volume of the object. Openings, recesses, enclosed objects and projections are not taken into account."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:HasConnector a bsdd:Property ;
+    rdfs:label "Has Connector"@en ;
+    bsdd:definition "Indicate whether the wire pair end point is terminated with a connector or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:HorizontalFlatness a bsdd:Property ;
+    rdfs:label "Horizontal Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the horizontal surface in XY, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalOrthogonality a bsdd:Property ;
+    rdfs:label "Horizontal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in X, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalStraightness a bsdd:Property ;
+    rdfs:label "Horizontal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in X, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalTolerance a bsdd:Property ;
+    rdfs:label "Horizontal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in X, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalUncertainty a bsdd:Property ;
+    rdfs:label "Horizontal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in X, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:IsWelded a bsdd:Property ;
+    rdfs:label "Is Welded"@en ;
+    bsdd:definition "Indicates whether the wire pair end point is joined to another wire pair end point by means of a welded junction."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:LinearUncertainty a bsdd:Property ;
+    rdfs:label "Linear Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the overall shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:MaximumTransferRate a bsdd:Property ;
+    rdfs:label "Maximum Transfer Rate"@en ;
+    bsdd:definition "Indicates the transmission rate in bit/s over the wired port."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Integer" .
+
+ex:MitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Mitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Mitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Mitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the mitigation of likelihood and consequence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationPlanned a bsdd:Property ;
+    rdfs:label "Mitigation Planned"@en ;
+    bsdd:definition "The planned (agreed and irrevocable) mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationProposed a bsdd:Property ;
+    rdfs:label "Mitigation Proposed"@en ;
+    bsdd:definition "Any proposed, but not yet agreed and irrevocable, mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:NatureOfRisk a bsdd:Property ;
+    rdfs:label "Nature of Risk"@en ;
+    bsdd:definition "A description of the generic nature of the context or hazard that might be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:NetSurfaceArea a bsdd:Property ;
+    rdfs:label "Net Surface Area"@en ;
+    bsdd:definition "Net surface area of the object, normally generated as perimeter * length + 2 * cross section area taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:NetVolume a bsdd:Property ;
+    rdfs:label "Net Volume"@en ;
+    bsdd:definition "Total net volume of the object, taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:OrthogonalOrthogonality a bsdd:Property ;
+    rdfs:label "Orthogonal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in Y, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalStraightness a bsdd:Property ;
+    rdfs:label "Orthogonal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in Y, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalTolerance a bsdd:Property ;
+    rdfs:label "Orthogonal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in Y, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalUncertainty a bsdd:Property ;
+    rdfs:label "Orthogonal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the horizontal shape and position in Y, if different to the horizontal uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallOrthogonality a bsdd:Property ;
+    rdfs:label "Overall Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the intended shape and orientation in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallStraightness a bsdd:Property ;
+    rdfs:label "Overall Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the intended shape."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallTolerance a bsdd:Property ;
+    rdfs:label "Overall Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:PlanarFlatness a bsdd:Property ;
+    rdfs:label "Planar Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:PortNumber a bsdd:Property ;
+    rdfs:label "Port Number"@en ;
+    bsdd:definition "The port index for logically ordering the port within the containing element or element type."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Integer" .
+
+ex:Power a bsdd:Property ;
+    rdfs:label "Power"@en ;
+    bsdd:definition "The actual power and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:PowerFactorHistory a bsdd:Property ;
+    rdfs:label "Power Factor History"@en ;
+    bsdd:definition "[[Power]] factor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:Protocols a bsdd:Property ;
+    rdfs:label "Protocols"@en ;
+    bsdd:definition "For data ports, identifies the protocols used as defined by the Open [[System]] Interconnection (OSI) Basic Reference Model (ISO 7498).1. Physical; 2. DataLink; 3. Network; 4. Transport; 5. Session; 6. Presentation; 7. [[Application]].IP,TCP,HTTP"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ReactivePower a bsdd:Property ;
+    rdfs:label "Reactive Power"@en ;
+    bsdd:definition "Reactive power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:RealPower a bsdd:Property ;
+    rdfs:label "Real Power"@en ;
+    bsdd:definition "Real power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+ex:RiskAssessmentMethodology a bsdd:Property ;
+    rdfs:label "Risk Assessment Methodology"@en ;
+    bsdd:definition "An indication or link to the chosen risk assessment methodology, for example PAS1192-6 or a chosen ISO13100 annex."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskName a bsdd:Property ;
+    rdfs:label "Risk Name"@en ;
+    bsdd:definition "A locally unique identifier for the risk entry that can be used to track the development and mitigation of the risk throughout the project life cycle"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskType a bsdd:Property ;
+    rdfs:label "Risk Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:SideFlatness a bsdd:Property ;
+    rdfs:label "Side Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the side surface in YZ, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:SurfaceGenusAfterFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus After Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items after applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:SurfaceGenusBeforeFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus Before Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items before applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:SystemType a bsdd:Property ;
+    rdfs:label "System Type"@en ;
+    bsdd:definition "Enumeration that identifies the system type. If a system type is defined, the port may only be connected to other ports having the same system type."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ToleranceBasis a bsdd:Property ;
+    rdfs:label "Tolerance Basis"@en ;
+    bsdd:definition "Indication of the basis of the tolerance requirement"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:ToleranceDescription a bsdd:Property ;
+    rdfs:label "Tolerance Description"@en ;
+    bsdd:definition "General description of the tolerance associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:UncertaintyBasis a bsdd:Property ;
+    rdfs:label "Uncertainty Basis"@en ;
+    bsdd:definition "Indication of the basis of the uncertainty"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:UncertaintyDescription a bsdd:Property ;
+    rdfs:label "Uncertainty Description"@en ;
+    bsdd:definition "General description of the uncertainty associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the likelihood and consequence prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "String" .
+
+ex:VerticalOrthogonality a bsdd:Property ;
+    rdfs:label "Vertical Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the vertical shape and orientation in Z, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalStraightness a bsdd:Property ;
+    rdfs:label "Vertical Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the vertical shape in Z, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalTolerance a bsdd:Property ;
+    rdfs:label "Vertical Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the vertical shape and position in Z, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalUncertainty a bsdd:Property ;
+    rdfs:label "Vertical Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in Z, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:Voltage a bsdd:Property ;
+    rdfs:label "Voltage"@en ;
+    bsdd:definition "The actual voltage and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> ;
+    bsdd:hasDataType "Real" .
+
+ex:VoltageHistory a bsdd:Property ;
+    rdfs:label "Voltage History"@en ;
+    bsdd:definition "Log of electrical voltage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionPortCABLE> a bsdd:Class ;
+    rdfs:label "Cable"@en ;
+    bsdd:definition "Connection to cable segment or fitting for distribution of electricity."@en .
+

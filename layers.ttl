@@ -1,0 +1,22 @@
+@prefix ex: <http://example.org/propdict#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Layer class
+ex:CatalogueLayer a rdfs:Class ;
+    rdfs:label "Catalogue Layer" ;
+    rdfs:comment "Defines the governance level of a class definition (harmonised, domain, organisational)." .
+
+# National harmonised standard content
+ex:Harmonised a ex:CatalogueLayer ;
+    rdfs:label "Harmonised" ;
+    rdfs:comment "Standardised and approved conent." .
+
+#Domain-specific convention content
+ex:Domain a ex:CatalogueLayer ;
+    rdfs:label "Domain-specific" ;
+    rdfs:comment "Content based on industry best practices and common use." .
+
+# Organisation-specific content
+ex:Organisational a ex:CatalogueLayer ;
+    rdfs:label "Organisation-specific" ;
+    rdfs:comment "Content defined and required by an individual organisation." .

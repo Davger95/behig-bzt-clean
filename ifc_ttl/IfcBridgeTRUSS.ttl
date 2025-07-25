@@ -1,0 +1,1128 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AgreementDate a bsdd:Property ;
+    rdfs:label "Agreement Date"@en ;
+    bsdd:definition "The date on which the version of the agreement became applicable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AgreementType a bsdd:Property ;
+    rdfs:label "Agreement Type"@en ;
+    bsdd:definition "Identifies the predefined types of property agreement from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AgreementVersion a bsdd:Property ;
+    rdfs:label "Agreement Version"@en ;
+    bsdd:definition "The version number of the agreement that is identified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AirConditioning a bsdd:Property ;
+    rdfs:label "Air Conditioning"@en ;
+    bsdd:definition "Indication whether this space requires air conditioning provided (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:AirConditioningCentral a bsdd:Property ;
+    rdfs:label "Air Conditioning Central"@en ;
+    bsdd:definition "Indication whether the space requires a central air conditioning provided (TRUE) or not (FALSE).; It should only be given, if the property '[[AirConditioning]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:AirExchangeRate a bsdd:Property ;
+    rdfs:label "Air Exchange Rate"@en ;
+    bsdd:definition "Loads from the air exchange rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:AirExchangeRateTimeHistory a bsdd:Property ;
+    rdfs:label "Air Exchange Rate Time History"@en ;
+    bsdd:definition "Loads from the air exchange rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:AirFlowSensible a bsdd:Property ;
+    rdfs:label "Air Flow Sensible"@en ;
+    bsdd:definition "The air flowrate required to satisfy the sensible peak loads."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:AirHandlingName a bsdd:Property ;
+    rdfs:label "Air Handling Name"@en ;
+    bsdd:definition "The name of the air side system.IfcRelServicesBuildings should be used to reference the correct AirHandlingSystem ([[IfcSystem]])"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AirPressurization a bsdd:Property ;
+    rdfs:label "Air Pressurization"@en ;
+    bsdd:definition "Indication whether the space is required to have pressurized air (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:AirSideSystemDistributionType a bsdd:Property ;
+    rdfs:label "Air Side System Distribution Type"@en ;
+    bsdd:definition "This enumeration defines the basic types of air side systems (e.g., SingleDuct, DualDuct, Multizone, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AirSideSystemType a bsdd:Property ;
+    rdfs:label "Air Side System Type"@en ;
+    bsdd:definition "This enumeration specifies the basic types of possible air side systems (e.g., Constant [[Volume]], Variable [[Volume]], etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ApplianceDiversity a bsdd:Property ;
+    rdfs:label "Appliance Diversity"@en ;
+    bsdd:definition "[[Diversity]] of appliance load."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:AppliancePercentLoadToRadiant a bsdd:Property ;
+    rdfs:label "Appliance Percent Load to Radiant"@en ;
+    bsdd:definition "Percent of sensible load to radiant heat."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:AreaPerOccupant a bsdd:Property ;
+    rdfs:label "Area Per Occupant"@en ;
+    bsdd:definition "Design occupancy loading for this type of usage assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:ArtificialLighting a bsdd:Property ;
+    rdfs:label "Artificial Light Ing"@en ;
+    bsdd:definition "Indication whether this space requires artificial lighting (as natural lighting would be not sufficient). (TRUE) indicates yes (FALSE) otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:AssociatedActivity a bsdd:Property ;
+    rdfs:label "Associated Activity"@en ;
+    bsdd:definition "An indication or link to any associated activity or process that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedLocation a bsdd:Property ;
+    rdfs:label "Associated Location"@en ;
+    bsdd:definition "An indication or link to any associated location or space that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedProduct a bsdd:Property ;
+    rdfs:label "Associated Product"@en ;
+    bsdd:definition "An indication or link to any associated product or material that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:BoundaryAreaHeatLoss a bsdd:Property ;
+    rdfs:label "Boundary Area Heat Loss"@en ;
+    bsdd:definition "[[Heat]] loss per unit area for the boundary object. This is a design input value for use in the absence of calculated load data."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:CeilingCovering a bsdd:Property ;
+    rdfs:label "Ceiling Covering"@en ;
+    bsdd:definition "Label to indicate the material or finish of the space ceiling. The label is used for room book information and often displayed in room stamp.The material information is provided in absence of an [[IfcCovering]] (type=[[CEILING]]) object with own shape representation and material assignment. In case of inconsistency the material assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:CeilingCoveringThickness a bsdd:Property ;
+    rdfs:label "Ceiling Covering Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the material layer(s) for the space ceiling.The thickness information is provided in absence of an [[IfcCovering]] (type=[[CEILING]]) object with own shape representation. In cases of inconsistency between the geometric parameters of an assigned [[IfcCovering]] and this attached property, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:CeilingRAPlenum a bsdd:Property ;
+    rdfs:label "Ceiling Raplenum"@en ;
+    bsdd:definition "Ceiling plenum used for return air or not. TRUE = Yes, FALSE = No."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:CommencementDate a bsdd:Property ;
+    rdfs:label "Commencement Date"@en ;
+    bsdd:definition "Date on which the agreement commences."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:CompositionType a bsdd:Property ;
+    rdfs:label "Composition Type"@en ;
+    bsdd:definition "Denotes, whether the predefined spatial structure element represents itself, or an aggregate (complex) or a part (part). The interpretation is given separately for each subtype of spatial structure element. If no [[CompositionType]] is asserted, the default value ''[[ELEMENT]]'' applies."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ConcealedCeiling a bsdd:Property ;
+    rdfs:label "Concealed Ceiling"@en ;
+    bsdd:definition "Indication whether this space is designed to have a concealed flooring space (TRUE) or not (FALSE). A concealed ceiling space is normally meant to be the space between a slab and a ceiling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:ConcealedCeilingOffset a bsdd:Property ;
+    rdfs:label "Concealed Ceiling Off Set"@en ;
+    bsdd:definition "Distance between the upper floor slab and the suspended ceiling, often used for distribution systems. Often referred to as plenum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:ConcealedFlooring a bsdd:Property ;
+    rdfs:label "Concealed Flooring"@en ;
+    bsdd:definition "Indication whether this space is designed to have a concealed flooring space (TRUE) or not (FALSE). A concealed flooring space is normally meant to be the space beneath a raised floor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:ConcealedFlooringOffset a bsdd:Property ;
+    rdfs:label "Concealed Flooring Off Set"@en ;
+    bsdd:definition "Distance between the floor slab and the floor covering, often used for cables and other installations. Often referred to as raised flooring."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:ConditionCommencement a bsdd:Property ;
+    rdfs:label "Condition Commencement"@en ;
+    bsdd:definition "Condition of property provided on commencement of the agreement e.g. cold shell, warm lit shell, broom clean, turn-key."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionTermination a bsdd:Property ;
+    rdfs:label "Condition Termination"@en ;
+    bsdd:definition "Condition of property required on termination of the agreement e.g. cold shell, warm lit shell, broom clean, turn-key."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:CoolingAirFlowRate a bsdd:Property ;
+    rdfs:label "Cooling Air Flow Rate"@en ;
+    bsdd:definition "Cooling air flow rate in the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:CoolingDesignAirFlow a bsdd:Property ;
+    rdfs:label "Cooling Design Air Flow"@en ;
+    bsdd:definition "The air flowrate required during the peak cooling conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:CoolingDryBulb a bsdd:Property ;
+    rdfs:label "Cooling Dry Bulb"@en ;
+    bsdd:definition "Dry bulb temperature, usually for for cooling design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:CoolingRelativeHumidity a bsdd:Property ;
+    rdfs:label "Cooling Relative Humidity"@en ;
+    bsdd:definition "Inside relative humidity for cooling design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:CoolingTemperatureDelta a bsdd:Property ;
+    rdfs:label "Cooling Temperature Delta"@en ;
+    bsdd:definition "Cooling temperature difference for calculating space air flow rates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:DesignAirFlow a bsdd:Property ;
+    rdfs:label "Design Air Flow"@en ;
+    bsdd:definition "Design air flow rate for the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:DiscontinuedHeating a bsdd:Property ;
+    rdfs:label "Discontinued Heating"@en ;
+    bsdd:definition "Indication whether discontinued heating is required/desirable from user/designer view point. (TRUE) if yes, (FALSE) otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:DryBulbTemperature a bsdd:Property ;
+    rdfs:label "Dry Bulb Temperature"@en ;
+    bsdd:definition "Dry bulb temperature of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:DryBulbTemperatureHistory a bsdd:Property ;
+    rdfs:label "Dry Bulb Temperature History"@en ;
+    bsdd:definition "Loads from the dry bulb temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:Duration a bsdd:Property ;
+    rdfs:label "Duration"@en ;
+    bsdd:definition "[[Duration]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ElementType a bsdd:Property ;
+    rdfs:label "Element Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute 'PredefinedType' is set to [[USERDEFINED]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ElevationalFlatness a bsdd:Property ;
+    rdfs:label "Elevational Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the elevational surface in ZX, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:EnergyGainSensible a bsdd:Property ;
+    rdfs:label "Energy Gain Sensible"@en ;
+    bsdd:definition "The sum of total energy gains for the spaces served by the system during the peak cooling conditions, plus any system-level sensible energy gains."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:EnergyGainTotal a bsdd:Property ;
+    rdfs:label "Energy Gain Total"@en ;
+    bsdd:definition "The total amount of energy gains for the spaces served by the system during the peak cooling conditions, plus any system-level total energy gains."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:EnergyLoss a bsdd:Property ;
+    rdfs:label "Energy Loss"@en ;
+    bsdd:definition "The sum of energy losses for the spaces served by the system during the peak heating conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:EquipmentSensible a bsdd:Property ;
+    rdfs:label "Equipment Sensible"@en ;
+    bsdd:definition "[[Heat]] gains and losses from equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:EquipmentSensibleHistory a bsdd:Property ;
+    rdfs:label "Equipment Sensible History"@en ;
+    bsdd:definition "[[Heat]] gains and losses from equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:ExhaustAir a bsdd:Property ;
+    rdfs:label "Exhaust Air"@en ;
+    bsdd:definition "Loads from exhaust air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:ExhaustAirFlowRate a bsdd:Property ;
+    rdfs:label "Exhaust Air Flow Rate"@en ;
+    bsdd:definition "Design exhaust air flow rate for the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:ExhaustAirHistory a bsdd:Property ;
+    rdfs:label "Exhaust Air History"@en ;
+    bsdd:definition "Loads from exhaust air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:FanPower a bsdd:Property ;
+    rdfs:label "Fan Power"@en ;
+    bsdd:definition "Fan motor loads contributing to the cooling load."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:FireExit a bsdd:Property ;
+    rdfs:label "Fire Exit"@en ;
+    bsdd:definition "Indication whether this object is designed to serve as an exit in the case of fire (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:FireRiskFactor a bsdd:Property ;
+    rdfs:label "Fire Risk Factor"@en ;
+    bsdd:definition "Fire Risk factor assigned to the space according to local building regulations. It defines the fire risk of the space at several levels of fire hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:FlammableStorage a bsdd:Property ;
+    rdfs:label "Flammable Storage"@en ;
+    bsdd:definition "Indication whether the space is intended to serve as a storage of flammable material (which is regarded as such by the presiding building code. (TRUE) indicates yes, (FALSE) otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:FloorCovering a bsdd:Property ;
+    rdfs:label "Floor Covering"@en ;
+    bsdd:definition "Label to indicate the material or finish of the space flooring. The label is used for room book information and often displayed in room stamp.The material information is provided in absence of an [[IfcCovering]] (type=FLOORING) object with own shape representation and material assignment. In case of inconsistency the material assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:FloorCoveringThickness a bsdd:Property ;
+    rdfs:label "Floor Covering Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the material layer(s) for the space flooring.The thickness information is provided in absence of an [[IfcCovering]] (type=FLOORING) object with own shape representation. In cases of inconsistency between the geometric parameters of an assigned [[IfcCovering]] and this attached property, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:GrossPlannedArea a bsdd:Property ;
+    rdfs:label "Gross Planned Area"@en ;
+    bsdd:definition "Total planned gross area of the spatial structure element. Used for programming the spatial structure element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:GrossSurfaceArea a bsdd:Property ;
+    rdfs:label "Gross Surface Area"@en ;
+    bsdd:definition "Total gross area of the object, normally generated as perimeter * length + 2 * cross section area. It is the sum of [[OuterSurfaceArea]] + (2 x [[CrossSectionArea]]) and shall only be given, if the [[OuterSurfaceArea]] and [[CrossSectionArea]] cannot be established separately."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:GrossVolume a bsdd:Property ;
+    rdfs:label "Gross Volume"@en ;
+    bsdd:definition "Total gross volume of the object. Openings, recesses, enclosed objects and projections are not taken into account."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HandicapAccessible a bsdd:Property ;
+    rdfs:label "Handicap Accessible"@en ;
+    bsdd:definition "Indication that this object is designed to be accessible by the handicapped. Set to (TRUE) if this object is rated as handicap accessible according to the local building codes, otherwise (FALSE). It is giving according to the requirements of the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:HeatingAirFlowRate a bsdd:Property ;
+    rdfs:label "Heating Air Flow Rate"@en ;
+    bsdd:definition "Heating air flow rate in the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:HeatingDesignAirFlow a bsdd:Property ;
+    rdfs:label "Heating Design Air Flow"@en ;
+    bsdd:definition "The air flowrate required during the peak heating conditions, but could also be determined by minimum ventilation requirement or minimum air change requirements."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HeatingDryBulb a bsdd:Property ;
+    rdfs:label "Heating Dry Bulb"@en ;
+    bsdd:definition "Dry bulb temperature for heating design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HeatingRelativeHumidity a bsdd:Property ;
+    rdfs:label "Heating Relative Humidity"@en ;
+    bsdd:definition "Inside relative humidity for heating design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HeatingTemperatureDelta a bsdd:Property ;
+    rdfs:label "Heating Temperature Delta"@en ;
+    bsdd:definition "Heating temperature difference for calculating space air flow rates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalFlatness a bsdd:Property ;
+    rdfs:label "Horizontal Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the horizontal surface in XY, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalOrthogonality a bsdd:Property ;
+    rdfs:label "Horizontal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in X, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalStraightness a bsdd:Property ;
+    rdfs:label "Horizontal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in X, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalTolerance a bsdd:Property ;
+    rdfs:label "Horizontal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in X, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HorizontalUncertainty a bsdd:Property ;
+    rdfs:label "Horizontal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in X, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HumidityMax a bsdd:Property ;
+    rdfs:label "Humidity Max"@en ;
+    bsdd:definition "Maximal permitted humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HumidityMin a bsdd:Property ;
+    rdfs:label "Humidity Min"@en ;
+    bsdd:definition "Minimal permitted humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HumiditySetPoint a bsdd:Property ;
+    rdfs:label "Humidity Set Point"@en ;
+    bsdd:definition "Humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period. Provide this property, if no humidity range (Min-Max) is available."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HumiditySummer a bsdd:Property ;
+    rdfs:label "Humidity Summer"@en ;
+    bsdd:definition "Humidity of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:HumidityWinter a bsdd:Property ;
+    rdfs:label "Humidity Winter"@en ;
+    bsdd:definition "Humidity of the space or zone for the cold (winter) period that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:Illuminance a bsdd:Property ;
+    rdfs:label "Illuminance"@en ;
+    bsdd:definition "Required average illuminance value for this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:InfiltrationDiversitySummer a bsdd:Property ;
+    rdfs:label "Infiltration Diversity Summer"@en ;
+    bsdd:definition "[[Diversity]] factor for Summer infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:InfiltrationDiversityWinter a bsdd:Property ;
+    rdfs:label "Infiltration Diversity Winter"@en ;
+    bsdd:definition "[[Diversity]] factor for Winter infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:InfiltrationSensible a bsdd:Property ;
+    rdfs:label "Infiltration Sensible"@en ;
+    bsdd:definition "[[Heat]] gains and losses from infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:InfiltrationSensibleHistory a bsdd:Property ;
+    rdfs:label "Infiltration Sensible History"@en ;
+    bsdd:definition "[[Heat]] gains and losses from infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:IsExternal a bsdd:Property ;
+    rdfs:label "Is External"@en ;
+    bsdd:definition "Indication whether the element is designed for use in the exterior (TRUE) or not (FALSE). If (TRUE) it is an external element and faces the outside of the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:IsOutlookDesirable a bsdd:Property ;
+    rdfs:label "Is Outlook Desirable"@en ;
+    bsdd:definition "An indication of whether the outlook is desirable (set TRUE) or not (set FALSE)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:Lighting a bsdd:Property ;
+    rdfs:label "Light Ing"@en ;
+    bsdd:definition "[[Lighting]] loads."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LightingDiversity a bsdd:Property ;
+    rdfs:label "Light Ing Diversity"@en ;
+    bsdd:definition "[[Lighting]] diversity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LightingHistory a bsdd:Property ;
+    rdfs:label "Light Ing History"@en ;
+    bsdd:definition "[[Lighting]] loads."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:LightingLoadIntensity a bsdd:Property ;
+    rdfs:label "Light Ing Load Intensity"@en ;
+    bsdd:definition "Average lighting load intensity in the space per unit area (PowerMeasure/IfcAreaMeasure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LightingPercentLoadToReturnAir a bsdd:Property ;
+    rdfs:label "Light Ing Percent Load to Return Air"@en ;
+    bsdd:definition "Percent of lighting load to the return air plenum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LinearUncertainty a bsdd:Property ;
+    rdfs:label "Linear Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the overall shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LoadSafetyFactor a bsdd:Property ;
+    rdfs:label "Load Safety Factor"@en ;
+    bsdd:definition "[[Load]] safety factor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:LongName a bsdd:Property ;
+    rdfs:label "Long Name"@en ;
+    bsdd:definition "Long name for the context as used for reference purposes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MechanicalVentilation a bsdd:Property ;
+    rdfs:label "Mechanical Ventilation"@en ;
+    bsdd:definition "Indication whether the space is required to have mechanical ventilation (TRUE), or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:MechanicalVentilationRate a bsdd:Property ;
+    rdfs:label "Mechanical Ventilation Rate"@en ;
+    bsdd:definition "Indication of the requirement of a particular mechanical air ventilation rate, given in air changes per hour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:MinimumHeadroom a bsdd:Property ;
+    rdfs:label "Minimum Headroom"@en ;
+    bsdd:definition "[[Headroom]] required for the activity assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:MitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Mitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Mitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Mitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the mitigation of likelihood and consequence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationPlanned a bsdd:Property ;
+    rdfs:label "Mitigation Planned"@en ;
+    bsdd:definition "The planned (agreed and irrevocable) mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationProposed a bsdd:Property ;
+    rdfs:label "Mitigation Proposed"@en ;
+    bsdd:definition "Any proposed, but not yet agreed and irrevocable, mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:Molding a bsdd:Property ;
+    rdfs:label "Molding"@en ;
+    bsdd:definition "Label to indicate the material or construction of the molding around the space ceiling. The label is used for room book information.The material information is provided in absence of an [[IfcCovering]] (type=MOLDING) object with own shape representation and material assignment. In case of inconsistency the material assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:MoldingHeight a bsdd:Property ;
+    rdfs:label "Molding Height"@en ;
+    bsdd:definition "[[Height]] of the molding.The height information is provided in absence of an [[IfcCovering]] (type=MOLDING) object with own shape representation and material assignment. In case of inconsistency the height assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:NaturalVentilation a bsdd:Property ;
+    rdfs:label "Natural Ventilation"@en ;
+    bsdd:definition "Indication whether the space is required to have natural ventilation (TRUE), or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:NaturalVentilationRate a bsdd:Property ;
+    rdfs:label "Natural Ventilation Rate"@en ;
+    bsdd:definition "Indication of the requirement of a particular natural air ventilation rate, given in air changes per hour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:NatureOfRisk a bsdd:Property ;
+    rdfs:label "Nature of Risk"@en ;
+    bsdd:definition "A description of the generic nature of the context or hazard that might be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:NetPlannedArea a bsdd:Property ;
+    rdfs:label "Net Planned Area"@en ;
+    bsdd:definition "Total planned net area of the object. Used for programming the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:NetSurfaceArea a bsdd:Property ;
+    rdfs:label "Net Surface Area"@en ;
+    bsdd:definition "Net surface area of the object, normally generated as perimeter * length + 2 * cross section area taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:NetVolume a bsdd:Property ;
+    rdfs:label "Net Volume"@en ;
+    bsdd:definition "Total net volume of the object, taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:OccupancyDiversity a bsdd:Property ;
+    rdfs:label "Occupancy Diversity"@en ;
+    bsdd:definition "[[Diversity]] factor that may be applied to the number of people in the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OccupancyNumber a bsdd:Property ;
+    rdfs:label "Occupancy Number"@en ;
+    bsdd:definition "Number of people required for the activity assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Integer" .
+
+ex:OccupancyNumberPeak a bsdd:Property ;
+    rdfs:label "Occupancy Number Peak"@en ;
+    bsdd:definition "Maximal number of people required for the activity assigned to this space in peak time."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Integer" .
+
+ex:OccupancyTimePerDay a bsdd:Property ;
+    rdfs:label "Occupancy Time Per Day"@en ;
+    bsdd:definition "The amount of time during the day that the activity is required within this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OccupancyType a bsdd:Property ;
+    rdfs:label "Occupancy Type"@en ;
+    bsdd:definition "Occupancy type for this object.; It is defined according to the presiding national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:Options a bsdd:Property ;
+    rdfs:label "Options"@en ;
+    bsdd:definition "A statement of the options available in the agreement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:OrthogonalOrthogonality a bsdd:Property ;
+    rdfs:label "Orthogonal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in Y, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalStraightness a bsdd:Property ;
+    rdfs:label "Orthogonal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in Y, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalTolerance a bsdd:Property ;
+    rdfs:label "Orthogonal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in Y, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OrthogonalUncertainty a bsdd:Property ;
+    rdfs:label "Orthogonal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the horizontal shape and position in Y, if different to the horizontal uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OutsideAirPerPerson a bsdd:Property ;
+    rdfs:label "Out Side Air Per Person"@en ;
+    bsdd:definition "Design quantity of outside air to be provided per person in the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallOrthogonality a bsdd:Property ;
+    rdfs:label "Overall Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the intended shape and orientation in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallStraightness a bsdd:Property ;
+    rdfs:label "Overall Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the intended shape."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:OverallTolerance a bsdd:Property ;
+    rdfs:label "Overall Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:People a bsdd:Property ;
+    rdfs:label "People"@en ;
+    bsdd:definition "[[Heat]] gains and losses from people."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:PeopleHistory a bsdd:Property ;
+    rdfs:label "People History"@en ;
+    bsdd:definition "[[Heat]] gains and losses from people."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:PlanarFlatness a bsdd:Property ;
+    rdfs:label "Planar Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:PropertyName a bsdd:Property ;
+    rdfs:label "Property Name"@en ;
+    bsdd:definition "Addressing details of the property as stated within the agreement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:PubliclyAccessible a bsdd:Property ;
+    rdfs:label "Publicly Accessible"@en ;
+    bsdd:definition "Indication whether this space (in case of e.g., a toilet) is designed to serve as a publicly accessible space, e.g., for a public toilet (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:ReceptacleLoadIntensity a bsdd:Property ;
+    rdfs:label "Receptacle Load Intensity"@en ;
+    bsdd:definition "Average power use intensity of appliances and other non-HVAC equipment in the space per unit area.(PowerMeasure/IfcAreaMeasure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:RecirculatedAir a bsdd:Property ;
+    rdfs:label "Recirculated Air"@en ;
+    bsdd:definition "Loads from recirculated air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:RecirculatedAirHistory a bsdd:Property ;
+    rdfs:label "Recirculated Air History"@en ;
+    bsdd:definition "Loads from recirculated air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:RelativeHumidity a bsdd:Property ;
+    rdfs:label "Relative Humidity"@en ;
+    bsdd:definition "Loads from the relative humidity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:RelativeHumidityHistory a bsdd:Property ;
+    rdfs:label "Relative Humidity History"@en ;
+    bsdd:definition "Loads from the relative humidity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:Restrictions a bsdd:Property ;
+    rdfs:label "Restrictions"@en ;
+    bsdd:definition "[[Restrictions]] that may be placed by a competent authority."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskAssessmentMethodology a bsdd:Property ;
+    rdfs:label "Risk Assessment Methodology"@en ;
+    bsdd:definition "An indication or link to the chosen risk assessment methodology, for example PAS1192-6 or a chosen ISO13100 annex."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskName a bsdd:Property ;
+    rdfs:label "Risk Name"@en ;
+    bsdd:definition "A locally unique identifier for the risk entry that can be used to track the development and mitigation of the risk throughout the project life cycle"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskType a bsdd:Property ;
+    rdfs:label "Risk Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:SensibleHeatGain a bsdd:Property ;
+    rdfs:label "Sensible Heat Gain"@en ;
+    bsdd:definition "The sensible heat or energy gained by the space during the peak conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:SideFlatness a bsdd:Property ;
+    rdfs:label "Side Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the side surface in YZ, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:SkirtingBoard a bsdd:Property ;
+    rdfs:label "Skirting Board"@en ;
+    bsdd:definition "Label to indicate the material or construction of the skirting board around the space flooring. The label is used for room book information.The material information is provided in absence of an [[IfcCovering]] (type=SKIRTINGBOARD) object with own shape representation and material assignment. In case of inconsistency the material assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:SkirtingBoardHeight a bsdd:Property ;
+    rdfs:label "Skirting Board Height"@en ;
+    bsdd:definition "[[Height]] of the skirting board.The height information is provided in absence of an [[IfcCovering]] (type=SKIRTINGBOARD) object with own shape representation and material assignment. In case of inconsistency the height assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:SpaceRelativeHumidity a bsdd:Property ;
+    rdfs:label "Space Relative Humidity"@en ;
+    bsdd:definition "The relative humidity of the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:SpaceTemperatureHistory a bsdd:Property ;
+    rdfs:label "Space Temperature History"@en ;
+    bsdd:definition "[[Temperature]] of the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:SprinklerProtection a bsdd:Property ;
+    rdfs:label "Sprinkler Protection"@en ;
+    bsdd:definition "Indication whether this object is sprinkler protected (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:SprinklerProtectionAutomatic a bsdd:Property ;
+    rdfs:label "Sprinkler Protection Automatic"@en ;
+    bsdd:definition "Indication whether this object has an automatic sprinkler protection (TRUE) or not (FALSE).; It should only be given, if the property '[[SprinklerProtection]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Boolean" .
+
+ex:StructureIndicator a bsdd:Property ;
+    rdfs:label "Structure Indicator"@en ;
+    bsdd:definition "The type of bridge structure (composite, coated, homogeneous or other)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:SurfaceGenusAfterFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus After Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items after applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:SurfaceGenusBeforeFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus Before Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items before applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureMax a bsdd:Property ;
+    rdfs:label "Temperature Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone, that is required from user/designer view point. If no summer or winter space temperature requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureMin a bsdd:Property ;
+    rdfs:label "Temperature Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone, that is required from user/designer view point. If no summer or winter space temperature requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureSetPoint a bsdd:Property ;
+    rdfs:label "Temperature Set Point"@en ;
+    bsdd:definition "The temperature setpoint range and default setpoint."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureSummerMax a bsdd:Property ;
+    rdfs:label "Temperature Summer Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureSummerMin a bsdd:Property ;
+    rdfs:label "Temperature Summer Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureWinterMax a bsdd:Property ;
+    rdfs:label "Temperature Winter Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone for the cold (winter) period, that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TemperatureWinterMin a bsdd:Property ;
+    rdfs:label "Temperature Winter Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone for the cold (winter) period, that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TerminationDate a bsdd:Property ;
+    rdfs:label "Termination Date"@en ;
+    bsdd:definition "Date on which the agreement terminates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ToleranceBasis a bsdd:Property ;
+    rdfs:label "Tolerance Basis"@en ;
+    bsdd:definition "Indication of the basis of the tolerance requirement"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:ToleranceDescription a bsdd:Property ;
+    rdfs:label "Tolerance Description"@en ;
+    bsdd:definition "General description of the tolerance associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:TotalAirFlow a bsdd:Property ;
+    rdfs:label "Total Air Flow"@en ;
+    bsdd:definition "The total design supply air flowrate required for the system for either heating or cooling conditions, whichever is greater."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalCoolingLoad a bsdd:Property ;
+    rdfs:label "Total Cooling Load"@en ;
+    bsdd:definition "The peak total cooling load for the building, zone or space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalHeatGain a bsdd:Property ;
+    rdfs:label "Total Heat Gain"@en ;
+    bsdd:definition "The total (sensible+latent) amount of heat or energy gained by the space at the time of the space's peak cooling conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalHeatLoss a bsdd:Property ;
+    rdfs:label "Total Heat Loss"@en ;
+    bsdd:definition "The total amount of heat or energy lost by the space at the time of the space's peak heating conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalHeatingLoad a bsdd:Property ;
+    rdfs:label "Total Heating Load"@en ;
+    bsdd:definition "The peak total heating load for the building, zone or space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalLatentLoad a bsdd:Property ;
+    rdfs:label "Total Latent Load"@en ;
+    bsdd:definition "Total energy added or removed from air that affects its humidity or concentration of water vapor. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalLatentLoadHistory a bsdd:Property ;
+    rdfs:label "Total Latent Load History"@en ;
+    bsdd:definition "Total energy added or removed from air that affects its humidity or concentration of water vapor. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:TotalRadiantLoad a bsdd:Property ;
+    rdfs:label "Total Radiant Load"@en ;
+    bsdd:definition "Total electromagnetic energy added or removed by emission or absorption. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalRadiantLoadHistory a bsdd:Property ;
+    rdfs:label "Total Radiant Load History"@en ;
+    bsdd:definition "Total electromagnetic energy added or removed by emission or absorption. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:TotalSensibleLoad a bsdd:Property ;
+    rdfs:label "Total Sensible Load"@en ;
+    bsdd:definition "Total energy added or removed from air that affects its temperature. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:TotalSensibleLoadHistory a bsdd:Property ;
+    rdfs:label "Total Sensible Load History"@en ;
+    bsdd:definition "Total energy added or removed from air that affects its temperature. If a value is less than zero (negative), then the thermal load is lost from the space. If a value is greater than zero (positive), then the thermal load is a gain to the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:TrackingIdentifier a bsdd:Property ;
+    rdfs:label "Track Ing Identifier"@en ;
+    bsdd:definition "The identifier assigned to the agreement for the purposes of tracking."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:UncertaintyBasis a bsdd:Property ;
+    rdfs:label "Uncertainty Basis"@en ;
+    bsdd:definition "Indication of the basis of the uncertainty"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:UncertaintyDescription a bsdd:Property ;
+    rdfs:label "Uncertainty Description"@en ;
+    bsdd:definition "General description of the uncertainty associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the likelihood and consequence prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:Ventilation a bsdd:Property ;
+    rdfs:label "Ventilation"@en ;
+    bsdd:definition "Required outside air ventilation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VentilationAirFlowRateHistory a bsdd:Property ;
+    rdfs:label "Ventilation Air Flow Rate History"@en ;
+    bsdd:definition "[[Ventilation]] air flow rate in the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:VentilationDesignAirFlow a bsdd:Property ;
+    rdfs:label "Ventilation Design Air Flow"@en ;
+    bsdd:definition "[[Ventilation]] outside air requirement for the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VentilationIndoorAir a bsdd:Property ;
+    rdfs:label "Ventilation Indoor Air"@en ;
+    bsdd:definition "[[Ventilation]] loads from indoor air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VentilationIndoorAirHistory a bsdd:Property ;
+    rdfs:label "Ventilation Indoor Air History"@en ;
+    bsdd:definition "[[Ventilation]] loads from indoor air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:VentilationOutdoorAir a bsdd:Property ;
+    rdfs:label "Ventilation Outdoor Air"@en ;
+    bsdd:definition "[[Ventilation]] loads from outdoor air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VentilationOutdoorAirHistory a bsdd:Property ;
+    rdfs:label "Ventilation Outdoor Air History"@en ;
+    bsdd:definition "[[Ventilation]] loads from outdoor air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> .
+
+ex:VerticalOrthogonality a bsdd:Property ;
+    rdfs:label "Vertical Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the vertical shape and orientation in Z, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalStraightness a bsdd:Property ;
+    rdfs:label "Vertical Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the vertical shape in Z, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalTolerance a bsdd:Property ;
+    rdfs:label "Vertical Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the vertical shape and position in Z, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:VerticalUncertainty a bsdd:Property ;
+    rdfs:label "Vertical Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in Z, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+ex:WallCovering a bsdd:Property ;
+    rdfs:label "Wall Covering"@en ;
+    bsdd:definition "Label to indicate the material or finish of the space cladding. The label is used for room book information and often displayed in room stamp.The material information is provided in absence of an [[IfcCovering]] (type=CLADDING) object with own shape representation and material assignment. In case of inconsistency the material assigned to [[IfcCovering]] elements takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "String" .
+
+ex:WallCoveringThickness a bsdd:Property ;
+    rdfs:label "Wall Covering Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the material layer(s) for the space cladding.The thickness information is provided in absence of an [[IfcCovering]] (type=CLADDING) object with own shape representation. In cases of inconsistency between the geometric parameters of an assigned [[IfcCovering]] and this attached property, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> ;
+    bsdd:hasDataType "Real" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcBridgeTRUSS> a bsdd:Class ;
+    rdfs:label "Truss"@en ;
+    bsdd:definition "Bridge with braced triangulated frame designed to act as a beam."@en .
+

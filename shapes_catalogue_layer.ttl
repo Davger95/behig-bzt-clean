@@ -1,0 +1,20 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <http://example.org/propdict#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+ex:LayeredClassShape
+  a sh:NodeShape ;
+  sh:targetClass owl:Class ;
+
+  sh:property [
+    sh:path ex:catalogueLayer ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:in (
+      ex:Harmonised
+      ex:Domain
+      ex:Organisational
+    ) ;
+    sh:message "Each class must declare exactly one catalogueLayer: Harmonised, Domain, or Organisational." ;
+  ] .

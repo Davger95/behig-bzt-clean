@@ -1,0 +1,56 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:Identification a bsdd:Property ;
+    rdfs:label "Identification"@en ;
+    bsdd:definition "An identifying designation given to a control; It is the identifier at the occurrence level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:SubmittedOn a bsdd:Property ;
+    rdfs:label "Submitted On"@en ;
+    bsdd:definition "The date and time on which the cost schedule was submitted.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+ex:UpdateDate a bsdd:Property ;
+    rdfs:label "Update Date"@en ;
+    bsdd:definition "The date and time that this cost schedule is updated; this allows tracking the schedule history.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> ;
+    bsdd:hasDataType "String" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCostSchedule> a bsdd:Class ;
+    rdfs:label "Cost Schedule"@en ;
+    bsdd:definition "An [[IfcCostSchedule]] brings together instances of [[IfcCostItem]] either for the purpose of identifying purely cost information as in an estimate for constructions costs or for including cost information within another presentation form such as a work order."@en .
+

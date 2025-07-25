@@ -1,0 +1,385 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcceptanceDate a bsdd:Property ;
+    rdfs:label "Acceptance Date"@en ;
+    bsdd:definition "Date on which the element is accepted by the manager or administrator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AccidentResponse a bsdd:Property ;
+    rdfs:label "Accident Response"@en ;
+    bsdd:definition "Accident response chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentCondition a bsdd:Property ;
+    rdfs:label "Assessment Condition"@en ;
+    bsdd:definition "The overall condition of a product based on an assessment of the contributions to the overall condition made by the various criteria considered. The meanings given to the values of assessed condition should be agreed and documented by local agreements. For instance, is overall condition measured on a scale of 1 - 10 or by assigning names such as Good, OK, Poor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentDate a bsdd:Property ;
+    rdfs:label "Assessment Date"@en ;
+    bsdd:definition "Date on which the overall condition is assessed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentDescription a bsdd:Property ;
+    rdfs:label "Assessment Description"@en ;
+    bsdd:definition "Qualitative description of the condition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssessmentFrequency a bsdd:Property ;
+    rdfs:label "Assessment Frequency"@en ;
+    bsdd:definition "Indicates how often the equipment should be assessed, to have a clear estimation on its working state, based on which the maintenance staff can decide whether it requires maintenance or requires to be updated or replaced."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:AssessmentMethod a bsdd:Property ;
+    rdfs:label "Assessment Method"@en ;
+    bsdd:definition "External reference to assessment method or application used to perform the assessment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> .
+
+ex:AssessmentType a bsdd:Property ;
+    rdfs:label "Assessment Type"@en ;
+    bsdd:definition "[[Category]] of latest condition assessment report of the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetCriticality a bsdd:Property ;
+    rdfs:label "Asset Criticality"@en ;
+    bsdd:definition "Rating of the asset's criticality to the operation of the facility"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetFrailty a bsdd:Property ;
+    rdfs:label "Asset F Rail TY"@en ;
+    bsdd:definition "Rating of the asset's frailty to breakage or deterioration"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssetPriority a bsdd:Property ;
+    rdfs:label "Asset Priority"@en ;
+    bsdd:definition "Combined criticality and frailty rating indicating the operational and maintenance priority of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedActivity a bsdd:Property ;
+    rdfs:label "Associated Activity"@en ;
+    bsdd:definition "An indication or link to any associated activity or process that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedLocation a bsdd:Property ;
+    rdfs:label "Associated Location"@en ;
+    bsdd:definition "An indication or link to any associated location or space that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:AssociatedProduct a bsdd:Property ;
+    rdfs:label "Associated Product"@en ;
+    bsdd:definition "An indication or link to any associated product or material that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionDisposalLevel a bsdd:Property ;
+    rdfs:label "Condition Disposal Level"@en ;
+    bsdd:definition "Condition that will trigger a disposal process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Condition Maintenance Level"@en ;
+    bsdd:definition "Condition that will trigger maintenance"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionReplacementLevel a bsdd:Property ;
+    rdfs:label "Condition Re Placement Level"@en ;
+    bsdd:definition "Condition that will trigger a replacement process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ConditionTargetPerformance a bsdd:Property ;
+    rdfs:label "Condition Target Performance"@en ;
+    bsdd:definition "Target condition of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:DesignLevel a bsdd:Property ;
+    rdfs:label "Design Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of design level employed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:DisposalLevel a bsdd:Property ;
+    rdfs:label "Disposal Level"@en ;
+    bsdd:definition "[[Performance]] level at which disposal takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:DownstreamConnections a bsdd:Property ;
+    rdfs:label "Downstream Connections"@en ;
+    bsdd:definition "Names of downstream connected equipment and spaces, if not otherwise represented"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationDisposalLevel a bsdd:Property ;
+    rdfs:label "Duration Disposal Level"@en ;
+    bsdd:definition "[[Duration]] interval at which disposal is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Duration Maintenance Level"@en ;
+    bsdd:definition "[[Duration]] interval at which maintenance is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationReplacementLevel a bsdd:Property ;
+    rdfs:label "Duration Re Placement Level"@en ;
+    bsdd:definition "[[Duration]] interval at which replacement is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:DurationTargetPerformance a bsdd:Property ;
+    rdfs:label "Duration Target Performance"@en ;
+    bsdd:definition "Target time to failure of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:InUseConditions a bsdd:Property ;
+    rdfs:label "In Use Conditions"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the conditions in which components are operating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:IndoorEnvironment a bsdd:Property ;
+    rdfs:label "Indoor Environment"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the indoor environment (where appropriate)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:InstallationDate a bsdd:Property ;
+    rdfs:label "Installation Date"@en ;
+    bsdd:definition "Date on which the element is installed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:LastAssessmentReport a bsdd:Property ;
+    rdfs:label "Last Assessment Report"@en ;
+    bsdd:definition "Reference to latest condition (state of health) report."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:LongName a bsdd:Property ;
+    rdfs:label "Long Name"@en ;
+    bsdd:definition "Long name for the context as used for reference purposes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MaintenanceLevel a bsdd:Property ;
+    rdfs:label "Maintenance Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the level or degree of maintenance applied to dcomponents."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:MeanTimeToRepair a bsdd:Property ;
+    rdfs:label "Mean Time to Repair"@en ;
+    bsdd:definition "Mean time to repair."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:MitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Mitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Mitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Mitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the mitigation of likelihood and consequence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationPlanned a bsdd:Property ;
+    rdfs:label "Mitigation Planned"@en ;
+    bsdd:definition "The planned (agreed and irrevocable) mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MitigationProposed a bsdd:Property ;
+    rdfs:label "Mitigation Proposed"@en ;
+    bsdd:definition "Any proposed, but not yet agreed and irrevocable, mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:MonitoringType a bsdd:Property ;
+    rdfs:label "Monitoring Type"@en ;
+    bsdd:definition "Monitoring strategy chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:NatureOfRisk a bsdd:Property ;
+    rdfs:label "Nature of Risk"@en ;
+    bsdd:definition "A description of the generic nature of the context or hazard that might be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:NextAssessmentDate a bsdd:Property ;
+    rdfs:label "Next Assessment Date"@en ;
+    bsdd:definition "Date of next condition inspection"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:OutdoorEnvironment a bsdd:Property ;
+    rdfs:label "Outdoor Environment"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the outdoor environment (where appropriate)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:PerformanceMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Performance Maintenance Level"@en ;
+    bsdd:definition "[[Performance]] level at which maintenance takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:ProcessCapacity a bsdd:Property ;
+    rdfs:label "Process Capacity"@en ;
+    bsdd:definition "The number of units that can be processed in the time defined in [[ProcessPerformance]]"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Integer" .
+
+ex:ProcessItem a bsdd:Property ;
+    rdfs:label "Process Item"@en ;
+    bsdd:definition "The type of item (and its measurement method) being modelled within a process. This can be cargo, passengers or vehicles that pass through the system."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ProcessPerformance a bsdd:Property ;
+    rdfs:label "Process Performance"@en ;
+    bsdd:definition "Minimum time to accept or dispatch the entire item capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:PutIntoOperationDate a bsdd:Property ;
+    rdfs:label "Put Into Operation Date"@en ;
+    bsdd:definition "Date on which the element is put into operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:QualityOfComponents a bsdd:Property ;
+    rdfs:label "Quality of Components"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the quality of components used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:RepairContent a bsdd:Property ;
+    rdfs:label "Repair Content"@en ;
+    bsdd:definition "Content of repair, reason and nature can be given, e.g. display faults, communication failure, display exchange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:RepairDate a bsdd:Property ;
+    rdfs:label "Repair Date"@en ;
+    bsdd:definition "Date on which the last repair is done on the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:ReplacementLevel a bsdd:Property ;
+    rdfs:label "Re Placement Level"@en ;
+    bsdd:definition "[[Performance]] level at which replacement takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:RiskAssessmentMethodology a bsdd:Property ;
+    rdfs:label "Risk Assessment Methodology"@en ;
+    bsdd:definition "An indication or link to the chosen risk assessment methodology, for example PAS1192-6 or a chosen ISO13100 annex."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskName a bsdd:Property ;
+    rdfs:label "Risk Name"@en ;
+    bsdd:definition "A locally unique identifier for the risk entry that can be used to track the development and mitigation of the risk throughout the project life cycle"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:RiskType a bsdd:Property ;
+    rdfs:label "Risk Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:TargetPerformance a bsdd:Property ;
+    rdfs:label "Target Performance"@en ;
+    bsdd:definition "Target capacity or performance of the asset. Units of the performance value are specified through the propertyValue units attribute."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+ex:UnmitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:UnmitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the likelihood and consequence prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:UpstreamConnections a bsdd:Property ;
+    rdfs:label "Upstream Connections"@en ;
+    bsdd:definition "Names of upstream connected equipment and spaces, if not otherwise represented"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "String" .
+
+ex:WorkExecutionLevel a bsdd:Property ;
+    rdfs:label "Work Execution Level"@en ;
+    bsdd:definition "Adjustment of the service life resulting from the effect of the quality of work executed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> ;
+    bsdd:hasDataType "Real" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDATA> a bsdd:Class ;
+    rdfs:label "Data"@en ;
+    bsdd:definition "A network having general-purpose usage."@en .
+
