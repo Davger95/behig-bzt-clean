@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Submit IFC Class</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; max-width: 700px; }
+        label { display: block; margin-top: 1em; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 0.5em; }
+        button { margin-top: 1.5em; padding: 0.7em; font-weight: bold; }
+        .message { margin-top: 2em; color: green; }
+    </style>
+    <script>
+        // Load IFC entities into dropdown on page load
+        document.addEventListener("DOMContentLoaded", async () => {
+            const select = document.getElementById("superclass");
+            try {
+                const response = await fetch("/ifc-entities");
+                const data = await response.json();
+                select.innerHTML = '<option value="">-- Select an IFC Entity --</option>';
+                data.forEach(item => {
+                    const option = document.createElement("option");
+                    option.value = item.uri;
+                    option.textContent = item.label;
+                    select.appendChild(option);
+                });
+            } catch (e) {
+                select.innerHTML = '<option value="">⚠️ Failed to load entities</option>';
+            }
+        });
+
+        function toggleReferenceField() {
+            const layer = document.getElementById("layer").value;
+            const refField = document.getElementById("reference_field");
+            refField.style.display = (layer === "Harmonised") ? "block" : "none";
+        }
+    </script>
+</head>
+<body>
+    <h1>IFC Class Submission</h1>
+
+    <form method="post" action="/submit">
+        <label for="class_name">Class Name (e.g., MyWallType)</label>
+        <input type="text" name="class_name" required>
+
+        <label for="class_label">Label (e.g., Wall - Type A)</label>
+        <input type="text" name="class_label" required>
+
+        <label for="layer">Catalogue Layer</label>
+        <select name="layer" id="layer" onchange="toggleReferenceField()" required>
+            <option value="">-- Select Layer --</option>
+            <option value="Harmonised">Harmonised</option>
+            <option value="Domain">Domain</option>
+            <option value="Organisational">Organisational</option>
+        </select>
+
+        <div id="reference_field" style="display: none;">
+            <label for="reference">Reference Document (for Harmonised)</label>
+            <input type="text" name="reference">
+        </div>
+
+        <label for="superclass">IFC Superclass</label>
+        <select name="superclass" id="superclass" required>
+            <option value="">-- Loading IFC Entities... --</option>
+        </select>
+
+        <label for="required_properties">Required Properties (comma-separated BSDD IDs)</label>
+        <textarea name="required_properties" rows="2"></textarea>
+
+        <label for="optional_properties">Optional Properties (comma-separated BSDD IDs)</label>
+        <textarea name="optional_properties" rows="2"></textarea>
+
+        <button type="submit">💾 Submit</button>
+    </form>
+
+    {% if message %}
+        <div class="message">{{ message }}</div>
+    {% endif %}
+</body>
+</html>
