@@ -1,20 +1,49 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix ex: <http://example.org/propdict#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-ex:LayeredClassShape
-  a sh:NodeShape ;
+###############
+# 1. Require catalogueLayer
+###############
+
+ex:LayeredClassShape a sh:NodeShape ;
   sh:targetClass owl:Class ;
-
   sh:property [
     sh:path ex:catalogueLayer ;
     sh:minCount 1 ;
     sh:maxCount 1 ;
-    sh:in (
-      ex:Harmonised
-      ex:Domain
-      ex:Organisational
-    ) ;
-    sh:message "Each class must declare exactly one catalogueLayer: Harmonised, Domain, or Organisational." ;
+    sh:in (ex:Harmonised ex:Domain ex:Organisational) ;
+    sh:message "Each class must declare exactly one catalogueLayer." ;
   ] .
+
+###############
+# 2. If catalogueLayer = ex:Harmonised → require ex:referenceDocument
+###############
+
+ex:HarmonisedClassShape a sh:NodeShape ;
+  sh:targetClass owl:Class ;
+  sh:rule [
+    a sh:TripleRule ;
+    sh:predicate ex:catalogueLayer ;
+  ] ;
+  sh:or (
+    [
+      sh:property [
+        sh:path ex:catalogueLayer ;
+        sh:hasValue ex:Harmonised ;
+      ] ;
+      sh:property [
+        sh:path ex:referenceDocument ;
+        sh:minCount 1 ;
+        sh:message "Harmonised classes must include a reference document." ;
+      ]
+    ]
+    [
+      sh:property [
+        sh:path ex:catalogueLayer ;
+        sh:hasValue ex:Domain, ex:Organisational ;
+      ]
+    ]
+  ) .
+
