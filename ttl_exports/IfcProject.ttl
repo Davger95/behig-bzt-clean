@@ -1,0 +1,39 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FundingSource> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LongName> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetEarnedValue> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PaybackPeriod> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Phase> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProjectInvestmentEstimate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProjectType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ROI> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> .
+

@@ -45,10 +45,17 @@ def write_rdf(class_data):
 
     for prop in class_data.get("classProperties", []):
         p = prop["property"]
-        prop_uri = EX[p["code"]]
+        prop_uri_str = p.get("uri", "")
+        
+        #  Filter: Only include standardized IFC 4.3 properties
+        if not prop_uri_str.startswith("https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/#Property"):
+            continue
+
+        prop_uri = URIRef(prop_uri_str)
         g.add((prop_uri, RDF.type, BSDD.Property))
         g.add((prop_uri, RDFS.label, Literal(p["name"], lang="en")))
         g.add((prop_uri, BSDD["domainClass"], class_node))
+
         if p.get("dataType"):
             g.add((prop_uri, BSDD["hasDataType"], Literal(p["dataType"])))
         if p.get("definition"):
@@ -57,8 +64,9 @@ def write_rdf(class_data):
     os.makedirs("ifc_ttl", exist_ok=True)
     out_path = f"ifc_ttl/{class_code}.ttl"
     g.serialize(out_path, format="turtle")
-    print(f"✅ Saved {out_path}")
+    print(f" Saved {out_path}")
     return out_path
+
 
 def upload_to_graphdb(file_path, class_code):
     graph_uri = f"http://example.org/graph/ifc/{class_code}"

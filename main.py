@@ -8,6 +8,8 @@ from rdflib.namespace import OWL
 from datetime import datetime
 from fastapi.responses import JSONResponse
 from SPARQLWrapper import SPARQLWrapper, JSON
+from fastapi import Query
+from urllib.parse import unquote
 import os
 
 
@@ -99,3 +101,58 @@ async def get_ifc_entities():
     ]
 
     return JSONResponse(content=entities)
+
+@app.get("/ifc-properties")
+async def get_ifc_properties(class_uri: str = Query(..., alias="class_uri")):
+    from SPARQLWrapper import SPARQLWrapper, JSON
+    from urllib.parse import unquote
+
+    class_uri = unquote(class_uri)
+    sparql = SPARQLWrapper("http://localhost:7200/repositories/propdict2")
+    sparql.setReturnFormat(JSON)
+
+    sparql.setQuery(f"""
+        PREFIX ex: <http://example.org/propdict#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+        SELECT DISTINCT ?prop ?label
+        WHERE {{
+            GRAPH ?g {{
+                <{class_uri}> ex:hasProperty ?prop .
+                OPTIONAL {{ ?prop rdfs:label ?label }}
+            }}
+        }}
+        ORDER BY ?label
+    """)
+
+    try:
+        results = sparql.query().convert()
+        props = results["results"]["bindings"]
+
+        if props:
+            properties = [
+                {
+                    "uri": p["prop"]["value"],
+                    "label": p.get("label", {}).get("value", "")
+                }
+                for p in props
+            ]
+            return {
+                "status": "ok",
+                "source": "graphdb",
+                "properties": properties
+            }
+        else:
+            return {
+                "status": "no-linked-properties",
+                "source": "local-fallback",
+                "properties": []
+            }
+
+    except Exception as e:
+        return {
+            "status": "error",
+            "source": "graphdb",
+            "message": str(e),
+            "properties": []
+        }

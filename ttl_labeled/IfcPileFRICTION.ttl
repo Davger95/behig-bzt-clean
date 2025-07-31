@@ -1,0 +1,840 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AcceptanceDate> a rdf:Property ;
+    rdfs:label "AcceptanceDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AccidentResponse> a rdf:Property ;
+    rdfs:label "AccidentResponse" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AcquisitionDate> a rdf:Property ;
+    rdfs:label "AcquisitionDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ActualErectionDate> a rdf:Property ;
+    rdfs:label "ActualErectionDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ActualProductionDate> a rdf:Property ;
+    rdfs:label "ActualProductionDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ArticleNumber> a rdf:Property ;
+    rdfs:label "ArticleNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AsBuiltLocationNumber> a rdf:Property ;
+    rdfs:label "AsBuiltLocationNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssemblyPlace> a rdf:Property ;
+    rdfs:label "AssemblyPlace" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentCondition> a rdf:Property ;
+    rdfs:label "AssessmentCondition" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDate> a rdf:Property ;
+    rdfs:label "AssessmentDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDescription> a rdf:Property ;
+    rdfs:label "AssessmentDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentFrequency> a rdf:Property ;
+    rdfs:label "AssessmentFrequency" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentMethod> a rdf:Property ;
+    rdfs:label "AssessmentMethod" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentType> a rdf:Property ;
+    rdfs:label "AssessmentType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetCriticality> a rdf:Property ;
+    rdfs:label "AssetCriticality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetFrailty> a rdf:Property ;
+    rdfs:label "AssetFrailty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetIdentifier> a rdf:Property ;
+    rdfs:label "AssetIdentifier" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetPriority> a rdf:Property ;
+    rdfs:label "AssetPriority" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedActivity> a rdf:Property ;
+    rdfs:label "AssociatedActivity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedLocation> a rdf:Property ;
+    rdfs:label "AssociatedLocation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedProduct> a rdf:Property ;
+    rdfs:label "AssociatedProduct" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AtmosphericAcidification> a rdf:Property ;
+    rdfs:label "AtmosphericAcidification" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AtmosphericAcidificationPerUnit> a rdf:Property ;
+    rdfs:label "AtmosphericAcidificationPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BarCode> a rdf:Property ;
+    rdfs:label "BarCode" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BatchReference> a rdf:Property ;
+    rdfs:label "BatchReference" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BatterAtEnd> a rdf:Property ;
+    rdfs:label "BatterAtEnd" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BatterAtStart> a rdf:Property ;
+    rdfs:label "BatterAtStart" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CamberAtMidspan> a rdf:Property ;
+    rdfs:label "CamberAtMidspan" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CastingMethod> a rdf:Property ;
+    rdfs:label "CastingMethod" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ClimateChange> a rdf:Property ;
+    rdfs:label "ClimateChange" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ClimateChangePerUnit> a rdf:Property ;
+    rdfs:label "ClimateChangePerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConcreteCover> a rdf:Property ;
+    rdfs:label "ConcreteCover" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConcreteCoverAtLinks> a rdf:Property ;
+    rdfs:label "ConcreteCoverAtLinks" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConcreteCoverAtMainBars> a rdf:Property ;
+    rdfs:label "ConcreteCoverAtMainBars" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionDisposalLevel> a rdf:Property ;
+    rdfs:label "ConditionDisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionMaintenanceLevel> a rdf:Property ;
+    rdfs:label "ConditionMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionReplacementLevel> a rdf:Property ;
+    rdfs:label "ConditionReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionTargetPerformance> a rdf:Property ;
+    rdfs:label "ConditionTargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConstructionToleranceClass> a rdf:Property ;
+    rdfs:label "ConstructionToleranceClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConstructionType> a rdf:Property ;
+    rdfs:label "ConstructionType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CornerChamfer> a rdf:Property ;
+    rdfs:label "CornerChamfer" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CrossSectionArea> a rdf:Property ;
+    rdfs:label "CrossSectionArea" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CyclicPath> a rdf:Property ;
+    rdfs:label "CyclicPath" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CyclicRange> a rdf:Property ;
+    rdfs:label "CyclicRange" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    rdfs:label "Description" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DesignLocationNumber> a rdf:Property ;
+    rdfs:label "DesignLocationNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DimensionalAccuracyClass> a rdf:Property ;
+    rdfs:label "DimensionalAccuracyClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DisposalLevel> a rdf:Property ;
+    rdfs:label "DisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Duration> a rdf:Property ;
+    rdfs:label "Duration" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationDisposalLevel> a rdf:Property ;
+    rdfs:label "DurationDisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationMaintenanceLevel> a rdf:Property ;
+    rdfs:label "DurationMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationReplacementLevel> a rdf:Property ;
+    rdfs:label "DurationReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationTargetPerformance> a rdf:Property ;
+    rdfs:label "DurationTargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElementType> a rdf:Property ;
+    rdfs:label "ElementType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElevationalFlatness> a rdf:Property ;
+    rdfs:label "ElevationalFlatness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Eutrophication> a rdf:Property ;
+    rdfs:label "Eutrophication" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/EutrophicationPerUnit> a rdf:Property ;
+    rdfs:label "EutrophicationPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Exclusions> a rdf:Property ;
+    rdfs:label "Exclusions" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ExpectedServiceLife> a rdf:Property ;
+    rdfs:label "ExpectedServiceLife" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ExposureClass> a rdf:Property ;
+    rdfs:label "ExposureClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FormStrippingStrength> a rdf:Property ;
+    rdfs:label "FormStrippingStrength" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FunctionalUnitReference> a rdf:Property ;
+    rdfs:label "FunctionalUnitReference" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    rdfs:label "GlobalId" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalTradeItemNumber> a rdf:Property ;
+    rdfs:label "GlobalTradeItemNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossSurfaceArea> a rdf:Property ;
+    rdfs:label "GrossSurfaceArea" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossVolume> a rdf:Property ;
+    rdfs:label "GrossVolume" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossWeight> a rdf:Property ;
+    rdfs:label "GrossWeight" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HazardousWaste> a rdf:Property ;
+    rdfs:label "HazardousWaste" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HazardousWastePerUnit> a rdf:Property ;
+    rdfs:label "HazardousWastePerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HollowCorePlugging> a rdf:Property ;
+    rdfs:label "HollowCorePlugging" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalFlatness> a rdf:Property ;
+    rdfs:label "HorizontalFlatness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalOrthogonality> a rdf:Property ;
+    rdfs:label "HorizontalOrthogonality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalStraightness> a rdf:Property ;
+    rdfs:label "HorizontalStraightness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalTolerance> a rdf:Property ;
+    rdfs:label "HorizontalTolerance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalUncertainty> a rdf:Property ;
+    rdfs:label "HorizontalUncertainty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IndicatorsUnit> a rdf:Property ;
+    rdfs:label "IndicatorsUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InertWaste> a rdf:Property ;
+    rdfs:label "InertWaste" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InertWastePerUnit> a rdf:Property ;
+    rdfs:label "InertWastePerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InitialTension> a rdf:Property ;
+    rdfs:label "InitialTension" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InstallationDate> a rdf:Property ;
+    rdfs:label "InstallationDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExtendedWarranty> a rdf:Property ;
+    rdfs:label "IsExtendedWarranty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LastAssessmentReport> a rdf:Property ;
+    rdfs:label "LastAssessmentReport" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LeadInTime> a rdf:Property ;
+    rdfs:label "LeadInTime" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LeadOutTime> a rdf:Property ;
+    rdfs:label "LeadOutTime" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Length> a rdf:Property ;
+    rdfs:label "Length" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LifeCyclePhase> a rdf:Property ;
+    rdfs:label "LifeCyclePhase" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LiftingStrength> a rdf:Property ;
+    rdfs:label "LiftingStrength" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearPath> a rdf:Property ;
+    rdfs:label "LinearPath" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearRange> a rdf:Property ;
+    rdfs:label "LinearRange" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearUncertainty> a rdf:Property ;
+    rdfs:label "LinearUncertainty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LoadBearing> a rdf:Property ;
+    rdfs:label "LoadBearing" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Manufacturer> a rdf:Property ;
+    rdfs:label "Manufacturer" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ManufacturingDate> a rdf:Property ;
+    rdfs:label "ManufacturingDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ManufacturingToleranceClass> a rdf:Property ;
+    rdfs:label "ManufacturingToleranceClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumAngularVelocity> a rdf:Property ;
+    rdfs:label "MaximumAngularVelocity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumAtmosphericPressure> a rdf:Property ;
+    rdfs:label "MaximumAtmosphericPressure" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumConstantSpeed> a rdf:Property ;
+    rdfs:label "MaximumConstantSpeed" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumRainIntensity> a rdf:Property ;
+    rdfs:label "MaximumRainIntensity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumSolarRadiation> a rdf:Property ;
+    rdfs:label "MaximumSolarRadiation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumWindSpeed> a rdf:Property ;
+    rdfs:label "MaximumWindSpeed" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MeanTimeBetweenFailure> a rdf:Property ;
+    rdfs:label "MeanTimeBetweenFailure" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MeanTimeToRepair> a rdf:Property ;
+    rdfs:label "MeanTimeToRepair" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MinimumAllowableSupportLength> a rdf:Property ;
+    rdfs:label "MinimumAllowableSupportLength" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MinimumTime> a rdf:Property ;
+    rdfs:label "MinimumTime" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskConsequence> a rdf:Property ;
+    rdfs:label "MitigatedRiskConsequence" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskLikelihood> a rdf:Property ;
+    rdfs:label "MitigatedRiskLikelihood" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskSignificance> a rdf:Property ;
+    rdfs:label "MitigatedRiskSignificance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationPlanned> a rdf:Property ;
+    rdfs:label "MitigationPlanned" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationProposed> a rdf:Property ;
+    rdfs:label "MitigationProposed" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelLabel> a rdf:Property ;
+    rdfs:label "ModelLabel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelNumber> a rdf:Property ;
+    rdfs:label "ModelNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelReference> a rdf:Property ;
+    rdfs:label "ModelReference" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MonitoringType> a rdf:Property ;
+    rdfs:label "MonitoringType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    rdfs:label "Name" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NatureOfRisk> a rdf:Property ;
+    rdfs:label "NatureOfRisk" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetSurfaceArea> a rdf:Property ;
+    rdfs:label "NetSurfaceArea" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetVolume> a rdf:Property ;
+    rdfs:label "NetVolume" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetWeight> a rdf:Property ;
+    rdfs:label "NetWeight" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NextAssessmentDate> a rdf:Property ;
+    rdfs:label "NextAssessmentDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonHazardousWaste> a rdf:Property ;
+    rdfs:label "NonHazardousWaste" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonHazardousWastePerUnit> a rdf:Property ;
+    rdfs:label "NonHazardousWastePerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonRenewableEnergyConsumption> a rdf:Property ;
+    rdfs:label "NonRenewableEnergyConsumption" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonRenewableEnergyConsumptionPerUnit> a rdf:Property ;
+    rdfs:label "NonRenewableEnergyConsumptionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    rdfs:label "ObjectType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OperationalDocument> a rdf:Property ;
+    rdfs:label "OperationalDocument" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OperationalTemperatureRange> a rdf:Property ;
+    rdfs:label "OperationalTemperatureRange" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalOrthogonality> a rdf:Property ;
+    rdfs:label "OrthogonalOrthogonality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalStraightness> a rdf:Property ;
+    rdfs:label "OrthogonalStraightness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalTolerance> a rdf:Property ;
+    rdfs:label "OrthogonalTolerance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalUncertainty> a rdf:Property ;
+    rdfs:label "OrthogonalUncertainty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OuterSurfaceArea> a rdf:Property ;
+    rdfs:label "OuterSurfaceArea" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallOrthogonality> a rdf:Property ;
+    rdfs:label "OverallOrthogonality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallStraightness> a rdf:Property ;
+    rdfs:label "OverallStraightness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallTolerance> a rdf:Property ;
+    rdfs:label "OverallTolerance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PerformanceCertificate> a rdf:Property ;
+    rdfs:label "PerformanceCertificate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PerformanceMaintenanceLevel> a rdf:Property ;
+    rdfs:label "PerformanceMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PhotochemicalOzoneFormation> a rdf:Property ;
+    rdfs:label "PhotochemicalOzoneFormation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PhotochemicalOzoneFormationPerUnit> a rdf:Property ;
+    rdfs:label "PhotochemicalOzoneFormationPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PieceMark> a rdf:Property ;
+    rdfs:label "PieceMark" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PlanarFlatness> a rdf:Property ;
+    rdfs:label "PlanarFlatness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PointOfContact> a rdf:Property ;
+    rdfs:label "PointOfContact" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProcurementMethod> a rdf:Property ;
+    rdfs:label "ProcurementMethod" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProductionLotId> a rdf:Property ;
+    rdfs:label "ProductionLotId" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProductionYear> a rdf:Property ;
+    rdfs:label "ProductionYear" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PutIntoOperationDate> a rdf:Property ;
+    rdfs:label "PutIntoOperationDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RadioactiveWaste> a rdf:Property ;
+    rdfs:label "RadioactiveWaste" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RadioactiveWastePerUnit> a rdf:Property ;
+    rdfs:label "RadioactiveWastePerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReferenceAirRelativeHumidity> a rdf:Property ;
+    rdfs:label "ReferenceAirRelativeHumidity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReferenceEnvironmentTemperature> a rdf:Property ;
+    rdfs:label "ReferenceEnvironmentTemperature" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReinforcementAreaRatio> a rdf:Property ;
+    rdfs:label "ReinforcementAreaRatio" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReinforcementStrengthClass> a rdf:Property ;
+    rdfs:label "ReinforcementStrengthClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReinforcementVolumeRatio> a rdf:Property ;
+    rdfs:label "ReinforcementVolumeRatio" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReleaseStrength> a rdf:Property ;
+    rdfs:label "ReleaseStrength" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RenewableEnergyConsumption> a rdf:Property ;
+    rdfs:label "RenewableEnergyConsumption" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RenewableEnergyConsumptionPerUnit> a rdf:Property ;
+    rdfs:label "RenewableEnergyConsumptionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairContent> a rdf:Property ;
+    rdfs:label "RepairContent" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairDate> a rdf:Property ;
+    rdfs:label "RepairDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReplacementLevel> a rdf:Property ;
+    rdfs:label "ReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ResourceDepletion> a rdf:Property ;
+    rdfs:label "ResourceDepletion" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ResourceDepletionPerUnit> a rdf:Property ;
+    rdfs:label "ResourceDepletionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskAssessmentMethodology> a rdf:Property ;
+    rdfs:label "RiskAssessmentMethodology" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskName> a rdf:Property ;
+    rdfs:label "RiskName" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskType> a rdf:Property ;
+    rdfs:label "RiskType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SafetyDocument> a rdf:Property ;
+    rdfs:label "SafetyDocument" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SaltMistLevel> a rdf:Property ;
+    rdfs:label "SaltMistLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SeismicResistance> a rdf:Property ;
+    rdfs:label "SeismicResistance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SerialNumber> a rdf:Property ;
+    rdfs:label "SerialNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ServiceLifeDuration> a rdf:Property ;
+    rdfs:label "ServiceLifeDuration" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Shortening> a rdf:Property ;
+    rdfs:label "Shortening" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SideFlatness> a rdf:Property ;
+    rdfs:label "SideFlatness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SmokeLevel> a rdf:Property ;
+    rdfs:label "SmokeLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SpecificationSectionNumber> a rdf:Property ;
+    rdfs:label "SpecificationSectionNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Status> a rdf:Property ;
+    rdfs:label "Status" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StorageTemperatureRange> a rdf:Property ;
+    rdfs:label "StorageTemperatureRange" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StratosphericOzoneLayerDestruction> a rdf:Property ;
+    rdfs:label "StratosphericOzoneLayerDestruction" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StratosphericOzoneLayerDestructionPerUnit> a rdf:Property ;
+    rdfs:label "StratosphericOzoneLayerDestructionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StrengthClass> a rdf:Property ;
+    rdfs:label "StrengthClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StructuralClass> a rdf:Property ;
+    rdfs:label "StructuralClass" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SubmittalIdentifer> a rdf:Property ;
+    rdfs:label "SubmittalIdentifer" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SupportDuringTransportDescription> a rdf:Property ;
+    rdfs:label "SupportDuringTransportDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SupportDuringTransportDocReference> a rdf:Property ;
+    rdfs:label "SupportDuringTransportDocReference" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusAfterFeatures> a rdf:Property ;
+    rdfs:label "SurfaceGenusAfterFeatures" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusBeforeFeatures> a rdf:Property ;
+    rdfs:label "SurfaceGenusBeforeFeatures" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Tag> a rdf:Property ;
+    rdfs:label "Tag" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TagNumber> a rdf:Property ;
+    rdfs:label "TagNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TargetPerformance> a rdf:Property ;
+    rdfs:label "TargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TendonRelaxation> a rdf:Property ;
+    rdfs:label "TendonRelaxation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceBasis> a rdf:Property ;
+    rdfs:label "ToleranceBasis" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceDescription> a rdf:Property ;
+    rdfs:label "ToleranceDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TotalPrimaryEnergyConsumption> a rdf:Property ;
+    rdfs:label "TotalPrimaryEnergyConsumption" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TotalPrimaryEnergyConsumptionPerUnit> a rdf:Property ;
+    rdfs:label "TotalPrimaryEnergyConsumptionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TransportationStrength> a rdf:Property ;
+    rdfs:label "TransportationStrength" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Twisting> a rdf:Property ;
+    rdfs:label "Twisting" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TypeDesignation> a rdf:Property ;
+    rdfs:label "TypeDesignation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyBasis> a rdf:Property ;
+    rdfs:label "UncertaintyBasis" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyDescription> a rdf:Property ;
+    rdfs:label "UncertaintyDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskConsequence> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskConsequence" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskLikelihood> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskLikelihood" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskSignificance> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskSignificance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalOrthogonality> a rdf:Property ;
+    rdfs:label "VerticalOrthogonality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalStraightness> a rdf:Property ;
+    rdfs:label "VerticalStraightness" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalTolerance> a rdf:Property ;
+    rdfs:label "VerticalTolerance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalUncertainty> a rdf:Property ;
+    rdfs:label "VerticalUncertainty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyContent> a rdf:Property ;
+    rdfs:label "WarrantyContent" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyIdentifier> a rdf:Property ;
+    rdfs:label "WarrantyIdentifier" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyPeriod> a rdf:Property ;
+    rdfs:label "WarrantyPeriod" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyStartDate> a rdf:Property ;
+    rdfs:label "WarrantyStartDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WaterConsumption> a rdf:Property ;
+    rdfs:label "WaterConsumption" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WaterConsumptionPerUnit> a rdf:Property ;
+    rdfs:label "WaterConsumptionPerUnit" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPileFRICTION> .
+

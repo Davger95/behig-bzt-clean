@@ -1,0 +1,44 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    rdfs:label "Description" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    rdfs:label "GlobalId" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Identification> a rdf:Property ;
+    rdfs:label "Identification" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LongDescription> a rdf:Property ;
+    rdfs:label "LongDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    rdfs:label "Name" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    rdfs:label "ObjectType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RequestComments> a rdf:Property ;
+    rdfs:label "RequestComments" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RequestSourceLabel> a rdf:Property ;
+    rdfs:label "RequestSourceLabel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RequestSourceName> a rdf:Property ;
+    rdfs:label "RequestSourceName" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Status> a rdf:Property ;
+    rdfs:label "Status" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequest> .
+

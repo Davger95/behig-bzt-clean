@@ -1,0 +1,186 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedActivity> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedLocation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedProduct> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElevationalFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossSurfaceArea> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossVolume> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HasIncreasingStation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IncomingStation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LRMConstraint> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LRMName> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LRMType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LRMUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskConsequence> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskLikelihood> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskSignificance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationPlanned> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationProposed> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NameFormat> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NatureOfRisk> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetSurfaceArea> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetVolume> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NominalWidth> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PlanarFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskAssessmentMethodology> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskName> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Side> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SideFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Station> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusAfterFeatures> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusBeforeFeatures> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceBasis> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceDescription> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TransitionWidth> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyBasis> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyDescription> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskConsequence> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskLikelihood> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskSignificance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UserDefinedLRMType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcReferentWIDTHEVENT> .
+

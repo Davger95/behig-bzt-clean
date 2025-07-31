@@ -1,0 +1,552 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AcceptanceDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AccidentResponse> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AcquisitionDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ArticleNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssemblyPlace> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentCondition> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDescription> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentFrequency> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentMethod> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetCriticality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetFrailty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetIdentifier> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetPriority> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedActivity> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedLocation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedProduct> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AtmosphericAcidification> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AtmosphericAcidificationPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BarCode> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/BatchReference> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CentreLineToFairlead> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ClimateChange> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ClimateChangePerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionDisposalLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionMaintenanceLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionReplacementLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionTargetPerformance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CorrosionTreatment> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CyclicPath> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/CyclicRange> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DeliveryType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DisposalLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Duration> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationDisposalLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationMaintenanceLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationReplacementLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationTargetPerformance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElementType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElevationalFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Eutrophication> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/EutrophicationPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Exclusions> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ExpectedServiceLife> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FairleadToTermination> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FunctionalUnitReference> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalTradeItemNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossSurfaceArea> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GrossVolume> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HazardousWaste> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HazardousWastePerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HeightAboveMainDeck> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/HorizontalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IndicatorsUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InertWaste> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InertWastePerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InstallationDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IsExtendedWarranty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LastAssessmentReport> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LeadInTime> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LeadOutTime> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LifeCyclePhase> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LineIdentifier> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LineStrength> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LineType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearPath> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearRange> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LinearUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Manufacturer> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ManufacturingDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumAngularVelocity> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumAtmosphericPressure> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumConstantSpeed> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumRainIntensity> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumSolarRadiation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaximumWindSpeed> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MeanTimeBetweenFailure> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MeanTimeToRepair> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MidshipToFairLead> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MinimumTime> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskConsequence> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskLikelihood> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskSignificance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationPlanned> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationProposed> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelLabel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ModelReference> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MonitoringType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NatureOfRisk> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetSurfaceArea> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NetVolume> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NextAssessmentDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NominalDiameter> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NominalLength> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonHazardousWaste> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonHazardousWastePerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonRenewableEnergyConsumption> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NonRenewableEnergyConsumptionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OperationalDocument> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OperationalTemperatureRange> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OrthogonalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OverallTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PerformanceCertificate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PerformanceMaintenanceLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PhotochemicalOzoneFormation> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PhotochemicalOzoneFormationPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PlanarFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PointOfContact> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PreTensionAim> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProcurementMethod> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProductionYear> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PutIntoOperationDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RadioactiveWaste> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RadioactiveWastePerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReferenceAirRelativeHumidity> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReferenceEnvironmentTemperature> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RenewableEnergyConsumption> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RenewableEnergyConsumptionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairContent> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReplacementLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ResourceDepletion> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ResourceDepletionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskAssessmentMethodology> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskName> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SafetyDocument> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SaltMistLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SeismicResistance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SerialNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ServiceLifeDuration> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SideFlatness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SmokeLevel> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SpecificationSectionNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Status> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StorageTemperatureRange> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StratosphericOzoneLayerDestruction> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/StratosphericOzoneLayerDestructionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SubmittalIdentifer> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusAfterFeatures> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SurfaceGenusBeforeFeatures> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Tag> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TagNumber> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TailDiameter> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TailLength> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TailStrength> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TailType> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TargetPerformance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceBasis> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ToleranceDescription> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TotalPrimaryEnergyConsumption> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TotalPrimaryEnergyConsumptionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyBasis> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UncertaintyDescription> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskConsequence> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskLikelihood> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskSignificance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalOrthogonality> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalStraightness> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalTolerance> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/VerticalUncertainty> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyContent> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyIdentifier> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyPeriod> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WarrantyStartDate> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WaterConsumption> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WaterConsumptionPerUnit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WinchBreakLimit> a rdf:Property ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcMechanicalFastenerROPE> .
+

@@ -1,0 +1,256 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AcceptanceDate> a rdf:Property ;
+    rdfs:label "AcceptanceDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AccidentResponse> a rdf:Property ;
+    rdfs:label "AccidentResponse" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentCondition> a rdf:Property ;
+    rdfs:label "AssessmentCondition" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDate> a rdf:Property ;
+    rdfs:label "AssessmentDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentDescription> a rdf:Property ;
+    rdfs:label "AssessmentDescription" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentFrequency> a rdf:Property ;
+    rdfs:label "AssessmentFrequency" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentMethod> a rdf:Property ;
+    rdfs:label "AssessmentMethod" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssessmentType> a rdf:Property ;
+    rdfs:label "AssessmentType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetCriticality> a rdf:Property ;
+    rdfs:label "AssetCriticality" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetFrailty> a rdf:Property ;
+    rdfs:label "AssetFrailty" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssetPriority> a rdf:Property ;
+    rdfs:label "AssetPriority" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedActivity> a rdf:Property ;
+    rdfs:label "AssociatedActivity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedLocation> a rdf:Property ;
+    rdfs:label "AssociatedLocation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AssociatedProduct> a rdf:Property ;
+    rdfs:label "AssociatedProduct" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionDisposalLevel> a rdf:Property ;
+    rdfs:label "ConditionDisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionMaintenanceLevel> a rdf:Property ;
+    rdfs:label "ConditionMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionReplacementLevel> a rdf:Property ;
+    rdfs:label "ConditionReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ConditionTargetPerformance> a rdf:Property ;
+    rdfs:label "ConditionTargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    rdfs:label "Description" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DesignLevel> a rdf:Property ;
+    rdfs:label "DesignLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DisposalLevel> a rdf:Property ;
+    rdfs:label "DisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DownstreamConnections> a rdf:Property ;
+    rdfs:label "DownstreamConnections" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationDisposalLevel> a rdf:Property ;
+    rdfs:label "DurationDisposalLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationMaintenanceLevel> a rdf:Property ;
+    rdfs:label "DurationMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationReplacementLevel> a rdf:Property ;
+    rdfs:label "DurationReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/DurationTargetPerformance> a rdf:Property ;
+    rdfs:label "DurationTargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    rdfs:label "GlobalId" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InUseConditions> a rdf:Property ;
+    rdfs:label "InUseConditions" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/IndoorEnvironment> a rdf:Property ;
+    rdfs:label "IndoorEnvironment" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InstallationDate> a rdf:Property ;
+    rdfs:label "InstallationDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LastAssessmentReport> a rdf:Property ;
+    rdfs:label "LastAssessmentReport" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/LongName> a rdf:Property ;
+    rdfs:label "LongName" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MaintenanceLevel> a rdf:Property ;
+    rdfs:label "MaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MeanTimeToRepair> a rdf:Property ;
+    rdfs:label "MeanTimeToRepair" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskConsequence> a rdf:Property ;
+    rdfs:label "MitigatedRiskConsequence" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskLikelihood> a rdf:Property ;
+    rdfs:label "MitigatedRiskLikelihood" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigatedRiskSignificance> a rdf:Property ;
+    rdfs:label "MitigatedRiskSignificance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationPlanned> a rdf:Property ;
+    rdfs:label "MitigationPlanned" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MitigationProposed> a rdf:Property ;
+    rdfs:label "MitigationProposed" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MonitoringType> a rdf:Property ;
+    rdfs:label "MonitoringType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    rdfs:label "Name" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NatureOfRisk> a rdf:Property ;
+    rdfs:label "NatureOfRisk" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NextAssessmentDate> a rdf:Property ;
+    rdfs:label "NextAssessmentDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    rdfs:label "ObjectType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/OutdoorEnvironment> a rdf:Property ;
+    rdfs:label "OutdoorEnvironment" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PerformanceMaintenanceLevel> a rdf:Property ;
+    rdfs:label "PerformanceMaintenanceLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProcessCapacity> a rdf:Property ;
+    rdfs:label "ProcessCapacity" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProcessItem> a rdf:Property ;
+    rdfs:label "ProcessItem" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ProcessPerformance> a rdf:Property ;
+    rdfs:label "ProcessPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PutIntoOperationDate> a rdf:Property ;
+    rdfs:label "PutIntoOperationDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/QualityOfComponents> a rdf:Property ;
+    rdfs:label "QualityOfComponents" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairContent> a rdf:Property ;
+    rdfs:label "RepairContent" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RepairDate> a rdf:Property ;
+    rdfs:label "RepairDate" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ReplacementLevel> a rdf:Property ;
+    rdfs:label "ReplacementLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskAssessmentMethodology> a rdf:Property ;
+    rdfs:label "RiskAssessmentMethodology" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskName> a rdf:Property ;
+    rdfs:label "RiskName" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/RiskType> a rdf:Property ;
+    rdfs:label "RiskType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TargetPerformance> a rdf:Property ;
+    rdfs:label "TargetPerformance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskConsequence> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskConsequence" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskLikelihood> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskLikelihood" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UnmitigatedRiskSignificance> a rdf:Property ;
+    rdfs:label "UnmitigatedRiskSignificance" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UpstreamConnections> a rdf:Property ;
+    rdfs:label "UpstreamConnections" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WorkExecutionLevel> a rdf:Property ;
+    rdfs:label "WorkExecutionLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDistributionSystemDRAINAGE> .
+

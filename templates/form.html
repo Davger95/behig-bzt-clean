@@ -1,80 +1,96 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="UTF-8">
-    <title>Submit IFC Class</title>
-    <style>
-        body { font-family: sans-serif; margin: 2em; max-width: 700px; }
-        label { display: block; margin-top: 1em; font-weight: bold; }
-        input, select, textarea { width: 100%; padding: 0.5em; }
-        button { margin-top: 1.5em; padding: 0.7em; font-weight: bold; }
-        .message { margin-top: 2em; color: green; }
-    </style>
+    <title>Class Submission</title>
     <script>
-        // Load IFC entities into dropdown on page load
-        document.addEventListener("DOMContentLoaded", async () => {
-            const select = document.getElementById("superclass");
-            try {
-                const response = await fetch("/ifc-entities");
-                const data = await response.json();
-                select.innerHTML = '<option value="">-- Select an IFC Entity --</option>';
-                data.forEach(item => {
-                    const option = document.createElement("option");
-                    option.value = item.uri;
-                    option.textContent = item.label;
-                    select.appendChild(option);
-                });
-            } catch (e) {
-                select.innerHTML = '<option value="">⚠️ Failed to load entities</option>';
-            }
-        });
+    document.addEventListener("DOMContentLoaded", async () => {
+        const select = document.getElementById("superclass");
+        try {
+            const response = await fetch("/ifc-entities");
+            const data = await response.json();
+            select.innerHTML = '<option value="">-- Select an IFC Entity --</option>';
+            data.forEach(item => {
+                const option = document.createElement("option");
+                option.value = item.uri;
+                option.textContent = item.label;
+                select.appendChild(option);
+            });
+        } catch (e) {
+            select.innerHTML = '<option value="">⚠️ Failed to load entities</option>';
+        }
+    });
+    </script>
 
-        function toggleReferenceField() {
-            const layer = document.getElementById("layer").value;
-            const refField = document.getElementById("reference_field");
-            refField.style.display = (layer === "Harmonised") ? "block" : "none";
+    <script>
+        async function loadProperties() {
+            const select = document.getElementById("superclass");
+            const classUri = select.value;
+            const container = document.getElementById("existing-properties");
+
+            if (!classUri) {
+                container.innerHTML = "";
+                return;
+            }
+
+            const response = await fetch(`/ifc-properties?class_uri=${encodeURIComponent(classUri)}`);
+            const data = await response.json();
+
+            if (data.status === "ok") {
+                container.innerHTML = `
+                    <h4>✅ Existing Properties (from ${data.source})</h4>
+                    <ul>
+                        ${data.properties.map(p => `<li>${p.label} (${p.uri})</li>`).join("")}
+                    </ul>
+                `;
+            } else if (data.status === "no-linked-properties") {
+                container.innerHTML = `
+                    <h4>⚠️ No linked properties found in ${data.source}</h4>
+                    <p>Please define properties according to ISO 23386 below.</p>
+                `;
+            } else {
+                container.innerHTML = `<p style="color: red;">Error: ${data.message}</p>`;
+            }
         }
     </script>
 </head>
 <body>
-    <h1>IFC Class Submission</h1>
+    <h2>Submit a New Class</h2>
+    {% if message %}
+        <p style="color: green;">{{ message }}</p>
+    {% endif %}
 
-    <form method="post" action="/submit">
-        <label for="class_name">Class Name (e.g., MyWallType)</label>
-        <input type="text" name="class_name" required>
+    <form action="/submit" method="post">
+        <label>Class Name:</label><br>
+        <input type="text" name="class_name" required><br><br>
 
-        <label for="class_label">Label (e.g., Wall - Type A)</label>
-        <input type="text" name="class_label" required>
+        <label>Class Label:</label><br>
+        <input type="text" name="class_label" required><br><br>
 
-        <label for="layer">Catalogue Layer</label>
-        <select name="layer" id="layer" onchange="toggleReferenceField()" required>
-            <option value="">-- Select Layer --</option>
+        <label>Catalogue Layer:</label><br>
+        <select name="layer" required>
             <option value="Harmonised">Harmonised</option>
             <option value="Domain">Domain</option>
             <option value="Organisational">Organisational</option>
-        </select>
+        </select><br><br>
 
-        <div id="reference_field" style="display: none;">
-            <label for="reference">Reference Document (for Harmonised)</label>
-            <input type="text" name="reference">
-        </div>
-
-        <label for="superclass">IFC Superclass</label>
-        <select name="superclass" id="superclass" required>
+        <label>IFC Superclass:</label><br>
+        <select name="superclass" id="superclass" onchange="loadProperties()" required>
             <option value="">-- Loading IFC Entities... --</option>
         </select>
 
-        <label for="required_properties">Required Properties (comma-separated BSDD IDs)</label>
-        <textarea name="required_properties" rows="2"></textarea>
 
-        <label for="optional_properties">Optional Properties (comma-separated BSDD IDs)</label>
-        <textarea name="optional_properties" rows="2"></textarea>
+        <div id="existing-properties" style="border: 1px solid #ccc; padding: 10px;"></div><br>
 
-        <button type="submit">💾 Submit</button>
+        <label>Reference Document (optional):</label><br>
+        <input type="text" name="reference"><br><br>
+
+        <label>Required Properties (comma-separated):</label><br>
+        <input type="text" name="required_properties"><br><br>
+
+        <label>Optional Properties (comma-separated):</label><br>
+        <input type="text" name="optional_properties"><br><br>
+
+        <button type="submit">Submit</button>
     </form>
-
-    {% if message %}
-        <div class="message">{{ message }}</div>
-    {% endif %}
 </body>
 </html>

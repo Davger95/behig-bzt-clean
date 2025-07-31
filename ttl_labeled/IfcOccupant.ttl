@@ -1,0 +1,92 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ActorCategory> a rdf:Property ;
+    rdfs:label "ActorCategory" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/AddressLines> a rdf:Property ;
+    rdfs:label "AddressLines" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Country> a rdf:Property ;
+    rdfs:label "Country" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Description> a rdf:Property ;
+    rdfs:label "Description" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ElectronicMailAddresses> a rdf:Property ;
+    rdfs:label "ElectronicMailAddresses" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/FacsimileNumbers> a rdf:Property ;
+    rdfs:label "FacsimileNumbers" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/GlobalId> a rdf:Property ;
+    rdfs:label "GlobalId" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/InternalLocation> a rdf:Property ;
+    rdfs:label "InternalLocation" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/MessagingIDs> a rdf:Property ;
+    rdfs:label "MessagingIDs" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Name> a rdf:Property ;
+    rdfs:label "Name" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/NumberOfActors> a rdf:Property ;
+    rdfs:label "NumberOfActors" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/ObjectType> a rdf:Property ;
+    rdfs:label "ObjectType" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PagerNumber> a rdf:Property ;
+    rdfs:label "PagerNumber" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PostalBox> a rdf:Property ;
+    rdfs:label "PostalBox" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/PostalCode> a rdf:Property ;
+    rdfs:label "PostalCode" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Purpose> a rdf:Property ;
+    rdfs:label "Purpose" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Region> a rdf:Property ;
+    rdfs:label "Region" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/SkillLevel> a rdf:Property ;
+    rdfs:label "SkillLevel" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/TelephoneNumbers> a rdf:Property ;
+    rdfs:label "TelephoneNumbers" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/Town> a rdf:Property ;
+    rdfs:label "Town" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/UserDefinedPurpose> a rdf:Property ;
+    rdfs:label "UserDefinedPurpose" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/WWWHomePageURL> a rdf:Property ;
+    rdfs:label "WWWHomePageURL" ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupant> .
+
