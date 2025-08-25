@@ -1,0 +1,173 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ActorCategory a bsdd:Property ;
+    rdfs:label "Actor Category"@en ;
+    bsdd:definition "Designation of the category into which the actors in the population belong."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActorCommon .
+
+ex:AddressLines a bsdd:Property ;
+    rdfs:label "Address Lines"@en ;
+    bsdd:definition "The postal address."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Country a bsdd:Property ;
+    rdfs:label "Country"@en ;
+    bsdd:definition "The two letter country code (from ISO 3166)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes,
+        pset:Pset_Address .
+
+ex:ElectronicMailAddresses a bsdd:Property ;
+    rdfs:label "Electronic Mail Addresses"@en ;
+    bsdd:definition "The list of Email addresses at which Email messages may be received."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:FacsimileNumbers a bsdd:Property ;
+    rdfs:label "Facsimile Numbers"@en ;
+    bsdd:definition "The list of fax numbers at which fax messages may be received."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:InternalLocation a bsdd:Property ;
+    rdfs:label "Internal Location"@en ;
+    bsdd:definition "An organization defined address for internal mail delivery."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:MessagingIDs a bsdd:Property ;
+    rdfs:label "Messaging Ids"@en ;
+    bsdd:definition "IDs or addresses for any other means of telecommunication, for example instant messaging, voice-over-IP, or file transfer protocols.,,."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:NumberOfActors a bsdd:Property ;
+    rdfs:label "Number of Actors"@en ;
+    bsdd:definition "The number of actors that are to be dealt with together in the population."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ActorCommon .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:PagerNumber a bsdd:Property ;
+    rdfs:label "Pager Number"@en ;
+    bsdd:definition "The pager number at which paging messages may be received."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:PostalBox a bsdd:Property ;
+    rdfs:label "Postal Box"@en ;
+    bsdd:definition "An address that is implied by an identifiable mail drop."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:PostalCode a bsdd:Property ;
+    rdfs:label "Postal Code"@en ;
+    bsdd:definition "The code that is used by the country's postal service."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Purpose a bsdd:Property ;
+    rdfs:label "Purpose"@en ;
+    bsdd:definition "Indication of the purpose of this object"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Region a bsdd:Property ;
+    rdfs:label "Region"@en ;
+    bsdd:definition "The name of a region."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:SkillLevel a bsdd:Property ;
+    rdfs:label "Skill Level"@en ;
+    bsdd:definition "Skill level exhibited by the actor and which indicates an extent of their capability to perform actions on the artefacts upon which they can act."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActorCommon .
+
+ex:TelephoneNumbers a bsdd:Property ;
+    rdfs:label "Telephone Numbers"@en ;
+    bsdd:definition "The list of telephone numbers at which telephone messages may be received."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:Town a bsdd:Property ;
+    rdfs:label "Town"@en ;
+    bsdd:definition "The name of a town."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:UserDefinedPurpose a bsdd:Property ;
+    rdfs:label "User Defined Purpose"@en ;
+    bsdd:definition "Allows for specification of user specific purpose of the address beyond the enumeration values provided by [[Purpose]] attribute of type IfcAddressTypeEnum. When a value is provided for attribute [[UserDefinedPurpose]], in parallel the attribute [[Purpose]] shall have enumeration value [[USERDEFINED]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+ex:WWWHomePageURL a bsdd:Property ;
+    rdfs:label "WWW Home Page URL"@en ;
+    bsdd:definition "The world wide web address at which the preliminary page of information for the person or organization can be located."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Address .
+
+pset:Pset_ActorCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ActorCommon"@en .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+pset:Pset_Address a bsdd:PropertySet ;
+    rdfs:label "Pset_Address"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcOccupantOWNER> a bsdd:Class ;
+    rdfs:label "Owner"@en ;
+    bsdd:definition "Actor that owns a property."@en .
+

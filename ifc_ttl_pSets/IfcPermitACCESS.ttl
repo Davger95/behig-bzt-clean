@@ -1,0 +1,92 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:EndDate a bsdd:Property ;
+    rdfs:label "End Date"@en ;
+    bsdd:definition "Date and time at which the permit ceases to be valid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:EscortRequirement a bsdd:Property ;
+    rdfs:label "Escort Requirement"@en ;
+    bsdd:definition "Indicates whether or not an escort is required to accompany persons carrying out a work order at or to/from the place of work (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Identification a bsdd:Property ;
+    rdfs:label "Identification"@en ;
+    bsdd:definition "An identifying designation given to a control; It is the identifier at the occurrence level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:LongDescription a bsdd:Property ;
+    rdfs:label "Long Description"@en ;
+    bsdd:definition "An extended description or narrative that may be provided.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:SpecialRequirements a bsdd:Property ;
+    rdfs:label "Special Requirements"@en ;
+    bsdd:definition "Any additional special requirements that need to be included in the permit to work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:StartDate a bsdd:Property ;
+    rdfs:label "Start Date"@en ;
+    bsdd:definition "Date and time from which the permit becomes valid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+pset:Pset_Permit a bsdd:PropertySet ;
+    rdfs:label "Pset_Permit"@en .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcPermitACCESS> a bsdd:Class ;
+    rdfs:label "Access"@en ;
+    bsdd:definition "Enables access to an identified area."@en .
+

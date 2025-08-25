@@ -1,5 +1,6 @@
 import requests
 import os
+import json
 from rdflib import Graph, Namespace, Literal, URIRef
 from rdflib.namespace import RDF, RDFS
 
@@ -8,7 +9,7 @@ BSDD_API_BASE = "https://api.bsdd.buildingsmart.org/api/4.0"
 IFC43_DICTIONARY_URI = "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3"
 IFC43_PROP_PREFIX = "https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/prop/#Property"
 
-OUTPUT_DIR = "../ttl_exports_v4"
+OUTPUT_DIR = "../ttl_properties_with_pset"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # --- Namespaces ---
@@ -60,6 +61,19 @@ def write_class_ttl(class_data):
         g.add((prop_uri, RDF.type, BSDD.Property))
         g.add((prop_uri, RDFS.label, Literal(prop.get("name", "Unnamed Property"), lang="en")))
         g.add((prop_uri, BSDD.domainClass, class_uri))
+
+        # ✅ Add definition if available
+        if prop.get("definition"):
+            g.add((prop_uri, BSDD.definition, Literal(prop["definition"], lang="en")))
+
+        # ✅ Add dataType if available
+        if prop.get("dataType"):
+            g.add((prop_uri, BSDD.hasDataType, Literal(prop["dataType"])))
+
+        # ✅ NEW: Add propertySet if available
+        if prop.get("propertySet"):
+            g.add((prop_uri, BSDD.propertySet, Literal(prop["propertySet"])))
+
         count += 1
 
     if count > 0:

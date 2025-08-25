@@ -1,0 +1,25 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix pd:   <http://example.org/propdict#> .
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Validate bSDD-style properties (both local and official IRIs)
+# Target: anything that asserts a domainClass (covers local prop:* and official bSDD properties).
+pd:BSDDPropertyShape a sh:NodeShape ;
+  sh:targetSubjectsOf bsdd:domainClass ;
+
+  sh:property [
+    sh:path bsdd:domainClass ;
+    sh:description "Every property must declare exactly one IFC domain class." ;
+    sh:minCount 1 ; sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:severity sh:Violation
+  ] ;
+
+  sh:property [
+    sh:path bsdd:propertySet ;
+    sh:description "Every property must declare exactly one property set." ;
+    sh:minCount 1 ; sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:severity sh:Violation
+  ] .

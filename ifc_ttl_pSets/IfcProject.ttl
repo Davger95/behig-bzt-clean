@@ -1,0 +1,97 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:FundingSource a bsdd:Property ;
+    rdfs:label "Funding Source"@en ;
+    bsdd:definition "Investment funding source"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:LongName a bsdd:Property ;
+    rdfs:label "Long Name"@en ;
+    bsdd:definition "Long name for the context as used for reference purposes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:NetEarnedValue a bsdd:Property ;
+    rdfs:label "Net Earned Value"@en ;
+    bsdd:definition "Net earned value"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:PaybackPeriod a bsdd:Property ;
+    rdfs:label "Payback Period"@en ;
+    bsdd:definition "Payback period of investment"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+ex:Phase a bsdd:Property ;
+    rdfs:label "Phase"@en ;
+    bsdd:definition "[[Current]] project phase, or life-cycle phase of this project. Applicable values have to be agreed upon by view definitions or implementer agreements."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:ProjectInvestmentEstimate a bsdd:Property ;
+    rdfs:label "Project Investment Estimate"@en ;
+    bsdd:definition "Estimate of investment cost"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+ex:ProjectType a bsdd:Property ;
+    rdfs:label "Project Type"@en ;
+    bsdd:definition "Additional typing of a project"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+ex:ROI a bsdd:Property ;
+    rdfs:label "Roi"@en ;
+    bsdd:definition "Return on Investment"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProjectCommon .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+pset:Pset_ProjectCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ProjectCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProject> a bsdd:Class ;
+    rdfs:label "Project"@en ;
+    bsdd:definition "[[IfcProject]] establishes the context for information to be exchanged or shared, and it may represent a construction project but does not have to. The [[IfcProject]]'s main purpose in an exchange structure is to provide the root instance and the context for all other information items included."@en .
+

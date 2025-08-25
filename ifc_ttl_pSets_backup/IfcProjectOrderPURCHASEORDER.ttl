@@ -1,0 +1,71 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:Identification a bsdd:Property ;
+    rdfs:label "Identification"@en ;
+    bsdd:definition "An identifying designation given to a control; It is the identifier at the occurrence level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:IsFOB a bsdd:Property ;
+    rdfs:label "Is Fob"@en ;
+    bsdd:definition "Indication of whether contents of the purchase order are delivered 'Free on Board' (= True) or not (= False). FOB is a shipping term which indicates that the supplier pays the shipping costs (and usually also the insurance costs) from the point of manufacture to a specified destination, at which point the buyer takes responsibility."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet "Pset_ProjectOrderPurchaseOrder" .
+
+ex:LongDescription a bsdd:Property ;
+    rdfs:label "Long Description"@en ;
+    bsdd:definition "An extended description or narrative that may be provided.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+ex:ShipMethod a bsdd:Property ;
+    rdfs:label "Ship Method"@en ;
+    bsdd:definition "Method of shipping that will be used for goods or services."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Pset_ProjectOrderPurchaseOrder" .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet "Attributes" .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcProjectOrderPURCHASEORDER> a bsdd:Class ;
+    rdfs:label "Purchase Order"@en ;
+    bsdd:definition "An instruction to purchase goods and/or services and a description of the goods and/or services to be purchased that is to be performed."@en .
+

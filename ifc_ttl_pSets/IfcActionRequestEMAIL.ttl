@@ -1,0 +1,84 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Identification a bsdd:Property ;
+    rdfs:label "Identification"@en ;
+    bsdd:definition "An identifying designation given to a control; It is the identifier at the occurrence level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:LongDescription a bsdd:Property ;
+    rdfs:label "Long Description"@en ;
+    bsdd:definition "An extended description or narrative that may be provided.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:RequestComments a bsdd:Property ;
+    rdfs:label "Request Comments"@en ;
+    bsdd:definition "Comments that may be made on the request."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+ex:RequestSourceLabel a bsdd:Property ;
+    rdfs:label "Request Source Label"@en ;
+    bsdd:definition "A specific name or label that further qualifies the identity of a request source. In the event of an email, this may be the email address."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+ex:RequestSourceName a bsdd:Property ;
+    rdfs:label "Request Source Name"@en ;
+    bsdd:definition "The person making the request, where known."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+pset:Pset_ActionRequest a bsdd:PropertySet ;
+    rdfs:label "Pset_ActionRequest"@en .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcActionRequestEMAIL> a bsdd:Class ;
+    rdfs:label "Email"@en ;
+    bsdd:definition "Request was made through email."@en .
+

@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
+<style>
+.pset-block { border: 1px solid #ddd; border-radius: 8px; margin: 8px 0; }
+.pset-header div:nth-child(2) {
+  font-size: 0.8em;
+  color: #666;
+  font-weight: normal;
+}
+.pset-body { padding: 8px 16px; }
+</style>
     <title>Class Submission</title>
     <script>
     document.addEventListener("DOMContentLoaded", async () => {
@@ -22,36 +31,92 @@
     </script>
 
     <script>
-        async function loadProperties() {
-            const select = document.getElementById("superclass");
-            const classUri = select.value;
-            const container = document.getElementById("existing-properties");
+async function loadPsets() {
+    const select = document.getElementById("superclass");
+    const classUri = select.value;
+    const container = document.getElementById("existing-properties");
 
-            if (!classUri) {
-                container.innerHTML = "";
-                return;
+    if (!classUri) {
+        container.innerHTML = "";
+        return;
+    }
+
+    container.innerHTML = "<p>Loading property sets…</p>";
+    const res = await fetch(`/ifc-psets?class_uri=${encodeURIComponent(classUri)}`);
+    const data = await res.json();
+
+    if (data.status !== "ok" || !data.psets?.length) {
+        container.innerHTML = "<h4>⚠️ No properties found.</h4>";
+        return;
+    }
+
+    // Build accordion
+    container.innerHTML = `
+      <h4>✅ Property Sets</h4>
+      <div id="psetAccordion"></div>
+    `;
+    const acc = document.getElementById("psetAccordion");
+
+    data.psets.forEach(pset => {
+        const wrapper = document.createElement("div");
+        wrapper.className = "pset-block";
+
+        const header = document.createElement("button");
+        header.className = "pset-header";
+        header.setAttribute("data-uri", pset.uri || "");
+        header.setAttribute("aria-expanded", "false");
+
+        // Title line
+        const titleLine = document.createElement("div");
+        titleLine.style.fontWeight = "600";
+        titleLine.textContent = `${pset.label} (${pset.count})`;
+
+        // Subtitle line (URI or "(no URI)")
+        const subtitle = document.createElement("div");
+        subtitle.className = "pset-subtitle";
+        subtitle.textContent = pset.uri ? pset.uri : "(no URI)";
+
+        header.appendChild(titleLine);
+        header.appendChild(subtitle);
+
+
+        const body = document.createElement("div");
+        body.className = "pset-body";
+        body.hidden = true;
+
+        header.addEventListener("click", async () => {
+            const expanded = header.getAttribute("aria-expanded") === "true";
+            if (!expanded && body.childElementCount === 0) {
+                const qs = new URLSearchParams({ class_uri: classUri });
+                if (pset.uri) qs.append("pset_uri", pset.uri);
+                const propsRes = await fetch(`/ifc-pset-properties?${qs.toString()}`);
+                const propsData = await propsRes.json();
+
+                body.innerHTML = "";
+                if (propsData.status === "ok") {
+                    const ul = document.createElement("ul");
+                    propsData.properties.forEach(p => {
+                        const li = document.createElement("li");
+                        li.textContent = p.label;
+                        li.dataset.uri = p.uri;
+                        ul.appendChild(li);
+                    });
+                    body.appendChild(ul);
+                } else {
+                    body.textContent = "Failed to load properties.";
+                }
             }
+            body.hidden = expanded;
+            header.setAttribute("aria-expanded", String(!expanded));
+        });
 
-            const response = await fetch(`/ifc-properties?class_uri=${encodeURIComponent(classUri)}`);
-            const data = await response.json();
+        wrapper.appendChild(header);
+        wrapper.appendChild(body);
+        acc.appendChild(wrapper);
+    });
+}
+</script>
 
-            if (data.status === "ok") {
-                container.innerHTML = `
-                    <h4>✅ Existing Properties (from ${data.source})</h4>
-                    <ul>
-                        ${data.properties.map(p => `<li>${p.label} (${p.uri})</li>`).join("")}
-                    </ul>
-                `;
-            } else if (data.status === "no-linked-properties") {
-                container.innerHTML = `
-                    <h4>⚠️ No linked properties found in ${data.source}</h4>
-                    <p>Please define properties according to ISO 23386 below.</p>
-                `;
-            } else {
-                container.innerHTML = `<p style="color: red;">Error: ${data.message}</p>`;
-            }
-        }
-    </script>
 </head>
 <body>
     <h2>Submit a New Class</h2>
@@ -74,12 +139,12 @@
         </select><br><br>
 
         <label>IFC Superclass:</label><br>
-        <select name="superclass" id="superclass" onchange="loadProperties()" required>
+        <select name="superclass" id="superclass" onchange="loadPsets()" required>
             <option value="">-- Loading IFC Entities... --</option>
         </select>
 
 
-        <div id="existing-properties" style="border: 1px solid #ccc; padding: 10px;"></div><br>
+        <div id="existing-properties" style="border: 1px solid #ccc; padding: 10px; border-radius: 8px; margin-top: 8px;"></div>
 
         <label>Reference Document (optional):</label><br>
         <input type="text" name="reference"><br><br>

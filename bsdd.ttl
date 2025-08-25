@@ -41,7 +41,11 @@ bsdd:source a rdf:Property ;
   rdfs:domain bsdd:Property ;
   rdfs:range xsd:string .
 
-bsdd:isPropertyOf a rdf:Property ;
-  rdfs:label "is property of classification"@en ;
+bsdd:propertySet a rdf:Property ;
+  rdfs:label "property set"@en ;
   rdfs:domain bsdd:Property ;
-  rdfs:range bsdd:Classification .
+  rdfs:range bsdd:PropertySet .
+
+bsdd:PropertySet a rdfs:Class ;
+  rdfs:label "bsDD Property Set"@en .
+

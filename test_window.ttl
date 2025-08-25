@@ -1,5 +1,0 @@
-@prefix ex: <http://example.org/propdict#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-
-ex:StandardWindow a owl:Class ;
-    ex:catalogueLayer ex:Harmonised .

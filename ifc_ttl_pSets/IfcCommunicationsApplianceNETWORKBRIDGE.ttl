@@ -1,0 +1,1499 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcceptanceDate a bsdd:Property ;
+    rdfs:label "Acceptance Date"@en ;
+    bsdd:definition "Date on which the element is accepted by the manager or administrator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_InstallationOccurrence .
+
+ex:AccidentResponse a bsdd:Property ;
+    rdfs:label "Accident Response"@en ;
+    bsdd:definition "Accident response chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AcquisitionDate a bsdd:Property ;
+    rdfs:label "Acquisition Date"@en ;
+    bsdd:definition "The date that the manufactured item was purchased."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence .
+
+ex:ArticleNumber a bsdd:Property ;
+    rdfs:label "Article Number"@en ;
+    bsdd:definition "Article number or reference that is be applied to a configured product according to a standard scheme for article number definition as defined by the manufacturer. It is often used as the purchasing number."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:AssemblyPlace a bsdd:Property ;
+    rdfs:label "Assembly Place"@en ;
+    bsdd:definition "Enumeration defining where the assembly is intended to take place, either in a factory, other offsite location or on the building site."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence,
+        pset:Pset_ManufacturerTypeInformation .
+
+ex:AssessmentCondition a bsdd:Property ;
+    rdfs:label "Assessment Condition"@en ;
+    bsdd:definition "The overall condition of a product based on an assessment of the contributions to the overall condition made by the various criteria considered. The meanings given to the values of assessed condition should be agreed and documented by local agreements. For instance, is overall condition measured on a scale of 1 - 10 or by assigning names such as Good, OK, Poor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssessmentDate a bsdd:Property ;
+    rdfs:label "Assessment Date"@en ;
+    bsdd:definition "Date on which the overall condition is assessed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssessmentDescription a bsdd:Property ;
+    rdfs:label "Assessment Description"@en ;
+    bsdd:definition "Qualitative description of the condition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssessmentFrequency a bsdd:Property ;
+    rdfs:label "Assessment Frequency"@en ;
+    bsdd:definition "Indicates how often the equipment should be assessed, to have a clear estimation on its working state, based on which the maintenance staff can decide whether it requires maintenance or requires to be updated or replaced."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssessmentMethod a bsdd:Property ;
+    rdfs:label "Assessment Method"@en ;
+    bsdd:definition "External reference to assessment method or application used to perform the assessment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssessmentType a bsdd:Property ;
+    rdfs:label "Assessment Type"@en ;
+    bsdd:definition "[[Category]] of latest condition assessment report of the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:AssetCriticality a bsdd:Property ;
+    rdfs:label "Asset Criticality"@en ;
+    bsdd:definition "Rating of the asset's criticality to the operation of the facility"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssetFrailty a bsdd:Property ;
+    rdfs:label "Asset F Rail TY"@en ;
+    bsdd:definition "Rating of the asset's frailty to breakage or deterioration"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssetIdentifier a bsdd:Property ;
+    rdfs:label "Asset Identifier"@en ;
+    bsdd:definition "A unique identification assigned to an asset that enables its differentiation from other assets."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionOccurence .
+
+ex:AssetPriority a bsdd:Property ;
+    rdfs:label "Asset Priority"@en ;
+    bsdd:definition "Combined criticality and frailty rating indicating the operational and maintenance priority of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssociatedActivity a bsdd:Property ;
+    rdfs:label "Associated Activity"@en ;
+    bsdd:definition "An indication or link to any associated activity or process that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:AssociatedLocation a bsdd:Property ;
+    rdfs:label "Associated Location"@en ;
+    bsdd:definition "An indication or link to any associated location or space that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:AssociatedProduct a bsdd:Property ;
+    rdfs:label "Associated Product"@en ;
+    bsdd:definition "An indication or link to any associated product or material that may trigger the hazard. If used directly on an annotation or semantic object. for an alternative see group use encoding template"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:AtmosphericAcidification a bsdd:Property ;
+    rdfs:label "Atmospheric Acidification"@en ;
+    bsdd:definition "Quantity of gases responsible for the atmospheric acidification calculated in equivalent SO2."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:AtmosphericAcidificationPerUnit a bsdd:Property ;
+    rdfs:label "Atmospheric Acidification Per Unit"@en ;
+    bsdd:definition "Quantity of gases responsible for the atmospheric acidification calculated in equivalent SO2"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:BarCode a bsdd:Property ;
+    rdfs:label "Bar Code"@en ;
+    bsdd:definition "The identity of the bar code given to an occurrence of the product."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence .
+
+ex:BatchReference a bsdd:Property ;
+    rdfs:label "Batch Reference"@en ;
+    bsdd:definition "The identity of the batch reference from which an occurrence of a product is taken."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence .
+
+ex:CarbonDioxideEmissions a bsdd:Property ;
+    rdfs:label "Carbon Dioxide Emissions"@en ;
+    bsdd:definition "Rate of emission of carbon dioxide"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalEmissions .
+
+ex:ClimateChange a bsdd:Property ;
+    rdfs:label "Climate Change"@en ;
+    bsdd:definition "Quantity of greenhouse gases emitted calculated in equivalent CO2."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:ClimateChangePerUnit a bsdd:Property ;
+    rdfs:label "Climate Change Per Unit"@en ;
+    bsdd:definition "Quantity of greenhouse gases emitted calculated in equivalent CO2"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:ConditionDisposalLevel a bsdd:Property ;
+    rdfs:label "Condition Disposal Level"@en ;
+    bsdd:definition "Condition that will trigger a disposal process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Condition Maintenance Level"@en ;
+    bsdd:definition "Condition that will trigger maintenance"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionReplacementLevel a bsdd:Property ;
+    rdfs:label "Condition Re Placement Level"@en ;
+    bsdd:definition "Condition that will trigger a replacement process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionTargetPerformance a bsdd:Property ;
+    rdfs:label "Condition Target Performance"@en ;
+    bsdd:definition "Target condition of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConductorFunction a bsdd:Property ;
+    rdfs:label "Conductor Function"@en ;
+    bsdd:definition "Indicates function of the conductors to which the load is connected. Where L1, L2 and L3 represent the phase lines according to IEC 60446 notation (sometimes phase lines may be referenced by color Red, Blue, Yellow or by number 1, 2, 3 etc). Protective Earth is sometimes also known as CPC or common protective conductor. Note that for an electrical device, a set of line conductor functions may be applied."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:CyclicPath a bsdd:Property ;
+    rdfs:label "Cyclic Path"@en ;
+    bsdd:definition "angle table of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:CyclicRange a bsdd:Property ;
+    rdfs:label "Cyclic Range"@en ;
+    bsdd:definition "Identifies the angular range of the kinematic behaviour"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:DisposalLevel a bsdd:Property ;
+    rdfs:label "Disposal Level"@en ;
+    bsdd:definition "[[Performance]] level at which disposal takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerPerformance .
+
+ex:Duration a bsdd:Property ;
+    rdfs:label "Duration"@en ;
+    bsdd:definition "[[Duration]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:DurationDisposalLevel a bsdd:Property ;
+    rdfs:label "Duration Disposal Level"@en ;
+    bsdd:definition "[[Duration]] interval at which disposal is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerDuration .
+
+ex:DurationMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Duration Maintenance Level"@en ;
+    bsdd:definition "[[Duration]] interval at which maintenance is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerDuration .
+
+ex:DurationReplacementLevel a bsdd:Property ;
+    rdfs:label "Duration Re Placement Level"@en ;
+    bsdd:definition "[[Duration]] interval at which replacement is performed"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerDuration .
+
+ex:DurationTargetPerformance a bsdd:Property ;
+    rdfs:label "Duration Target Performance"@en ;
+    bsdd:definition "Target time to failure of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerDuration .
+
+ex:EarthingStyle a bsdd:Property ;
+    rdfs:label "Earthing Style"@en ;
+    bsdd:definition "Indicates the earthing style of the electric device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:ElectroMagneticStandardsCompliance a bsdd:Property ;
+    rdfs:label "Electro Magnetic Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to electro magnetic related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:ElementType a bsdd:Property ;
+    rdfs:label "Element Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute 'PredefinedType' is set to [[USERDEFINED]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:ElevationalFlatness a bsdd:Property ;
+    rdfs:label "Elevational Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the elevational surface in ZX, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:EnergyConsumption a bsdd:Property ;
+    rdfs:label "Energy Consumption"@en ;
+    bsdd:definition "Annual energy consumption requirement"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnergyRequirements .
+
+ex:EnergyConversionEfficiency a bsdd:Property ;
+    rdfs:label "Energy Conversion Efficiency"@en ;
+    bsdd:definition "Measure of the efficiency of conversion of fuel energy to mechanical energy"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnergyRequirements .
+
+ex:EnergySourceLabel a bsdd:Property ;
+    rdfs:label "Energy Source Label"@en ;
+    bsdd:definition "[[Type]] of energy source e.g. [[Electricity]], Diesel, LPG etc. utilised by the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnergyRequirements .
+
+ex:Eutrophication a bsdd:Property ;
+    rdfs:label "Eutrophication"@en ;
+    bsdd:definition "Quantity of eutrophicating compounds calculated in equivalent PO4."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:EutrophicationPerUnit a bsdd:Property ;
+    rdfs:label "Eutrophication Per Unit"@en ;
+    bsdd:definition "Quantity of eutrophicating compounds calculated in equivalent PO4"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:Exclusions a bsdd:Property ;
+    rdfs:label "Exclusions"@en ;
+    bsdd:definition "Items, conditions or actions that may be excluded from the warranty or that may cause the warranty to become void."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:ExpectedServiceLife a bsdd:Property ;
+    rdfs:label "Expected Service Life"@en ;
+    bsdd:definition "Expected service life in years."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:ExplosiveAtmosphereStandardsCompliance a bsdd:Property ;
+    rdfs:label "Explosive Atmosphere Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to explosive atmosphere related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:FireProofingStandardsCompliance a bsdd:Property ;
+    rdfs:label "Fire P Roofing Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to fire proofing related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:FunctionalUnitReference a bsdd:Property ;
+    rdfs:label "Function Al Unit Reference"@en ;
+    bsdd:definition "Reference to a database or a classification"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:GlobalTradeItemNumber a bsdd:Property ;
+    rdfs:label "Global Trade Item Number"@en ;
+    bsdd:definition "The Global Trade Item Number (GTIN) is an identifier for trade items developed by GS1 (www.gs1.org)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:GrossSurfaceArea a bsdd:Property ;
+    rdfs:label "Gross Surface Area"@en ;
+    bsdd:definition "Total gross area of the object, normally generated as perimeter * length + 2 * cross section area. It is the sum of [[OuterSurfaceArea]] + (2 x [[CrossSectionArea]]) and shall only be given, if the [[OuterSurfaceArea]] and [[CrossSectionArea]] cannot be established separately."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:GrossVolume a bsdd:Property ;
+    rdfs:label "Gross Volume"@en ;
+    bsdd:definition "Total gross volume of the object. Openings, recesses, enclosed objects and projections are not taken into account."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:GrossWeight a bsdd:Property ;
+    rdfs:label "Gross Weight"@en ;
+    bsdd:definition "Total Gross [[Weight]] of the object without any add-on parts and not taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_CommunicationsApplianceBaseQuantities .
+
+ex:HasProtectiveEarth a bsdd:Property ;
+    rdfs:label "Has Protective Earth"@en ;
+    bsdd:definition "Indicates whether the object has a protective earth connection (=TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:HazardousWaste a bsdd:Property ;
+    rdfs:label "Hazardous Waste"@en ;
+    bsdd:definition "Quantity of hazardous waste generated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:HazardousWastePerUnit a bsdd:Property ;
+    rdfs:label "Hazardous Waste Per Unit"@en ;
+    bsdd:definition "Quantity of hazardous waste generated"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:HeatDissipation a bsdd:Property ;
+    rdfs:label "Heat Dissipation"@en ;
+    bsdd:definition "Indicates the heat dissipation of the electric device measured in power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:HorizontalFlatness a bsdd:Property ;
+    rdfs:label "Horizontal Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the horizontal surface in XY, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:HorizontalOrthogonality a bsdd:Property ;
+    rdfs:label "Horizontal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in X, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:HorizontalStraightness a bsdd:Property ;
+    rdfs:label "Horizontal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in X, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:HorizontalTolerance a bsdd:Property ;
+    rdfs:label "Horizontal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in X, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:HorizontalUncertainty a bsdd:Property ;
+    rdfs:label "Horizontal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in X, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:IK_Code a bsdd:Property ;
+    rdfs:label "Ik Code"@en ;
+    bsdd:definition "IK Code according to IEC 62262 (2002) is a numeric classification for the degree of protection provided by enclosures for electrical equipment against external mechanical impacts."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:IP_Code a bsdd:Property ;
+    rdfs:label "IP Code"@en ;
+    bsdd:definition "IP Code, the International Protection Marking, IEC 60529), classifies and rates the degree of protection provided against intrusion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:IndicatorsUnit a bsdd:Property ;
+    rdfs:label "Indicators Unit"@en ;
+    bsdd:definition "The unit of the quantity the environmental indicators values are related with."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:InertWaste a bsdd:Property ;
+    rdfs:label "Inert Waste"@en ;
+    bsdd:definition "Quantity of inert waste generated ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:InertWastePerUnit a bsdd:Property ;
+    rdfs:label "Inert Waste Per Unit"@en ;
+    bsdd:definition "Quantity of inert waste generated"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:InstallationDate a bsdd:Property ;
+    rdfs:label "Installation Date"@en ;
+    bsdd:definition "Date on which the element is installed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionOccurence,
+        pset:Pset_InstallationOccurrence .
+
+ex:InsulationStandardClass a bsdd:Property ;
+    rdfs:label "Insulation Standard Class"@en ;
+    bsdd:definition "Insulation standard classes provides basic protection information against electric shock. Defines levels of insulation required in terms of constructional requirements (creepage and clearance distances) and electrical requirements (compliance with electric strength tests). Basic insulation is considered to be shorted under single fault conditions. The actual values required depend on the working voltage to which the insulation is subjected, as well as other factors. Also indicates whether the electrical device has a protective earth connection."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:IsExtendedWarranty a bsdd:Property ;
+    rdfs:label "Is Extended Warranty"@en ;
+    bsdd:definition "Indication of whether this is an extended warranty whose duration is greater than that normally assigned to an artefact (=TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:LastAssessmentReport a bsdd:Property ;
+    rdfs:label "Last Assessment Report"@en ;
+    bsdd:definition "Reference to latest condition (state of health) report."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:LeadInTime a bsdd:Property ;
+    rdfs:label "Lead In Time"@en ;
+    bsdd:definition "Lead in time before start of process."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:LeadOutTime a bsdd:Property ;
+    rdfs:label "Lead Out Time"@en ;
+    bsdd:definition "Lead out time after end of process."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:LifeCyclePhase a bsdd:Property ;
+    rdfs:label "Life Cycle Phase"@en ;
+    bsdd:definition "The whole life cycle or only a given phase from which environmental data are valid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:LightningProtectionStandardsCompliance a bsdd:Property ;
+    rdfs:label "Lightning Protection Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to lightning protection related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:LinearPath a bsdd:Property ;
+    rdfs:label "Linear Path"@en ;
+    bsdd:definition "distance table of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:LinearRange a bsdd:Property ;
+    rdfs:label "Linear Range"@en ;
+    bsdd:definition "Identifies the linear range of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:LinearUncertainty a bsdd:Property ;
+    rdfs:label "Linear Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the overall shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:Manufacturer a bsdd:Property ;
+    rdfs:label "Manufacturer"@en ;
+    bsdd:definition "The organization that manufactured and/or assembled the item."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:ManufacturingDate a bsdd:Property ;
+    rdfs:label "Manufacturing Date"@en ;
+    bsdd:definition "Date on which the element was manufactured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence .
+
+ex:MaximumAngularVelocity a bsdd:Property ;
+    rdfs:label "Maximum Angular Velocity"@en ;
+    bsdd:definition "Identifies the maximum angular velocity of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MaximumAtmosphericPressure a bsdd:Property ;
+    rdfs:label "Maximum Atmospheric Pressure"@en ;
+    bsdd:definition "Maximum level of atmospheric pressure that the equipment can operate effectively in."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:MaximumConstantSpeed a bsdd:Property ;
+    rdfs:label "Maximum Constant Speed"@en ;
+    bsdd:definition "Identifies the maximum constant speed over the kinematic path."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MaximumRainIntensity a bsdd:Property ;
+    rdfs:label "Maximum Rain Intensity"@en ;
+    bsdd:definition "Maximum level of rain intensity that the equipment can operate effectively in. It is usually measured in millimeter per hour (mm/h)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:MaximumSolarRadiation a bsdd:Property ;
+    rdfs:label "Maximum Solar Radiation"@en ;
+    bsdd:definition "Maximum level of solar irradiance that the equipment can operate effectively in. This is usually tested and measured by a national or international standard. The value indicates power density measured in watt per square meter (w/m2)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:MaximumWindSpeed a bsdd:Property ;
+    rdfs:label "Maximum Wind Speed"@en ;
+    bsdd:definition "Maximum resistance to wind load exposure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:MeanTimeBetweenFailure a bsdd:Property ;
+    rdfs:label "Mean Time Between Failure"@en ;
+    bsdd:definition "The average time duration between instances of failure of a product."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ServiceLife .
+
+ex:MeanTimeToRepair a bsdd:Property ;
+    rdfs:label "Mean Time to Repair"@en ;
+    bsdd:definition "Mean time to repair."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RepairOccurrence .
+
+ex:MinimumTime a bsdd:Property ;
+    rdfs:label "Minimum Time"@en ;
+    bsdd:definition "Identifies the minimum time for the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Mitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:MitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Mitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard given the planned mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:MitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Mitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the mitigation of likelihood and consequence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:MitigationPlanned a bsdd:Property ;
+    rdfs:label "Mitigation Planned"@en ;
+    bsdd:definition "The planned (agreed and irrevocable) mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:MitigationProposed a bsdd:Property ;
+    rdfs:label "Mitigation Proposed"@en ;
+    bsdd:definition "Any proposed, but not yet agreed and irrevocable, mitigation of the likelhood and consequences of the hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:ModelLabel a bsdd:Property ;
+    rdfs:label "Model Label"@en ;
+    bsdd:definition "The descriptive model name of the product model (or product line) as assigned by the manufacturer of the manufactured item."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:ModelNumber a bsdd:Property ;
+    rdfs:label "Model Number"@en ;
+    bsdd:definition "The model number and/or unit designator assigned by the manufacturer of the manufactured item."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionOccurence .
+
+ex:ModelReference a bsdd:Property ;
+    rdfs:label "Model Reference"@en ;
+    bsdd:definition "The model number or designator of the product model (or product line) as assigned by the manufacturer of the manufactured item."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:MonitoringType a bsdd:Property ;
+    rdfs:label "Monitoring Type"@en ;
+    bsdd:definition "Monitoring strategy chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:NatureOfRisk a bsdd:Property ;
+    rdfs:label "Nature of Risk"@en ;
+    bsdd:definition "A description of the generic nature of the context or hazard that might be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:NetSurfaceArea a bsdd:Property ;
+    rdfs:label "Net Surface Area"@en ;
+    bsdd:definition "Net surface area of the object, normally generated as perimeter * length + 2 * cross section area taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:NetVolume a bsdd:Property ;
+    rdfs:label "Net Volume"@en ;
+    bsdd:definition "Total net volume of the object, taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:NextAssessmentDate a bsdd:Property ;
+    rdfs:label "Next Assessment Date"@en ;
+    bsdd:definition "Date of next condition inspection"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Condition .
+
+ex:NitrogenOxidesEmissions a bsdd:Property ;
+    rdfs:label "Nitrogen Oxides Emissions"@en ;
+    bsdd:definition "Rate of emission of nitrogen oxides"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalEmissions .
+
+ex:NoiseEmissions a bsdd:Property ;
+    rdfs:label "Noise Emissions"@en ;
+    bsdd:definition "Level of sound emission"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalEmissions .
+
+ex:NominalFrequencyRange a bsdd:Property ;
+    rdfs:label "Nominal Frequency Range"@en ;
+    bsdd:definition "The upper and lower limits of frequency for which the operation of the device is certified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NominalHeight a bsdd:Property ;
+    rdfs:label "Nominal Height"@en ;
+    bsdd:definition "The nominal height of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementSize .
+
+ex:NominalLength a bsdd:Property ;
+    rdfs:label "Nominal Length"@en ;
+    bsdd:definition "The nominal overall length of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In case of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementSize .
+
+ex:NominalPowerConsumption a bsdd:Property ;
+    rdfs:label "Nominal Power Consumption"@en ;
+    bsdd:definition "Nominal total power consumption."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NominalWidth a bsdd:Property ;
+    rdfs:label "Nominal Width"@en ;
+    bsdd:definition "The nominal overall width of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementSize .
+
+ex:NonHazardousWaste a bsdd:Property ;
+    rdfs:label "Non Hazardous Waste"@en ;
+    bsdd:definition "Quantity of non hazardous waste generated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:NonHazardousWastePerUnit a bsdd:Property ;
+    rdfs:label "Non Hazardous Waste Per Unit"@en ;
+    bsdd:definition "Quantity of non hazardous waste generated"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:NonRenewableEnergyConsumption a bsdd:Property ;
+    rdfs:label "Non Renewable Energy Consumption"@en ;
+    bsdd:definition "2007"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:NonRenewableEnergyConsumptionPerUnit a bsdd:Property ;
+    rdfs:label "Non Renewable Energy Consumption Per Unit"@en ;
+    bsdd:definition "2007"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:NumberOfPoles a bsdd:Property ;
+    rdfs:label "Number of Poles"@en ;
+    bsdd:definition "Number of poles that the object would affect."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NumberOfPowerSupplyPorts a bsdd:Property ;
+    rdfs:label "Number of Power Supply Ports"@en ;
+    bsdd:definition "Indicates the number of power supply ports of the electric device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:ObjectType a bsdd:Property ;
+    rdfs:label "Object Type"@en ;
+    bsdd:definition "The type denotes a particular type that indicates the object further. The use has to be established at the level of instantiable subtypes. In particular it holds the user defined type, if the enumeration of the attribute PredefinedType is set to [[USERDEFINED]] or when the concrete entity instantiated does not have a PredefinedType attribute. The latter is the case in some exceptional leaf classes and when instantiating [[IfcBuiltElement]] directly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:OperationalDocument a bsdd:Property ;
+    rdfs:label "Operational Document"@en ;
+    bsdd:definition "[[Manufacturer]]'s operational document"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:OperationalTemperatureRange a bsdd:Property ;
+    rdfs:label "Operational Temperature Range"@en ;
+    bsdd:definition "The temperature range in which the device operates normally."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:OrthogonalOrthogonality a bsdd:Property ;
+    rdfs:label "Orthogonal Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the horizontal shape and orientation in Y, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:OrthogonalStraightness a bsdd:Property ;
+    rdfs:label "Orthogonal Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the horizontal shape in Y, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:OrthogonalTolerance a bsdd:Property ;
+    rdfs:label "Orthogonal Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the horizontal shape and position in Y, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:OrthogonalUncertainty a bsdd:Property ;
+    rdfs:label "Orthogonal Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the horizontal shape and position in Y, if different to the horizontal uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:OverallOrthogonality a bsdd:Property ;
+    rdfs:label "Overall Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the intended shape and orientation in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:OverallStraightness a bsdd:Property ;
+    rdfs:label "Overall Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the intended shape."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:OverallTolerance a bsdd:Property ;
+    rdfs:label "Overall Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:ParticulateMatterEmissions a bsdd:Property ;
+    rdfs:label "Particulate Matter Emissions"@en ;
+    bsdd:definition "Rate of emission of particulate matter"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalEmissions .
+
+ex:PerformanceCertificate a bsdd:Property ;
+    rdfs:label "Performance Certificate"@en ;
+    bsdd:definition "[[Manufacturer]]'s performance certificate"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:PerformanceMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Performance Maintenance Level"@en ;
+    bsdd:definition "[[Performance]] level at which maintenance takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerPerformance .
+
+ex:PhotochemicalOzoneFormation a bsdd:Property ;
+    rdfs:label "Photochemical Ozone Formation"@en ;
+    bsdd:definition "Quantity of gases creating the photochemical ozone calculated in equivalent ethylene."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:PhotochemicalOzoneFormationPerUnit a bsdd:Property ;
+    rdfs:label "Photochemical Ozone Formation Per Unit"@en ;
+    bsdd:definition "Quantity of gases creating the photochemical ozone calculated in equivalent ethylene"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:PlanarFlatness a bsdd:Property ;
+    rdfs:label "Planar Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the intended shape and position in XYZ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:PointOfContact a bsdd:Property ;
+    rdfs:label "Point of Contact"@en ;
+    bsdd:definition "The organization that should be contacted for action under the terms of the warranty. Note that the role of the organization (manufacturer, supplier, installer etc.) is determined by the IfcActorRole attribute of IfcOrganization."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:Power a bsdd:Property ;
+    rdfs:label "Power"@en ;
+    bsdd:definition "The actual power and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:PowerDemand a bsdd:Property ;
+    rdfs:label "Power Demand"@en ;
+    bsdd:definition "[[Power]] demand of the element"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnergyRequirements .
+
+ex:PowerFactor a bsdd:Property ;
+    rdfs:label "Power Factor"@en ;
+    bsdd:definition "[[Power]] factor; usually as ratio."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:PowerState a bsdd:Property ;
+    rdfs:label "Power State"@en ;
+    bsdd:definition "Indicates the power state of the device where True is on and False is off."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:propertySet pset:Pset_CommunicationsAppliancePHistory .
+
+ex:ProcurementMethod a bsdd:Property ;
+    rdfs:label "Procurement Method"@en ;
+    bsdd:definition "The method by which an IfcProductType/[[IfcProduct]] is acquired and installed.CFCI (meaning Contractor Furnished Contractor Installed), OFCI (meaning Owner Furnished Contractor Installed), or OFOI (meaning Owner Furnished Owner Installed)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+ex:ProductionYear a bsdd:Property ;
+    rdfs:label "Production Year"@en ;
+    bsdd:definition "The year of production of the manufactured item."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:PutIntoOperationDate a bsdd:Property ;
+    rdfs:label "Put Into Operation Date"@en ;
+    bsdd:definition "Date on which the element is put into operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_InstallationOccurrence .
+
+ex:RadioactiveWaste a bsdd:Property ;
+    rdfs:label "Radioactive Waste"@en ;
+    bsdd:definition "Quantity of radioactive waste generated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:RadioactiveWastePerUnit a bsdd:Property ;
+    rdfs:label "Radioactive Waste Per Unit"@en ;
+    bsdd:definition "Quantity of radioactive waste generated"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:RatedCurrent a bsdd:Property ;
+    rdfs:label "Rated Current"@en ;
+    bsdd:definition "The current that a device is designed to handle."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:RatedVoltage a bsdd:Property ;
+    rdfs:label "Rated Voltage"@en ;
+    bsdd:definition "The range of allowed voltage that a device is certified to handle. The upper bound of this value is the maximum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:ReferenceAirRelativeHumidity a bsdd:Property ;
+    rdfs:label "Reference Air Relative Humidity"@en ;
+    bsdd:definition "Measurement of the ratio of water vapor in the air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:ReferenceEnvironmentTemperature a bsdd:Property ;
+    rdfs:label "Reference Environment Temperature"@en ;
+    bsdd:definition "Ideal temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:RenewableEnergyConsumption a bsdd:Property ;
+    rdfs:label "Renewable Energy Consumption"@en ;
+    bsdd:definition "2007"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:RenewableEnergyConsumptionPerUnit a bsdd:Property ;
+    rdfs:label "Renewable Energy Consumption Per Unit"@en ;
+    bsdd:definition "2007"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:RepairContent a bsdd:Property ;
+    rdfs:label "Repair Content"@en ;
+    bsdd:definition "Content of repair, reason and nature can be given, e.g. display faults, communication failure, display exchange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RepairOccurrence .
+
+ex:RepairDate a bsdd:Property ;
+    rdfs:label "Repair Date"@en ;
+    bsdd:definition "Date on which the last repair is done on the asset."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RepairOccurrence .
+
+ex:ReplacementLevel a bsdd:Property ;
+    rdfs:label "Re Placement Level"@en ;
+    bsdd:definition "[[Performance]] level at which replacement takes place"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerPerformance .
+
+ex:ResourceDepletion a bsdd:Property ;
+    rdfs:label "Resource Depletion"@en ;
+    bsdd:definition "Quantity of resources used calculated in equivalent antimony."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:ResourceDepletionPerUnit a bsdd:Property ;
+    rdfs:label "Resource Depletion Per Unit"@en ;
+    bsdd:definition "Quantity of resources used calculated in equivalent antimony"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:RiskAssessmentMethodology a bsdd:Property ;
+    rdfs:label "Risk Assessment Methodology"@en ;
+    bsdd:definition "An indication or link to the chosen risk assessment methodology, for example PAS1192-6 or a chosen ISO13100 annex."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:RiskName a bsdd:Property ;
+    rdfs:label "Risk Name"@en ;
+    bsdd:definition "A locally unique identifier for the risk entry that can be used to track the development and mitigation of the risk throughout the project life cycle"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:RiskType a bsdd:Property ;
+    rdfs:label "Risk Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:SafetyDocument a bsdd:Property ;
+    rdfs:label "Safety Document"@en ;
+    bsdd:definition "[[Manufacturer]]'s safety document"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:propertySet pset:Pset_ManufacturerTypeInformation .
+
+ex:SaltMistLevel a bsdd:Property ;
+    rdfs:label "Salt Mist Level"@en ;
+    bsdd:definition "Maximum level of salt mist that the equipment can operate effectively in. It is provided according to an international or national standard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:SeismicResistance a bsdd:Property ;
+    rdfs:label "Seismic Resistance"@en ;
+    bsdd:definition "Maximum magnitude of earthquake that the equipment complies with. The value indicates earthquake intensity measured in Richter scale."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:SerialNumber a bsdd:Property ;
+    rdfs:label "Serial Number"@en ;
+    bsdd:definition "The manufacturer's serial number assigned to an occurrence of a product."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ManufacturerOccurrence .
+
+ex:ServiceLifeDuration a bsdd:Property ;
+    rdfs:label "Service Life Duration"@en ;
+    bsdd:definition "The length or duration of a service life.The lower bound indicates pessimistic service life, the upper bound indicates optimistic service life, and the setpoint indicates the typical service life."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ServiceLife .
+
+ex:SideFlatness a bsdd:Property ;
+    rdfs:label "Side Flat Ness"@en ;
+    bsdd:definition "Indicative (95%-100%) range flatness associated to the side surface in YZ, if different to the overall flatness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:SmokeLevel a bsdd:Property ;
+    rdfs:label "Smoke Level"@en ;
+    bsdd:definition "Maximum level of smoke that the equipment complies with. It is provided according to an international or national standard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:SoundCurve a bsdd:Property ;
+    rdfs:label "Sound Curve"@en ;
+    bsdd:definition "[[Sound]] curve."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SoundGeneration .
+
+ex:SpecificationSectionNumber a bsdd:Property ;
+    rdfs:label "Specification Section Number"@en ;
+    bsdd:definition "A reference number to an external contract technical specification section describing either (a) minimum performance requirements of a given IfcProductType/[[IfcProduct]] or (b) a preselection for a specific IfcProductType/[[IfcProduct]] made for this project."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeCommon .
+
+ex:StorageTemperatureRange a bsdd:Property ;
+    rdfs:label "Storage Temperature Range"@en ;
+    bsdd:definition "Allowed storage temperature range that the element complies with."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalCondition .
+
+ex:StratosphericOzoneLayerDestruction a bsdd:Property ;
+    rdfs:label "Stratospheric Ozone Layer Destruction"@en ;
+    bsdd:definition "Quantity of gases destroying the stratospheric ozone layer calculated in equivalent CFC-R11."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:StratosphericOzoneLayerDestructionPerUnit a bsdd:Property ;
+    rdfs:label "Stratospheric Ozone Layer Destruction Per Unit"@en ;
+    bsdd:definition "Quantity of gases destroying the stratospheric ozone layer calculated in equivalent CFC-R11"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:SubmittalIdentifer a bsdd:Property ;
+    rdfs:label "Submittal Identifer"@en ;
+    bsdd:definition "The reference number to an external construction administration submittal used by the construction contractor and/or subcontractor to verify that the referenced IfcProductType/[[IfcProduct]] selection conforms with the requirements found in the referenced [[SpecificationSectionNumber]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+ex:SulphurDioxideEmissions a bsdd:Property ;
+    rdfs:label "Sulphur Dioxide Emissions"@en ;
+    bsdd:definition "Rate of emission of sulphur dioxide"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalEmissions .
+
+ex:SurfaceGenusAfterFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus After Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items after applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:SurfaceGenusBeforeFeatures a bsdd:Property ;
+    rdfs:label "Surface Genus Before Features"@en ;
+    bsdd:definition "The Surface Genus of the evaluated representation items before applying product-level geometric features such as openings and projections.Surface Genus is a topological measure that represents the number of 'holes' or 'handles' on a surface. For example, a sphere has genus 0, and a torus has genus 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BodyGeometryValidation .
+
+ex:Tag a bsdd:Property ;
+    rdfs:label "Tag"@en ;
+    bsdd:definition "The tag (or label) identifier at the particular instance of a product, e.g. the serial number, or the position number. It is the identifier at the occurrence level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:TagNumber a bsdd:Property ;
+    rdfs:label "Tag Number"@en ;
+    bsdd:definition "Tag number."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionOccurence .
+
+ex:TargetPerformance a bsdd:Property ;
+    rdfs:label "Target Performance"@en ;
+    bsdd:definition "Target capacity or performance of the asset. Units of the performance value are specified through the propertyValue units attribute."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerPerformance .
+
+ex:ToleranceBasis a bsdd:Property ;
+    rdfs:label "Tolerance Basis"@en ;
+    bsdd:definition "Indication of the basis of the tolerance requirement"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:ToleranceDescription a bsdd:Property ;
+    rdfs:label "Tolerance Description"@en ;
+    bsdd:definition "General description of the tolerance associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:TotalPrimaryEnergyConsumption a bsdd:Property ;
+    rdfs:label "Total Primary Energy Consumption"@en ;
+    bsdd:definition "2007."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:TotalPrimaryEnergyConsumptionPerUnit a bsdd:Property ;
+    rdfs:label "Total Primary Energy Consumption Per Unit"@en ;
+    bsdd:definition "2007."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+ex:UncertaintyBasis a bsdd:Property ;
+    rdfs:label "Uncertainty Basis"@en ;
+    bsdd:definition "Indication of the basis of the uncertainty"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:UncertaintyDescription a bsdd:Property ;
+    rdfs:label "Uncertainty Description"@en ;
+    bsdd:definition "General description of the uncertainty associated to the element or feature, its source and implications."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:UnmitigatedRiskConsequence a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Consequence"@en ;
+    bsdd:definition "Identifies the consequence of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:UnmitigatedRiskLikelihood a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Likelihood"@en ;
+    bsdd:definition "Identifies the likelihood of the hazard prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:UnmitigatedRiskSignificance a bsdd:Property ;
+    rdfs:label "Unmitigated Risk Significance"@en ;
+    bsdd:definition "Identifies the significance of the risk given the likelihood and consequence prior to any specific mitigation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Risk .
+
+ex:VerticalOrthogonality a bsdd:Property ;
+    rdfs:label "Vertical Orthogonality"@en ;
+    bsdd:definition "Indicative (95%-100%) range orthogonality associated to the vertical shape and orientation in Z, if different to the overall orthogonality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:VerticalStraightness a bsdd:Property ;
+    rdfs:label "Vertical Straightness"@en ;
+    bsdd:definition "Indicative (95%-100%) range straightness associated to the vertical shape in Z, if different to the overall straightness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:VerticalTolerance a bsdd:Property ;
+    rdfs:label "Vertical Tolerance"@en ;
+    bsdd:definition "Indicative (95%-100%) range tolerance associated to the vertical shape and position in Z, if different to the overall tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Tolerance .
+
+ex:VerticalUncertainty a bsdd:Property ;
+    rdfs:label "Vertical Uncertainty"@en ;
+    bsdd:definition "Indicative (95%-100%) range diameter associated to the vertical shape and position in Z, if different to the linear uncertainty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_Uncertainty .
+
+ex:WarrantyContent a bsdd:Property ;
+    rdfs:label "Warranty Content"@en ;
+    bsdd:definition "The content of the warranty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:WarrantyIdentifier a bsdd:Property ;
+    rdfs:label "Warranty Identifier"@en ;
+    bsdd:definition "The identifier assigned to a warranty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:WarrantyPeriod a bsdd:Property ;
+    rdfs:label "Warranty Period"@en ;
+    bsdd:definition "The time duration during which a manufacturer or supplier guarantees or warrants the performance of an artefact."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:WarrantyStartDate a bsdd:Property ;
+    rdfs:label "Warranty Start Date"@en ;
+    bsdd:definition "The date on which the warranty commences."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Warranty .
+
+ex:WaterConsumption a bsdd:Property ;
+    rdfs:label "Water Consumption"@en ;
+    bsdd:definition "Quantity of water used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactValues .
+
+ex:WaterConsumptionPerUnit a bsdd:Property ;
+    rdfs:label "Water Consumption Per Unit"@en ;
+    bsdd:definition "Quantity of water used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EnvironmentalImpactIndicators .
+
+pset:Pset_CommunicationsAppliancePHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsAppliancePHistory"@en .
+
+pset:Pset_CommunicationsApplianceTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeCommon"@en .
+
+pset:Pset_SoundGeneration a bsdd:PropertySet ;
+    rdfs:label "Pset_SoundGeneration"@en .
+
+pset:Qto_CommunicationsApplianceBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_CommunicationsApplianceBaseQuantities"@en .
+
+pset:Pset_ServiceLife a bsdd:PropertySet ;
+    rdfs:label "Pset_ServiceLife"@en .
+
+pset:Pset_ConstructionAdministration a bsdd:PropertySet ;
+    rdfs:label "Pset_ConstructionAdministration"@en .
+
+pset:Pset_ElementSize a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementSize"@en .
+
+pset:Pset_InstallationOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_InstallationOccurrence"@en .
+
+pset:Pset_RepairOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_RepairOccurrence"@en .
+
+pset:Pset_ConstructionOccurence a bsdd:PropertySet ;
+    rdfs:label "Pset_ConstructionOccurence"@en .
+
+pset:Pset_ElectricalDeviceCompliance a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricalDeviceCompliance"@en .
+
+pset:Pset_EnergyRequirements a bsdd:PropertySet ;
+    rdfs:label "Pset_EnergyRequirements"@en .
+
+pset:Pset_MaintenanceTriggerCondition a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceTriggerCondition"@en .
+
+pset:Pset_MaintenanceTriggerDuration a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceTriggerDuration"@en .
+
+pset:Pset_MaintenanceTriggerPerformance a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceTriggerPerformance"@en .
+
+pset:Pset_EnvironmentalEmissions a bsdd:PropertySet ;
+    rdfs:label "Pset_EnvironmentalEmissions"@en .
+
+pset:Pset_MaintenanceStrategy a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceStrategy"@en .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+pset:Pset_ManufacturerOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_ManufacturerOccurrence"@en .
+
+pset:Pset_Uncertainty a bsdd:PropertySet ;
+    rdfs:label "Pset_Uncertainty"@en .
+
+pset:Qto_BodyGeometryValidation a bsdd:PropertySet ;
+    rdfs:label "Qto_BodyGeometryValidation"@en .
+
+pset:Pset_ElementKinematics a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementKinematics"@en .
+
+pset:Pset_Warranty a bsdd:PropertySet ;
+    rdfs:label "Pset_Warranty"@en .
+
+pset:Pset_Condition a bsdd:PropertySet ;
+    rdfs:label "Pset_Condition"@en .
+
+pset:Pset_ManufacturerTypeInformation a bsdd:PropertySet ;
+    rdfs:label "Pset_ManufacturerTypeInformation"@en .
+
+pset:Pset_EnvironmentalCondition a bsdd:PropertySet ;
+    rdfs:label "Pset_EnvironmentalCondition"@en .
+
+pset:Pset_ElectricalDeviceCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricalDeviceCommon"@en .
+
+pset:Pset_Risk a bsdd:PropertySet ;
+    rdfs:label "Pset_Risk"@en .
+
+pset:Pset_EnvironmentalImpactValues a bsdd:PropertySet ;
+    rdfs:label "Pset_EnvironmentalImpactValues"@en .
+
+pset:Pset_EnvironmentalImpactIndicators a bsdd:PropertySet ;
+    rdfs:label "Pset_EnvironmentalImpactIndicators"@en .
+
+pset:Pset_Tolerance a bsdd:PropertySet ;
+    rdfs:label "Pset_Tolerance"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcCommunicationsApplianceNETWORKBRIDGE> a bsdd:Class ;
+    rdfs:label "Network Bridge"@en ;
+    bsdd:definition "A network bridge connects multiple network segments at the data link layer (layer 2) of the OSI model, and the term layer 2 switch is very often used interchangeably with bridge."@en .
+

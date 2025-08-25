@@ -5,7 +5,7 @@ from pathlib import Path
 
 # === CONFIGURATION ===
 JSON_PATH = "ifc_classes_minimal.json"
-TTL_OUTPUT_FOLDER = "ifc_ttl"
+TTL_OUTPUT_FOLDER = "ifc_ttl_pSets"
 GRAPHDB_ENDPOINT = "http://localhost:7200/repositories/propdict/statements"
 TTL_IMPORT_SCRIPT = "import_ifc_class_from_bsdd.py"
 
@@ -39,7 +39,7 @@ for cls in classes:
     graph_uri = f"http://example.org/graph/ifc/{class_code}"
     try:
         subprocess.run([
-            "curl", "-X", "POST",
+            "curl", "-X", "PUT",
             "-H", "Content-Type: text/turtle",
             "--data-binary", f"@{ttl_path}",
             f"{GRAPHDB_ENDPOINT}?context-uri={graph_uri}"
