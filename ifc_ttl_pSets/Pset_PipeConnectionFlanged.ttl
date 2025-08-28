@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BoltSize a bsdd:Property ;
+    rdfs:label "Bolt Size"@en ;
+    bsdd:definition "[[Size]] of the bolts securing the flange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:BoltholePitch a bsdd:Property ;
+    rdfs:label "Bolthole Pitch"@en ;
+    bsdd:definition "[[Diameter]] of the circle along which the boltholes are placed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:BoreSize a bsdd:Property ;
+    rdfs:label "Bore Size"@en ;
+    bsdd:definition "The nominal bore of the pipe flange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:FlangeDiameter a bsdd:Property ;
+    rdfs:label "Flange Diameter"@en ;
+    bsdd:definition "Overall diameter of the flange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:FlangeStandard a bsdd:Property ;
+    rdfs:label "Flange Standard"@en ;
+    bsdd:definition "Designation of the standard describing the flange table."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:FlangeTable a bsdd:Property ;
+    rdfs:label "Flange Table"@en ;
+    bsdd:definition "Designation of the standard table to which the flange conforms."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:FlangeThickness a bsdd:Property ;
+    rdfs:label "Flange Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the material from which the pipe bend is constructed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+ex:NumberOfBoltholes a bsdd:Property ;
+    rdfs:label "Number of Boltholes"@en ;
+    bsdd:definition "Number of boltholes in the flange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_PipeConnectionFlanged .
+
+pset:Pset_PipeConnectionFlanged a bsdd:PropertySet ;
+    rdfs:label "Pset_PipeConnectionFlanged"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeConnectionFlanged> a bsdd:Class ;
+    rdfs:label "Property Set: Pipe Connection Flanged"@en ;
+    bsdd:definition "This property set is used to define the specifics of a flanged pipe connection used between occurrences of pipe segments and fittings."@en .
+

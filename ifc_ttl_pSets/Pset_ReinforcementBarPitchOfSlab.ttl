@@ -1,0 +1,103 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongInsideCenterLowerBarPitch a bsdd:Property ;
+    rdfs:label "Long In Side Center Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long inside center lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongInsideCenterTopBarPitch a bsdd:Property ;
+    rdfs:label "Long In Side Center Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long inside center top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongInsideEndLowerBarPitch a bsdd:Property ;
+    rdfs:label "Long In Side End Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long inside end lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongInsideEndTopBarPitch a bsdd:Property ;
+    rdfs:label "Long In Side End Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long inside end top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongOutsideLowerBarPitch a bsdd:Property ;
+    rdfs:label "Long Out Side Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long outside lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:LongOutsideTopBarPitch a bsdd:Property ;
+    rdfs:label "Long Out Side Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the long outside top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortInsideCenterLowerBarPitch a bsdd:Property ;
+    rdfs:label "Short In Side Center Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short inside center lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortInsideCenterTopBarPitch a bsdd:Property ;
+    rdfs:label "Short In Side Center Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short inside center top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortInsideEndLowerBarPitch a bsdd:Property ;
+    rdfs:label "Short In Side End Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short inside end lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortInsideEndTopBarPitch a bsdd:Property ;
+    rdfs:label "Short In Side End Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short inside end top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortOutsideLowerBarPitch a bsdd:Property ;
+    rdfs:label "Short Out Side Lower Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short outside lower bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+ex:ShortOutsideTopBarPitch a bsdd:Property ;
+    rdfs:label "Short Out Side Top Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the short outside top bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfSlab .
+
+pset:Pset_ReinforcementBarPitchOfSlab a bsdd:PropertySet ;
+    rdfs:label "Pset_ReinforcementBarPitchOfSlab"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfSlab> a bsdd:Class ;
+    rdfs:label "Property Set: Reinforcement Bar Pitch Of Slab"@en ;
+    bsdd:definition "The pitch length information of reinforcement bar with the slab."@en .
+

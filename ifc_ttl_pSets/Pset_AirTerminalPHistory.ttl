@@ -1,0 +1,56 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowRateHistory a bsdd:Property ;
+    rdfs:label "Air Flow Rate History"@en ;
+    bsdd:definition "Volumetric flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:CenterlineAirVelocity a bsdd:Property ;
+    rdfs:label "Center Line Air Velocity"@en ;
+    bsdd:definition "Centerline air velocity versus distance from the diffuser and temperature differential; a function of distance from diffuser and temperature difference between supply air and room air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:InductionRatio a bsdd:Property ;
+    rdfs:label "Induction Ratio"@en ;
+    bsdd:definition "Induction ratio versus distance from the diffuser and its discharge direction; induction ratio (or entrainment ratio) is the ratio of the volumetric flow rate in the jet to the volumetric flow rate at the air terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:NeckAirVelocity a bsdd:Property ;
+    rdfs:label "Neck Air Velocity"@en ;
+    bsdd:definition "Air velocity at the neck."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:PressureDrop a bsdd:Property ;
+    rdfs:label "Pressure Drop"@en ;
+    bsdd:definition "[[Pressure]] drop."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:SupplyAirTemperatureCooling a bsdd:Property ;
+    rdfs:label "Supply Air Temperature Cooling"@en ;
+    bsdd:definition "Supply air temperature in cooling mode."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+ex:SupplyAirTemperatureHeating a bsdd:Property ;
+    rdfs:label "Supply Air Temperature Heating"@en ;
+    bsdd:definition "Supply air temperature in heating mode."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalPHistory .
+
+pset:Pset_AirTerminalPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_AirTerminalPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Air Terminal Phistory"@en ;
+    bsdd:definition "Air terminal performance history common attributes."@en .
+

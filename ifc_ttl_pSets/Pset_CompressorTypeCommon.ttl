@@ -1,0 +1,89 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CompressorSpeed a bsdd:Property ;
+    rdfs:label "Compressor Speed"@en ;
+    bsdd:definition "Compressor speed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:HasHotGasBypass a bsdd:Property ;
+    rdfs:label "Has Hot Gas Bypass"@en ;
+    bsdd:definition "Whether or not hot gas bypass is provided for the compressor. TRUE = Yes, FALSE = No."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:IdealCapacity a bsdd:Property ;
+    rdfs:label "Ideal Capacity"@en ;
+    bsdd:definition "Compressor capacity under ideal conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:IdealShaftPower a bsdd:Property ;
+    rdfs:label "Ideal Shaft Power"@en ;
+    bsdd:definition "Compressor shaft power under ideal conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:ImpellerDiameter a bsdd:Property ;
+    rdfs:label "Impeller Diameter"@en ;
+    bsdd:definition "[[Diameter]] of object - used to scale performance of geometrically similar objects."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:MaximumPartLoadRatio a bsdd:Property ;
+    rdfs:label "Maximum Part Load Ratio"@en ;
+    bsdd:definition "Maximum part load ratio as a fraction of nominal capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:MinimumPartLoadRatio a bsdd:Property ;
+    rdfs:label "Minimum Part Load Ratio"@en ;
+    bsdd:definition "Minimum part load ratio as a fraction of nominal capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:NominalCapacity a bsdd:Property ;
+    rdfs:label "Nominal Capacity"@en ;
+    bsdd:definition "The total nominal or volumetric capacity of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:PowerSource a bsdd:Property ;
+    rdfs:label "Power Source"@en ;
+    bsdd:definition "[[Type]] of power driving the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:RefrigerantClass a bsdd:Property ;
+    rdfs:label "Refrigerant Class"@en ;
+    bsdd:definition "Refrigerant class used by the object.;Chlorofluorocarbons.;Hydrochlorofluorocarbons.;Hydrofluorocarbons."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CompressorTypeCommon .
+
+pset:Pset_CompressorTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_CompressorTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Compressor Type Common"@en ;
+    bsdd:definition "Compressor type common attributes."@en .
+

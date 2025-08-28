@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:HeatOutput a bsdd:Property ;
+    rdfs:label "Heat Output"@en ;
+    bsdd:definition "Total nominal heat output as listed by the Boiler manufacturer."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BoilerTypeSteam> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BoilerTypeSteam .
+
+ex:MaximumOutletPressure a bsdd:Property ;
+    rdfs:label "Maximum Outlet Pressure"@en ;
+    bsdd:definition "Maximum steam outlet pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BoilerTypeSteam> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BoilerTypeSteam .
+
+ex:NominalEfficiencyTable a bsdd:Property ;
+    rdfs:label "Nominal Efficiency Table"@en ;
+    bsdd:definition "The nominal efficiency of the boiler as defined by the manufacturer. For steam boilers, a function of inlet temperature versus steam pressure.as two variables are used, DefiningValues and DefinedValues are null,InletTemperature(IfcThermodynamicTemperatureMeasure) and OutletTemperature(IfcThermodynamicTemperatureMeasure) in DefiningValues, and [[NominalEfficiency]](IfcNormalisedRatioMeasure) in DefinedValues. For example, DefininfValues(InletTemp, OutletTemp), DefinedValues(null, [[NominalEfficiency]]). The IfcTable is related to IfcPropertyTableValue using IfcMetric and IfcResourceConstraintRelationship."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BoilerTypeSteam> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BoilerTypeSteam .
+
+pset:Pset_BoilerTypeSteam a bsdd:PropertySet ;
+    rdfs:label "Pset_BoilerTypeSteam"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BoilerTypeSteam> a bsdd:Class ;
+    rdfs:label "Property Set: Boiler Type Steam"@en ;
+    bsdd:definition "[[Steam]] boiler type common attributes."@en .
+

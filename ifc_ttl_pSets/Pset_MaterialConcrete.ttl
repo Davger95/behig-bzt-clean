@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AdmixturesDescription a bsdd:Property ;
+    rdfs:label "Admixtures Description"@en ;
+    bsdd:definition "[[Description]] of the admixtures added to the concrete mix."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+ex:CompressiveStrength a bsdd:Property ;
+    rdfs:label "Compressive Strength"@en ;
+    bsdd:definition "The compressive strength of the object or material."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+ex:MaxAggregateSize a bsdd:Property ;
+    rdfs:label "Max Aggregate Size"@en ;
+    bsdd:definition "The maximum aggregate size of the concrete."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+ex:ProtectivePoreRatio a bsdd:Property ;
+    rdfs:label "Protective Pore Ratio"@en ;
+    bsdd:definition "The protective pore ratio indicating the frost-resistance of the concrete."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+ex:WaterImpermeability a bsdd:Property ;
+    rdfs:label "Water Impermeability"@en ;
+    bsdd:definition "[[Description]] of the water impermeability denoting the water repelling properties."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+ex:Workability a bsdd:Property ;
+    rdfs:label "Workability"@en ;
+    bsdd:definition "[[Description]] of the workability of the fresh concrete defined according to local standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialConcrete .
+
+pset:Pset_MaterialConcrete a bsdd:PropertySet ;
+    rdfs:label "Pset_MaterialConcrete"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialConcrete> a bsdd:Class ;
+    rdfs:label "Property Set: Material Concrete"@en ;
+    bsdd:definition "A set of extended mechanical properties related to concrete materials."@en .
+

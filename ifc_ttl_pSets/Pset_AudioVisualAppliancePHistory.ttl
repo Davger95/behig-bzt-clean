@@ -1,0 +1,36 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AudioVolumeHistory a bsdd:Property ;
+    rdfs:label "Audio Volume History"@en ;
+    bsdd:definition "Indicates the audio volume level where the integer level corresponds to an entry or interpolation within [[Pset_AudioVisualApplianceTypeCommon]].[[AudioVolume]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualAppliancePHistory> ;
+    bsdd:propertySet pset:Pset_AudioVisualAppliancePHistory .
+
+ex:MediaContent a bsdd:Property ;
+    rdfs:label "Media Content"@en ;
+    bsdd:definition "Indicates the media content storage location, such as URLs to camera footage within particular time periods."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualAppliancePHistory> ;
+    bsdd:propertySet pset:Pset_AudioVisualAppliancePHistory .
+
+ex:MediaSourceHistory a bsdd:Property ;
+    rdfs:label "Media Source History"@en ;
+    bsdd:definition "Indicates the media source where the identifier corresponds to an entry within the table of available media sources on [[Pset_AudioVisualApplianceTypeCommon]].[[MediaSource]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualAppliancePHistory> ;
+    bsdd:propertySet pset:Pset_AudioVisualAppliancePHistory .
+
+ex:PowerState a bsdd:Property ;
+    rdfs:label "Power State"@en ;
+    bsdd:definition "Indicates the power state of the device where True is on and False is off."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualAppliancePHistory> ;
+    bsdd:propertySet pset:Pset_AudioVisualAppliancePHistory .
+
+pset:Pset_AudioVisualAppliancePHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_AudioVisualAppliancePHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualAppliancePHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Audio Visual Appliance Phistory"@en ;
+    bsdd:definition "Captures realtime information for audio-video devices, such as for security camera footage and retail information displays."@en .
+

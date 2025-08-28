@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Colour a bsdd:Property ;
+    rdfs:label "Colour"@en ;
+    bsdd:definition "[[Colour]] of this object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PipeSegmentOccurrence .
+
+ex:Gradient a bsdd:Property ;
+    rdfs:label "Gradient"@en ;
+    bsdd:definition "The gradient of the pipe segment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentOccurrence> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentOccurrence .
+
+ex:InteriorRoughnessCoefficient a bsdd:Property ;
+    rdfs:label "Interior Roughness Coefficient"@en ;
+    bsdd:definition "The interior roughness of the material of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentOccurrence> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentOccurrence .
+
+ex:InvertElevation a bsdd:Property ;
+    rdfs:label "Invert Elevation"@en ;
+    bsdd:definition "The invert elevation relative to the datum established for the project."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentOccurrence> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentOccurrence .
+
+pset:Pset_PipeSegmentOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_PipeSegmentOccurrence"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentOccurrence> a bsdd:Class ;
+    rdfs:label "Property Set: Pipe Segment Occurrence"@en ;
+    bsdd:definition "Pipe segment occurrence attributes attached to an instance of [[IfcPipeSegment]]."@en .
+

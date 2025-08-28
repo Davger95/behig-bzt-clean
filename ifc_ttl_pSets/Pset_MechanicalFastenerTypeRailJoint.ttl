@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyPlace a bsdd:Property ;
+    rdfs:label "Assembly Place"@en ;
+    bsdd:definition "Enumeration defining where the assembly is intended to take place, either in a factory, other offsite location or on the building site."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:IsCWRJoint a bsdd:Property ;
+    rdfs:label "Is Cwrjoint"@en ;
+    bsdd:definition "Indicates if the rail joint is associated to a continuous welded rail."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:IsJointControlEquipment a bsdd:Property ;
+    rdfs:label "Is Joint Control Equipment"@en ;
+    bsdd:definition "Indicates whether security equipment is checking the mechanical functionality of the rail joint."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:IsJointInsulated a bsdd:Property ;
+    rdfs:label "Is Joint Insulated"@en ;
+    bsdd:definition "Indicates if the rail joint is insulated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:IsLiftingBracketConnection a bsdd:Property ;
+    rdfs:label "Is Lifting Bracket Connection"@en ;
+    bsdd:definition "Indicates if the connection is between two different heights (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:NumberOfScrews a bsdd:Property ;
+    rdfs:label "Number of Screws"@en ;
+    bsdd:definition "Number of screws/bolts/connections."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:RailGap a bsdd:Property ;
+    rdfs:label "Rail Gap"@en ;
+    bsdd:definition "The gap between the rail profiles."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+ex:SleeperArrangement a bsdd:Property ;
+    rdfs:label "Sleeper Arrangement"@en ;
+    bsdd:definition "Define the rail joint sleeper method of assembly ('twin sleeper' type or 'between sleepers' type)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerTypeRailJoint .
+
+pset:Pset_MechanicalFastenerTypeRailJoint a bsdd:PropertySet ;
+    rdfs:label "Pset_MechanicalFastenerTypeRailJoint"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerTypeRailJoint> a bsdd:Class ;
+    rdfs:label "Property Set: Mechanical Fastener Type Rail Joint"@en ;
+    bsdd:definition "Properties common to a rail joint of a railway track system. The property set can be used by the predefined type RAILJOINT of [[IfcMechanicalFastener]]."@en .
+

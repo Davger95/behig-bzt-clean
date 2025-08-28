@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ApplicationOfFan a bsdd:Property ;
+    rdfs:label "Application of Fan"@en ;
+    bsdd:definition "The functional application of the fan.Supply air fan.;Return air fan.;Exhaust air fan.;Other type of application not defined above."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:CoilPosition a bsdd:Property ;
+    rdfs:label "Coil Position"@en ;
+    bsdd:definition "Defines the relationship between a fan and a coil.Fan located downstream of the coil.;Fan located upstream of the coil."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:DischargeType a bsdd:Property ;
+    rdfs:label "Discharge Type"@en ;
+    bsdd:definition "Defines the type of connection at the fan discharge.Discharge into ductwork.;Discharge into screen outlet.;Discharge into a louver.;Discharge into a damper."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:FanMountingType a bsdd:Property ;
+    rdfs:label "Fan Mounting Type"@en ;
+    bsdd:definition "Defines the method of mounting the fan in the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:FractionOfMotorHeatToAirStream a bsdd:Property ;
+    rdfs:label "Fraction of Motor Heat to Air Stream"@en ;
+    bsdd:definition "Fraction of the motor heat released into the fluid flow."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:ImpellerDiameter a bsdd:Property ;
+    rdfs:label "Impeller Diameter"@en ;
+    bsdd:definition "[[Diameter]] of object - used to scale performance of geometrically similar objects."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+ex:MotorPosition a bsdd:Property ;
+    rdfs:label "Motor Position"@en ;
+    bsdd:definition "Defines the location of the motor relative to the air stream.Fan motor is in the air stream.;Fan motor is out of the air stream."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FanOccurrence .
+
+pset:Pset_FanOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_FanOccurrence"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanOccurrence> a bsdd:Class ;
+    rdfs:label "Property Set: Fan Occurrence"@en ;
+    bsdd:definition "Fan occurrence attributes attached to an instance of [[IfcFan]]."@en .
+

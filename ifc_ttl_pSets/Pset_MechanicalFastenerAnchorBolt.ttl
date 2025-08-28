@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AnchorBoltDiameter a bsdd:Property ;
+    rdfs:label "Anchor Bolt Diameter"@en ;
+    bsdd:definition "The nominal diameter of the anchor bolt bar(s)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerAnchorBolt> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerAnchorBolt .
+
+ex:AnchorBoltLength a bsdd:Property ;
+    rdfs:label "Anchor Bolt Length"@en ;
+    bsdd:definition "The length of the anchor bolt."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerAnchorBolt> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerAnchorBolt .
+
+ex:AnchorBoltProtrusionLength a bsdd:Property ;
+    rdfs:label "Anchor Bolt Protrusion Length"@en ;
+    bsdd:definition "The length of the protruding part of the anchor bolt."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerAnchorBolt> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerAnchorBolt .
+
+ex:AnchorBoltThreadLength a bsdd:Property ;
+    rdfs:label "Anchor Bolt Thread Length"@en ;
+    bsdd:definition "The length of the threaded part of the anchor bolt."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerAnchorBolt> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalFastenerAnchorBolt .
+
+pset:Pset_MechanicalFastenerAnchorBolt a bsdd:PropertySet ;
+    rdfs:label "Pset_MechanicalFastenerAnchorBolt"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalFastenerAnchorBolt> a bsdd:Class ;
+    rdfs:label "Property Set: Mechanical Fastener Anchor Bolt"@en ;
+    bsdd:definition "Properties common to different types of anchor bolts."@en .
+

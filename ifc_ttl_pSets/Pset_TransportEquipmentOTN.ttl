@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ChromaticDispersionTolerance a bsdd:Property ;
+    rdfs:label "Chromatic Dispersion Tolerance"@en ;
+    bsdd:definition "Indicates the tolerance of the transport equipment chromatic dispersion. The value is defined by picosecond per nanometer (ps/nm)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:EquipmentCapacity a bsdd:Property ;
+    rdfs:label "Equipment Capacity"@en ;
+    bsdd:definition "Indicates the equipment capacity of the appliance. The value is defined in bits/s."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:MinimumOpticalSignalToNoiseRatio a bsdd:Property ;
+    rdfs:label "Minimum Optical Signal to Noise Ratio"@en ;
+    bsdd:definition "Indicates the minimum optical signal to noise ratio of the transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:PolarizationModeDispersionTolerance a bsdd:Property ;
+    rdfs:label "Polarization Mode Dispersion Tolerance"@en ;
+    bsdd:definition "Indicates the polarization mode dispersion tolerance of the transport equipment. It is usually measured by picosecond."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:SingleChannelAveragePower a bsdd:Property ;
+    rdfs:label "Single Channel Average Power"@en ;
+    bsdd:definition "Indicates the average power of a single channel of the transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:SingleChannelPower a bsdd:Property ;
+    rdfs:label "Single Channel Power"@en ;
+    bsdd:definition "Indicates the power range of a single channel of the transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+ex:SingleWaveTransmissionRate a bsdd:Property ;
+    rdfs:label "Single Wave Transmission Rate"@en ;
+    bsdd:definition "Indicates the single wave transmission rate of the transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportEquipmentOTN .
+
+pset:Pset_TransportEquipmentOTN a bsdd:PropertySet ;
+    rdfs:label "Pset_TransportEquipmentOTN"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportEquipmentOTN> a bsdd:Class ;
+    rdfs:label "Property Set: Transport Equipment Otn"@en ;
+    bsdd:definition "Properties in this property set are applied to transport equipment that act in optical transport network (OTN) system."@en .
+

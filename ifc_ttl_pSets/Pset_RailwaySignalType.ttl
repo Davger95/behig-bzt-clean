@@ -1,0 +1,96 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:HasConductorRailGuardBoard a bsdd:Property ;
+    rdfs:label "Has Conductor Rail Guard Board"@en ;
+    bsdd:definition "Indicates if a guard board is provided."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:HotStripOrientation a bsdd:Property ;
+    rdfs:label "Hot Strip Orientation"@en ;
+    bsdd:definition "Position of the hot strip, which indicates the direction of the focus of the light beam and is given in terms like 'left upper quadrant (LUQ)' or '5 o'clock'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:IsHighType a bsdd:Property ;
+    rdfs:label "Is High Type"@en ;
+    bsdd:definition "Indicates if the signal is high (TRUE) or dwarf (ground mounted) (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:LensDiffuserOrientation a bsdd:Property ;
+    rdfs:label "Lens Diffuser Orientation"@en ;
+    bsdd:definition "[[Orientation]] the lens diffuser has to have, which indicates the direction of the lens diffuser and is given in terms like 'left upper quadrant (LUQ)' or '5 o'clock'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:LensDiffuserType a bsdd:Property ;
+    rdfs:label "Lens Diffuser Type"@en ;
+    bsdd:definition "[[Type]] of the lens diffuser the signal is equipped with."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:MaximumDisplayDistance a bsdd:Property ;
+    rdfs:label "Maximum Display Distance"@en ;
+    bsdd:definition "The maximum distance that can be displayed. The value relates only to the signal type, not to the circumstances at a special position."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:NumberOfLamps a bsdd:Property ;
+    rdfs:label "Number of Lamps"@en ;
+    bsdd:definition "Number of lamps the signal is composed of."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:RailwaySignalType a bsdd:Property ;
+    rdfs:label "Railway Signal Type"@en ;
+    bsdd:definition "The type of railway signal, e.g. home signal, starting signal, shunting signal, level crossing signal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:RequiredDisplayDistance a bsdd:Property ;
+    rdfs:label "Required Display Distance"@en ;
+    bsdd:definition "The required distance that has to be displayed. The value relates only to the signal type, not to the circumstances at a special position."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:SignalHoodLength a bsdd:Property ;
+    rdfs:label "Signal Hood Length"@en ;
+    bsdd:definition "Nominal length of the signal hood, which is the signal lamp cover against glaring sun."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:SignalIndicatorType a bsdd:Property ;
+    rdfs:label "Signal Indicator Type"@en ;
+    bsdd:definition "[[Type]] of the indicators on a signal, e.g. route indicator, speed restriction indicator etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+ex:SignalMessage a bsdd:Property ;
+    rdfs:label "Signal Message"@en ;
+    bsdd:definition "All possible message available at this signal, e.g. '3/4- display automatic blocking'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RailwaySignalType .
+
+pset:Pset_RailwaySignalType a bsdd:PropertySet ;
+    rdfs:label "Pset_RailwaySignalType"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalType> a bsdd:Class ;
+    rdfs:label "Property Set: Railway Signal Type"@en ;
+    bsdd:definition "Properties common to the definition of occurrences and types of [[IfcSignal]] applied in railways."@en .
+

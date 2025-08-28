@@ -1,0 +1,30 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowLeakage a bsdd:Property ;
+    rdfs:label "Air Flow Leakage"@en ;
+    bsdd:definition "Volumetric leakage flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctFittingPHistory> ;
+    bsdd:propertySet pset:Pset_DuctFittingPHistory .
+
+ex:AtmosphericPressure a bsdd:Property ;
+    rdfs:label "Atmospheric Pressure"@en ;
+    bsdd:definition "Ambient atmospheric pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctFittingPHistory> ;
+    bsdd:propertySet pset:Pset_DuctFittingPHistory .
+
+ex:LossCoefficient a bsdd:Property ;
+    rdfs:label "Loss Coefficient"@en ;
+    bsdd:definition "Dimensionless loss coefficient used for calculating fluid resistance representing the ratio of total pressure loss to velocity pressure at a referenced cross-section."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctFittingPHistory> ;
+    bsdd:propertySet pset:Pset_DuctFittingPHistory .
+
+pset:Pset_DuctFittingPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_DuctFittingPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctFittingPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Duct Fitting Phistory"@en ;
+    bsdd:definition "Duct fitting performance history common attributes."@en .
+

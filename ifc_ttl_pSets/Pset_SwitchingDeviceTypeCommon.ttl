@@ -1,0 +1,60 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:HasLock a bsdd:Property ;
+    rdfs:label "Has Lock"@en ;
+    bsdd:definition "Indication of whether a switching device has a key operated lock (=TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:IsIlluminated a bsdd:Property ;
+    rdfs:label "Is Illuminated"@en ;
+    bsdd:definition "An indication of whether there is an illuminated indicator to show that the switch is on (=TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:Legend a bsdd:Property ;
+    rdfs:label "Legend"@en ;
+    bsdd:definition "A text inscribed or applied to the switch as a legend to indicate purpose or function."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:NumberOfGangs a bsdd:Property ;
+    rdfs:label "Number of Gangs"@en ;
+    bsdd:definition "Number of gangs in the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:SetPoint a bsdd:Property ;
+    rdfs:label "Set Point"@en ;
+    bsdd:definition "Indicates the setpoint and label."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+ex:SwitchFunction a bsdd:Property ;
+    rdfs:label "Switch Function"@en ;
+    bsdd:definition "Indicates types of switches which differs in functionality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeCommon .
+
+pset:Pset_SwitchingDeviceTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_SwitchingDeviceTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Switching Device Type Common"@en ;
+    bsdd:definition "A switching device is a device designed to make or break the current in one or more electric circuits."@en .
+

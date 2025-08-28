@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MoneyStuckRatio a bsdd:Property ;
+    rdfs:label "Money Stuck Ratio"@en ;
+    bsdd:definition "Indicates the ratio of money being stuck or jammed in appliance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+ex:PaymentMethod a bsdd:Property ;
+    rdfs:label "Payment Method"@en ;
+    bsdd:definition "Indicates the vending machine payment method."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+ex:TicketProductionSpeed a bsdd:Property ;
+    rdfs:label "Ticket Production Speed"@en ;
+    bsdd:definition "Indicates the production speed of the ticket. It is measured by counting the number of tickets that can be produced per hour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+ex:TicketStuckRatio a bsdd:Property ;
+    rdfs:label "Ticket Stuck Ratio"@en ;
+    bsdd:definition "Indicates the ratio of tickets being stuck or jammed in the appliance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+ex:TicketVendingMachineType a bsdd:Property ;
+    rdfs:label "Ticket Vending Machine Type"@en ;
+    bsdd:definition "Indicates the type of ticket vending machine."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+ex:VendingMachineUserInterface a bsdd:Property ;
+    rdfs:label "Vending Machine User Interface"@en ;
+    bsdd:definition "Indicates the type of vending machine user interface."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TicketVendingMachine .
+
+pset:Pset_TicketVendingMachine a bsdd:PropertySet ;
+    rdfs:label "Pset_TicketVendingMachine"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketVendingMachine> a bsdd:Class ;
+    rdfs:label "Property Set: Ticket Vending Machine"@en ;
+    bsdd:definition "Properties of ticket vending machine. The property set can be used by [[IfcElectricAppliance]] with PredefinedType VENDINGMACHINE."@en .
+

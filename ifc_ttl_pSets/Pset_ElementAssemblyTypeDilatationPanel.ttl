@@ -1,0 +1,45 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BladesOrientation a bsdd:Property ;
+    rdfs:label "Blades Orientation"@en ;
+    bsdd:definition "[[Orientation]] of internal blades."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeDilatationPanel .
+
+ex:DilatationLength a bsdd:Property ;
+    rdfs:label "Dilatation Length"@en ;
+    bsdd:definition "[[Length]] dilatation admitted by the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeDilatationPanel .
+
+ex:ExpansionDirection a bsdd:Property ;
+    rdfs:label "Expansion Direction"@en ;
+    bsdd:definition "The expansion direction, e.g. single direction, bi-direction"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeDilatationPanel .
+
+ex:InstallationPlan a bsdd:Property ;
+    rdfs:label "Installation Plan"@en ;
+    bsdd:definition "Reference to external information source about installation or construction plan of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeDilatationPanel .
+
+ex:TechnicalStandard a bsdd:Property ;
+    rdfs:label "Technical Standard"@en ;
+    bsdd:definition "The technical standard which the element should comply with."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeDilatationPanel .
+
+pset:Pset_ElementAssemblyTypeDilatationPanel a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementAssemblyTypeDilatationPanel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeDilatationPanel> a bsdd:Class ;
+    rdfs:label "Property Set: Element Assembly Type Dilatation Panel"@en ;
+    bsdd:definition "Adjustment switch panel properties used in railway. The property set can be used by the predefined type DILATATION_PANEL of [[IfcElementAssembly]]."@en .
+

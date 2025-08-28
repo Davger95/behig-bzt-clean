@@ -1,0 +1,96 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MarketCategory a bsdd:Property ;
+    rdfs:label "Market Category"@en ;
+    bsdd:definition "[[Category]] of use e.g. residential, commercial, recreation etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:MarketSubCategoriesAvailableFuture a bsdd:Property ;
+    rdfs:label "Market Sub Categories Available Future"@en ;
+    bsdd:definition "A list of the sub categories of property that are expected to be available in the future expressed in terms of IfcLabel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:MarketSubCategoriesAvailableNow a bsdd:Property ;
+    rdfs:label "Market Sub Categories Available Now"@en ;
+    bsdd:definition "A list of the sub categories of property that are currently available expressed in terms of IfcLabel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:MarketSubCategory a bsdd:Property ;
+    rdfs:label "Market Sub Category"@en ;
+    bsdd:definition "Subset of category of use e.g. multi-family, 2 bedroom, low rise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:NarrativeText a bsdd:Property ;
+    rdfs:label "Narrative Text"@en ;
+    bsdd:definition "Added information relating to the adjacent building use that is not appropriate to the general descriptive text associated with an entity through the inherited [[IfcRoot]].[[Description]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:PlanningControlStatus a bsdd:Property ;
+    rdfs:label "Planning Control Status"@en ;
+    bsdd:definition "Label of zoning category or class, or planning control category for the site or facility."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:RentalRatesInCategoryFuture a bsdd:Property ;
+    rdfs:label "Rental Rates In Category Future"@en ;
+    bsdd:definition "[[Range]] of the cost rates for property expected to be available in the future in the required category."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:RentalRatesInCategoryNow a bsdd:Property ;
+    rdfs:label "Rental Rates In Category Now"@en ;
+    bsdd:definition "[[Range]] of the cost rates for property currently available in the required category."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:TenureModesAvailableFuture a bsdd:Property ;
+    rdfs:label "Tenure Modes Available Future"@en ;
+    bsdd:definition "A list of the tenure modes that are expected to be available in the future expressed in terms of IfcLabel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:TenureModesAvailableNow a bsdd:Property ;
+    rdfs:label "Tenure Modes Available Now"@en ;
+    bsdd:definition "A list of the tenure modes that are currently available expressed in terms of IfcLabel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:VacancyRateInCategoryFuture a bsdd:Property ;
+    rdfs:label "Vacancy Rate In Category Future"@en ;
+    bsdd:definition "Percentage of vacancy found in the particular category expected in the future."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+ex:VacancyRateInCategoryNow a bsdd:Property ;
+    rdfs:label "Vacancy Rate In Category Now"@en ;
+    bsdd:definition "Percentage of vacancy found in the particular category currently."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingUse .
+
+pset:Pset_BuildingUse a bsdd:PropertySet ;
+    rdfs:label "Pset_BuildingUse"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUse> a bsdd:Class ;
+    rdfs:label "Property Set: Building Use"@en ;
+    bsdd:definition "Provides information on on the real estate context of the building of interest both current and anticipated."@en .
+

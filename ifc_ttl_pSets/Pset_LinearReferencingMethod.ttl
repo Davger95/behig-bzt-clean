@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:LRMConstraint a bsdd:Property ;
+    rdfs:label "LRM Constraint"@en ;
+    bsdd:definition "Allows for the specification of constraints imposed by this Linear Referencing Method. For example, a Reference Post Linear Referencing Method may specify that referents be of type reference marker."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_LinearReferencingMethod .
+
+ex:LRMName a bsdd:Property ;
+    rdfs:label "LRM Name"@en ;
+    bsdd:definition "Gives the name of this Linear Referencing Method, such as kilometre-point."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_LinearReferencingMethod .
+
+ex:LRMType a bsdd:Property ;
+    rdfs:label "LRM Type"@en ;
+    bsdd:definition "Gives the type of this Linear Referencing Method."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_LinearReferencingMethod .
+
+ex:LRMUnit a bsdd:Property ;
+    rdfs:label "LRM Unit"@en ;
+    bsdd:definition "Specifies the units of measure used by this Linear Referencing Method for measures along the linear element being measured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_LinearReferencingMethod .
+
+ex:UserDefinedLRMType a bsdd:Property ;
+    rdfs:label "User Defined LRM Type"@en ;
+    bsdd:definition "Gives the user defined type of this Linear Referencing Method when property [[LRMType]] is [[LRM_USERDEFINED]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_LinearReferencingMethod .
+
+pset:Pset_LinearReferencingMethod a bsdd:PropertySet ;
+    rdfs:label "Pset_LinearReferencingMethod"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_LinearReferencingMethod> a bsdd:Class ;
+    rdfs:label "Property Set: Linear Referencing Method"@en ;
+    bsdd:definition "Describes the manner in which measurements are made along (and optionally offset from) a linear element."@en .
+

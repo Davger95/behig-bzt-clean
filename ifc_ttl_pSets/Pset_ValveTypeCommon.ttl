@@ -1,0 +1,75 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CloseOffRating a bsdd:Property ;
+    rdfs:label "Close Off Rating"@en ;
+    bsdd:definition "Close off rating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:FlowCoefficient a bsdd:Property ;
+    rdfs:label "Flow Coefficient"@en ;
+    bsdd:definition "Flow coefficient (the quantity of fluid that passes through a fully open valve at unit pressure drop), typically expressed as the Kv or Cv value for the valve."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:Size a bsdd:Property ;
+    rdfs:label "Size"@en ;
+    bsdd:definition "The size of the connection to the valve (or to each connection for faucets, mixing valves, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:TestPressure a bsdd:Property ;
+    rdfs:label "Test Pressure"@en ;
+    bsdd:definition "The maximum pressure to which the valve has been subjected under test."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:ValveMechanism a bsdd:Property ;
+    rdfs:label "Valve Mechanism"@en ;
+    bsdd:definition "Valve that has a ported ball that can be turned relative to the body seat ports.;Valve in which a streamlined disc pivots about a diametric axis.;Screwdown valve in which the closing gate is shaped in a configured manner to have a more precise control of pressure and flow change across the valve.;Valve with a tapered seating, in which a rotatable plug is retained by means of a gland and gland packing.;Screwdown valve that has a spherical body.;Plug valve in which a lubricant is injected under pressure between the plug face and the body.;Valve for regulating the flow in or from a pipe, in which a slender cone moves along the axis of flow to close against a fixed conical seat.;Screwdown valve that has a machined plate that slides in formed grooves to form a seal.;Valve that has a ported plug that can be turned relative to the body seat ports.;Screwdown valve that has a wedge shaped plate fitting into tapered guides to form a seal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:ValveOperation a bsdd:Property ;
+    rdfs:label "Valve Operation"@en ;
+    bsdd:definition "A valve that is closed by the action of a weighted lever being released, the weight normally being prevented from dropping by being held by a wire, the closure normally being made by the action of heat on a fusible link in the wire;A valve that is opened and closed by the action of a float that rises and falls with water level. The float may be a ball attached to a lever or other mechanism;A valve that is opened and closed by hydraulic actuation;A valve that is opened and closed by the action of a lever rotating the gate within the valve.;A valve that requires the use of a special lockshield key for opening and closing, the operating mechanism being protected by a shroud during normal operation.;A valve that is opened and closed by the action of an electric motor on an actuator;A valve that is opened and closed by pneumatic actuation;A valve that is normally held open by a magnetic field in a coil acting on the gate but that is closed immediately if the electrical current generating the magnetic field is removed.;A valve that is normally held in position by the pressure of a spring on a plate but that may be caused to open if the pressure of the fluid is sufficient to overcome the spring pressure.;A valve in which the ports are opened or closed to maintain a required predetermined temperature.;A valve that is opened and closed by the action of a wheel moving the gate within the valve."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:ValvePattern a bsdd:Property ;
+    rdfs:label "Valve Pattern"@en ;
+    bsdd:definition "Valve that has a single entry port from the system that it serves, the exit port being to the surrounding environment.;Valve in which the direction of flow is changed through 90 degrees.;Valve in which the flow is straight through.;Valve with three separate ports.;Valve with 4 separate ports."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+ex:WorkingPressure a bsdd:Property ;
+    rdfs:label "Working Pressure"@en ;
+    bsdd:definition "Working pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ValveTypeCommon .
+
+pset:Pset_ValveTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ValveTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Valve Type Common"@en ;
+    bsdd:definition "Valve type common attributes."@en .
+

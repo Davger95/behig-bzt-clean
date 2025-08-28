@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ElectricalCrossCapacity a bsdd:Property ;
+    rdfs:label "Electrical Cross Capacity"@en ;
+    bsdd:definition "Indicates the electrical cross capacity of the transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeTransportEquipment .
+
+ex:IsUpgradable a bsdd:Property ;
+    rdfs:label "Is Upgradable"@en ;
+    bsdd:definition "Indicates whether the transport equipment can be upgraded or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeTransportEquipment .
+
+ex:NumberOfSlots a bsdd:Property ;
+    rdfs:label "Number of Slots"@en ;
+    bsdd:definition "Indicates the number of slots."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeTransportEquipment .
+
+ex:TransportEquipmentAssemblyType a bsdd:Property ;
+    rdfs:label "Transport Equipment Assembly Type"@en ;
+    bsdd:definition "Indicates the type of transport equipment assembly."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeTransportEquipment .
+
+ex:TransportEquipmentType a bsdd:Property ;
+    rdfs:label "Transport Equipment Type"@en ;
+    bsdd:definition "Indicates the type of transport equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeTransportEquipment .
+
+pset:Pset_CommunicationsApplianceTypeTransportEquipment a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeTransportEquipment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeTransportEquipment> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Transport Equipment"@en ;
+    bsdd:definition "Properties common to a transport equipment. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with predefined type TRANSPORTEQUIPMENT."@en .
+

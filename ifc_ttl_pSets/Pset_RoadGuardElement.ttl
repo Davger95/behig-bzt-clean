@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:IsMoveable a bsdd:Property ;
+    rdfs:label "Is Moveable"@en ;
+    bsdd:definition "True if element is moveable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RoadGuardElement> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_RoadGuardElement .
+
+ex:IsTerminal a bsdd:Property ;
+    rdfs:label "Is Terminal"@en ;
+    bsdd:definition "True if element is a terminal. See class Terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RoadGuardElement> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_RoadGuardElement .
+
+ex:IsTransition a bsdd:Property ;
+    rdfs:label "Is Transition"@en ;
+    bsdd:definition "True if element is a transition. See class Transition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RoadGuardElement> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_RoadGuardElement .
+
+ex:TerminalType a bsdd:Property ;
+    rdfs:label "Terminal Type"@en ;
+    bsdd:definition "Specifies the kind of terminal if [[IsTerminal]] is true."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RoadGuardElement> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RoadGuardElement .
+
+pset:Pset_RoadGuardElement a bsdd:PropertySet ;
+    rdfs:label "Pset_RoadGuardElement"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RoadGuardElement> a bsdd:Class ;
+    rdfs:label "Property Set: Road Guard Element"@en ;
+    bsdd:definition "Properties assigned to [[IfcWall]]/PARAPET or [[IfcRailing]]/GUARDRAIL when assigned as road guard elements."@en .
+

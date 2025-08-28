@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Complementaryfunction a bsdd:Property ;
+    rdfs:label "Complementary Function"@en ;
+    bsdd:definition "Indicates the complementary function of the drain channel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+ex:FlowRating a bsdd:Property ;
+    rdfs:label "Flow Rating"@en ;
+    bsdd:definition "Actual flow capacity for the gutter. [[Value]] of 0.00 means this value has not been set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+ex:IsCovered a bsdd:Property ;
+    rdfs:label "Is Covered"@en ;
+    bsdd:definition "This property defines if the drain channel has a cover (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+ex:IsMonitored a bsdd:Property ;
+    rdfs:label "Is Monitored"@en ;
+    bsdd:definition "This property defines if the Drain Channel is monitored (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+ex:OrthometricHeight a bsdd:Property ;
+    rdfs:label "Ort Home Tric Height"@en ;
+    bsdd:definition "The orthometric height is the vertical distance H along the plumb line from a point of interest to a reference surface known as the geoid, the vertical datum that approximates mean sea level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+ex:Slope a bsdd:Property ;
+    rdfs:label "Slope"@en ;
+    bsdd:definition "[[Slope]] angle - relative to horizontal (0.0 degrees).The shape information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the shape properties, provided in the attached property, the geometric parameters take precedence. For geometry editing applications,this value should be write-only."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeGutter .
+
+pset:Pset_PipeSegmentTypeGutter a bsdd:PropertySet ;
+    rdfs:label "Pset_PipeSegmentTypeGutter"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeGutter> a bsdd:Class ;
+    rdfs:label "Property Set: Pipe Segment Type Gutter"@en ;
+    bsdd:definition "Gutter segment type common attributes."@en .
+

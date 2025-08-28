@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AntennaGain a bsdd:Property ;
+    rdfs:label "Antenna Gain"@en ;
+    bsdd:definition "Indicates the antenna gain, which is a ratio of the power transmitted by an antenna in a specific direction compared to an isotropic antenna."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAntenna> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAntenna .
+
+ex:AntennaType a bsdd:Property ;
+    rdfs:label "Antenna Type"@en ;
+    bsdd:definition "Indicates the type of antenna."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAntenna> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAntenna .
+
+ex:PolarizationMode a bsdd:Property ;
+    rdfs:label "Polarization Mode"@en ;
+    bsdd:definition "Indicates the polarization mode of antenna."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAntenna> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAntenna .
+
+ex:RadiationPattern a bsdd:Property ;
+    rdfs:label "Radiation Pattern"@en ;
+    bsdd:definition "Indicates the radiation pattern of antenna."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAntenna> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAntenna .
+
+pset:Pset_CommunicationsApplianceTypeAntenna a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeAntenna"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAntenna> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Antenna"@en ;
+    bsdd:definition "Properties common to an antenna. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with the predefined type ANTENNA."@en .
+

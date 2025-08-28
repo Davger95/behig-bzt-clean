@@ -1,0 +1,31 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Quality a bsdd:Property ;
+    rdfs:label "Quality"@en ;
+    bsdd:definition "Indicates the quality of measurement or failure condition, which may be further qualified by the [[Status]].measured values are considered reliable;measured values are considered not reliable (i.e. a fault has been detected);reliability of values is uncertain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowInstrumentPHistory> ;
+    bsdd:propertySet pset:Pset_FlowInstrumentPHistory .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowInstrumentPHistory> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FlowInstrumentPHistory .
+
+ex:Value a bsdd:Property ;
+    rdfs:label "Value"@en ;
+    bsdd:definition "The expected range and default value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowInstrumentPHistory> ;
+    bsdd:propertySet pset:Pset_FlowInstrumentPHistory .
+
+pset:Pset_FlowInstrumentPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_FlowInstrumentPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowInstrumentPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Flow Instrument Phistory"@en ;
+    bsdd:definition "Properties for history of flow instrument values."@en .
+

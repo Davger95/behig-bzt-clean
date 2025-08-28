@@ -1,0 +1,82 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CapacityCurve a bsdd:Property ;
+    rdfs:label "Capacity Curve"@en ;
+    bsdd:definition "Chiller cooling capacity is a function of condensing temperature and evaporating temperature, data is in table form, [[Capacity]] = f (TempCon, TempEvp), capacity = a1+b1*Tei+c1*Tei\\2+d1*Tci+e1*Tci\\2+f1*Tei*Tci.; This table uses multiple input variables; to represent, both DefiningValues and DefinedValues lists are null and IfcTable is attached using IfcResourceConstraintRelationship and IfcMetric.; 1.[[Capacity]]; 2.[[CondensingTemperature]]; 3.[[EvaporatingTemperature]]"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:ChillerCapacity a bsdd:Property ;
+    rdfs:label "Chiller Capacity"@en ;
+    bsdd:definition "Nominal cooling capacity of chiller at standardized conditions as defined by the agency having jurisdiction."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:CoefficientOfPerformanceCurve a bsdd:Property ;
+    rdfs:label "Coefficient of Performance Curve"@en ;
+    bsdd:definition "Chiller coefficient of performance (COP) is function of condensing temperature and evaporating temperature, data is in table form, COP= f (TempCon, TempEvp), COP = a2+b2*Tei+c2*Tei\\2+d2*Tci+e2*Tci\\2+f2*Tei*Tci.; This table uses multiple input variables; to represent, both DefiningValues and DefinedValues lists are null and IfcTable is attached using IfcResourceConstraintRelationship and IfcMetric.; 1.[[CoefficientOfPerformance]]; 2.[[CondensingTemperature]]; 3.[[EvaporatingTemperature]]"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:FullLoadRatioCurve a bsdd:Property ;
+    rdfs:label "Full Load Ratio Curve"@en ;
+    bsdd:definition "Ratio of actual power to full load power as a quadratic function of part load, at certain condensing and evaporating temperature, FracFullLoadPower = f ( [[PartLoadRatio]])."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:NominalCondensingTemperature a bsdd:Property ;
+    rdfs:label "Nominal Condensing Temperature"@en ;
+    bsdd:definition "Chiller condensing temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:NominalEfficiency a bsdd:Property ;
+    rdfs:label "Nominal Efficiency"@en ;
+    bsdd:definition "Nominal object efficiency under nominal conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:NominalEvaporatingTemperature a bsdd:Property ;
+    rdfs:label "Nominal Evaporating Temperature"@en ;
+    bsdd:definition "Chiller evaporating temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:NominalHeatRejectionRate a bsdd:Property ;
+    rdfs:label "Nominal Heat Rejection Rate"@en ;
+    bsdd:definition "Sum of the refrigeration effect and the heat equivalent of the power input to the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:NominalPowerConsumption a bsdd:Property ;
+    rdfs:label "Nominal Power Consumption"@en ;
+    bsdd:definition "Nominal total power consumption."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ChillerTypeCommon .
+
+pset:Pset_ChillerTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ChillerTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ChillerTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Chiller Type Common"@en ;
+    bsdd:definition "Chiller type common attributes."@en .
+

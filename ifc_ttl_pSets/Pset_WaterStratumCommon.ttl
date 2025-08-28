@@ -1,0 +1,53 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AnnualRange a bsdd:Property ;
+    rdfs:label "Annual Range"@en ;
+    bsdd:definition "Indicative (95%-100%) annual range in levels."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+ex:AnnualTrend a bsdd:Property ;
+    rdfs:label "Annual Trend"@en ;
+    bsdd:definition "Indicative (95%-100%) annual rise in level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+ex:IsFreshwater a bsdd:Property ;
+    rdfs:label "Is Fresh Water"@en ;
+    bsdd:definition "Indication of freshwater (true,false or unknown)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+ex:SeicheRange a bsdd:Property ;
+    rdfs:label "Seiche Range"@en ;
+    bsdd:definition "Indicative (95%-100%) range between peaks and troughts of seiche (resonant) waves."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+ex:TidalRange a bsdd:Property ;
+    rdfs:label "Tidal Range"@en ;
+    bsdd:definition "Indicative (95%-100%) range between high and low tide levels."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+ex:WaveRange a bsdd:Property ;
+    rdfs:label "Wave Range"@en ;
+    bsdd:definition "Indicative (95%-100%) range between peaks and troughs of waves"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WaterStratumCommon .
+
+pset:Pset_WaterStratumCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_WaterStratumCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WaterStratumCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Water Stratum Common"@en ;
+    bsdd:definition "Properties expressing the composition and any variability in the height of the body of water. Ranges are non-negative describing a spread."@en .
+

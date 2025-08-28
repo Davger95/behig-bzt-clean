@@ -1,0 +1,103 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BoundaryAreaHeatLoss a bsdd:Property ;
+    rdfs:label "Boundary Area Heat Loss"@en ;
+    bsdd:definition "[[Heat]] loss per unit area for the boundary object. This is a design input value for use in the absence of calculated load data."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:CeilingRAPlenum a bsdd:Property ;
+    rdfs:label "Ceiling Raplenum"@en ;
+    bsdd:definition "Ceiling plenum used for return air or not. TRUE = Yes, FALSE = No."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:CoolingDesignAirFlow a bsdd:Property ;
+    rdfs:label "Cooling Design Air Flow"@en ;
+    bsdd:definition "The air flowrate required during the peak cooling conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:CoolingDryBulb a bsdd:Property ;
+    rdfs:label "Cooling Dry Bulb"@en ;
+    bsdd:definition "Dry bulb temperature, usually for for cooling design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:CoolingRelativeHumidity a bsdd:Property ;
+    rdfs:label "Cooling Relative Humidity"@en ;
+    bsdd:definition "Inside relative humidity for cooling design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:DesignAirFlow a bsdd:Property ;
+    rdfs:label "Design Air Flow"@en ;
+    bsdd:definition "Design air flow rate for the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:HeatingDesignAirFlow a bsdd:Property ;
+    rdfs:label "Heating Design Air Flow"@en ;
+    bsdd:definition "The air flowrate required during the peak heating conditions, but could also be determined by minimum ventilation requirement or minimum air change requirements."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:HeatingDryBulb a bsdd:Property ;
+    rdfs:label "Heating Dry Bulb"@en ;
+    bsdd:definition "Dry bulb temperature for heating design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:HeatingRelativeHumidity a bsdd:Property ;
+    rdfs:label "Heating Relative Humidity"@en ;
+    bsdd:definition "Inside relative humidity for heating design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:SensibleHeatGain a bsdd:Property ;
+    rdfs:label "Sensible Heat Gain"@en ;
+    bsdd:definition "The sensible heat or energy gained by the space during the peak conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:TotalHeatGain a bsdd:Property ;
+    rdfs:label "Total Heat Gain"@en ;
+    bsdd:definition "The total (sensible+latent) amount of heat or energy gained by the space at the time of the space's peak cooling conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:TotalHeatLoss a bsdd:Property ;
+    rdfs:label "Total Heat Loss"@en ;
+    bsdd:definition "The total amount of heat or energy lost by the space at the time of the space's peak heating conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+ex:VentilationDesignAirFlow a bsdd:Property ;
+    rdfs:label "Ventilation Design Air Flow"@en ;
+    bsdd:definition "[[Ventilation]] outside air requirement for the space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceAirHandlingDimensioning .
+
+pset:Pset_SpaceAirHandlingDimensioning a bsdd:PropertySet ;
+    rdfs:label "Pset_SpaceAirHandlingDimensioning"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceAirHandlingDimensioning> a bsdd:Class ;
+    rdfs:label "Property Set: Space Air Handling Dimensioning"@en ;
+    bsdd:definition "Properties for Space AirHandling Dimensioning."@en .
+

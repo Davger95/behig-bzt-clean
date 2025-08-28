@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BreakdownVoltageTolerance a bsdd:Property ;
+    rdfs:label "Break Down Voltage Tolerance"@en ;
+    bsdd:definition "Nominal value of the spark gap breakdown voltage tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+ex:Capacitance a bsdd:Property ;
+    rdfs:label "Capacitance"@en ;
+    bsdd:definition "Maximum value of the capacitance between the electrodes at specified frequency and temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+ex:CurrentRMS a bsdd:Property ;
+    rdfs:label "Current Rms"@en ;
+    bsdd:definition "Maximum rms (root mean square) current of an electric-electronic or electromechanical component at specified ambient temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+ex:PowerDissipation a bsdd:Property ;
+    rdfs:label "Power Dissipation"@en ;
+    bsdd:definition "Permissible power which may be dissipated continuously, at specified conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+ex:Resistivity a bsdd:Property ;
+    rdfs:label "Resistivity"@en ;
+    bsdd:definition "Electrical resistivity of a rock or soil (Ohm-m)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+ex:SparkGapType a bsdd:Property ;
+    rdfs:label "Spark Gap Type"@en ;
+    bsdd:definition "[[Type]] of Spark gap."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeSparkGap .
+
+pset:Pset_ProtectiveDeviceTypeSparkGap a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceTypeSparkGap"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeSparkGap> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Type Spark Gap"@en ;
+    bsdd:definition "Spark gap properties used in energy domain. The property set can be used by the predefined type SPARKGAP and VOLTAGELIMITER of [[IfcProtectiveDevice]]."@en .
+

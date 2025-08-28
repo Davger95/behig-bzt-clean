@@ -1,0 +1,66 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:DischargePressureLoss a bsdd:Property ;
+    rdfs:label "Discharge Pressure Loss"@en ;
+    bsdd:definition "Fan discharge pressure loss associated with the discharge arrangement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:DischargeVelocity a bsdd:Property ;
+    rdfs:label "Discharge Velocity"@en ;
+    bsdd:definition "The speed at which air discharges from the fan through the fan housing discharge opening."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:DrivePowerLoss a bsdd:Property ;
+    rdfs:label "Drive Power Loss"@en ;
+    bsdd:definition "Fan drive power losses associated with the type of connection between the motor and the fan wheel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:FanEfficiency a bsdd:Property ;
+    rdfs:label "Fan Efficiency"@en ;
+    bsdd:definition "Fan mechanical efficiency."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:FanPowerRate a bsdd:Property ;
+    rdfs:label "Fan Power Rate"@en ;
+    bsdd:definition "Fan power consumption."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:FanRotationSpeed a bsdd:Property ;
+    rdfs:label "Fan Rotation Speed"@en ;
+    bsdd:definition "Fan rotation speed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:OverallEfficiency a bsdd:Property ;
+    rdfs:label "Overall Efficiency"@en ;
+    bsdd:definition "Total efficiency of object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:ShaftPowerRate a bsdd:Property ;
+    rdfs:label "Shaft Power Rate"@en ;
+    bsdd:definition "Fan shaft power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+ex:WheelTipSpeed a bsdd:Property ;
+    rdfs:label "Wheel Tip Speed"@en ;
+    bsdd:definition "Fan blade tip speed, typically defined as the linear speed of the tip of the fan blade furthest from the shaft."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> ;
+    bsdd:propertySet pset:Pset_FanPHistory .
+
+pset:Pset_FanPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_FanPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FanPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Fan Phistory"@en ;
+    bsdd:definition "Fan performance history attributes."@en .
+

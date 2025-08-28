@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:KeypadType a bsdd:Property ;
+    rdfs:label "Key Pad Type"@en ;
+    bsdd:definition "A list of the available types of keypad switch from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeKeypad> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeKeypad .
+
+pset:Pset_SwitchingDeviceTypeKeypad a bsdd:PropertySet ;
+    rdfs:label "Pset_SwitchingDeviceTypeKeypad"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeKeypad> a bsdd:Class ;
+    rdfs:label "Property Set: Switching Device Type Keypad"@en ;
+    bsdd:definition "A keypad is a switch supporting multiple functions."@en .
+

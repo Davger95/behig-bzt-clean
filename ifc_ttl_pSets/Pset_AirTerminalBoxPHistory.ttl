@@ -1,0 +1,36 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowCurve a bsdd:Property ;
+    rdfs:label "Air Flow Curve"@en ;
+    bsdd:definition "Air flowrate versus damper position relationship;airflow = f ( valve position)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxPHistory .
+
+ex:AtmosphericPressure a bsdd:Property ;
+    rdfs:label "Atmospheric Pressure"@en ;
+    bsdd:definition "Ambient atmospheric pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxPHistory .
+
+ex:DamperPosition a bsdd:Property ;
+    rdfs:label "Damper Position"@en ;
+    bsdd:definition "Control damper position, ranging from 0 to 1; damper position (0=closed=90deg position angle, 1=open=0deg position angle)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxPHistory .
+
+ex:Sound a bsdd:Property ;
+    rdfs:label "Sound"@en ;
+    bsdd:definition "[[Sound]] performance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxPHistory> ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxPHistory .
+
+pset:Pset_AirTerminalBoxPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_AirTerminalBoxPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Air Terminal Box Phistory"@en ;
+    bsdd:definition "Air terminal box performance history attributes."@en .
+

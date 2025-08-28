@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ContractualType a bsdd:Property ;
+    rdfs:label "Contractual Type"@en ;
+    bsdd:definition "The contractual type of the work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:FaultPriorityType a bsdd:Property ;
+    rdfs:label "Fault Priority Type"@en ;
+    bsdd:definition "action is required urgently.;action can occur within a reasonable period of time.;action can occur when convenient."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:IfNotAccomplished a bsdd:Property ;
+    rdfs:label "If Not Accomplished"@en ;
+    bsdd:definition "Comments if the job is not accomplished."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:LocationPriorityType a bsdd:Property ;
+    rdfs:label "Location Priority Type"@en ;
+    bsdd:definition "action is required urgently.;action can occur within a reasonable period of time.;action can occur when convenient."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:MaintenanceType a bsdd:Property ;
+    rdfs:label "Maintenance Type"@en ;
+    bsdd:definition "generated as a result of the condition of an asset or artefact being less than a determined value.;generated as a result of an immediate and urgent need for maintenance action.;generated as a result of immediate corrective action being needed but with sufficient time available for the work order to be included in maintenance planning.;generated as a result of a fixed, periodic maintenance requirement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:ProductDescription a bsdd:Property ;
+    rdfs:label "Product Description"@en ;
+    bsdd:definition "A textual description of the products that require the work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:ScheduledFrequency a bsdd:Property ;
+    rdfs:label "Schedule D Frequency"@en ;
+    bsdd:definition "The period of time between expected instantiations of a work order that may have been predefined."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+ex:WorkTypeRequested a bsdd:Property ;
+    rdfs:label "Work Type Requested"@en ;
+    bsdd:definition "Work type requested in circumstances where there are categorizations of types of work task. It could be used to identify a remedial task, minor work task, electrical task etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderMaintenanceWorkOrder .
+
+pset:Pset_ProjectOrderMaintenanceWorkOrder a bsdd:PropertySet ;
+    rdfs:label "Pset_ProjectOrderMaintenanceWorkOrder"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderMaintenanceWorkOrder> a bsdd:Class ;
+    rdfs:label "Property Set: Project Order Maintenance Work Order"@en ;
+    bsdd:definition "A MaintenanceWorkOrder is a detailed description of maintenance work that is to be performed. Note that the Scheduled Frequency property of the maintenance work order is used when the order is required as an instance of a scheduled work order."@en .
+

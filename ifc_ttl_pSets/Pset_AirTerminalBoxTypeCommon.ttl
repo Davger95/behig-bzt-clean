@@ -1,0 +1,110 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowRateRange a bsdd:Property ;
+    rdfs:label "Air Flow Rate Range"@en ;
+    bsdd:definition "Possible range of airflow that can be delivered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:AirPressureRange a bsdd:Property ;
+    rdfs:label "Air Pressure Range"@en ;
+    bsdd:definition "Allowable air static pressure range at the entrance of the air terminal box."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:ArrangementType a bsdd:Property ;
+    rdfs:label "Arrangement Type"@en ;
+    bsdd:definition "Terminal box arrangement.;Terminal box receives warm or cold air from a single air supply duct.;Terminal box receives warm and cold air from separate air supply ducts."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:HasFan a bsdd:Property ;
+    rdfs:label "Has Fan"@en ;
+    bsdd:definition "Terminal box has a fan inside (fan powered box)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:HasReturnAir a bsdd:Property ;
+    rdfs:label "Has Return Air"@en ;
+    bsdd:definition "Terminal box has return air mixed with supply air from duct work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:HasSoundAttenuator a bsdd:Property ;
+    rdfs:label "Has Sound Attenuator"@en ;
+    bsdd:definition "If TRUE, the object has sound attenuation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:HousingThickness a bsdd:Property ;
+    rdfs:label "Housing Thickness"@en ;
+    bsdd:definition "Air terminal box housing material thickness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:NominalAirFlowRate a bsdd:Property ;
+    rdfs:label "Nominal Air Flow Rate"@en ;
+    bsdd:definition "Nominal air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:NominalDamperDiameter a bsdd:Property ;
+    rdfs:label "Nominal Damper Diameter"@en ;
+    bsdd:definition "Nominal damper diameter."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:NominalInletAirPressure a bsdd:Property ;
+    rdfs:label "Nominal Inlet Air Pressure"@en ;
+    bsdd:definition "Nominal airflow inlet static pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:OperationTemperatureRange a bsdd:Property ;
+    rdfs:label "Operation Temperature Range"@en ;
+    bsdd:definition "Allowable operation ambient air temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:ReheatType a bsdd:Property ;
+    rdfs:label "Reheat Type"@en ;
+    bsdd:definition "Terminal box reheat type."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:ReturnAirFractionRange a bsdd:Property ;
+    rdfs:label "Return Air Fraction Range"@en ;
+    bsdd:definition "Allowable return air fraction range as a fraction of discharge airflow."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalBoxTypeCommon .
+
+pset:Pset_AirTerminalBoxTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_AirTerminalBoxTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalBoxTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Air Terminal Box Type Common"@en ;
+    bsdd:definition "Air terminal box type common attributes."@en .
+

@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MaximumCurrent a bsdd:Property ;
+    rdfs:label "Maximum Current"@en ;
+    bsdd:definition "The maximum allowed current that a device is certified to handle."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowMeterTypeEnergyMeter> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FlowMeterTypeEnergyMeter .
+
+ex:MultipleTarriff a bsdd:Property ;
+    rdfs:label "Multiple Tarriff"@en ;
+    bsdd:definition "Indicates whether meter has built-in support for multiple tarriffs (variable energy cost rates)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowMeterTypeEnergyMeter> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_FlowMeterTypeEnergyMeter .
+
+ex:NominalCurrent a bsdd:Property ;
+    rdfs:label "Nominal Current"@en ;
+    bsdd:definition "The nominal current that is designed to be measured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowMeterTypeEnergyMeter> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FlowMeterTypeEnergyMeter .
+
+pset:Pset_FlowMeterTypeEnergyMeter a bsdd:PropertySet ;
+    rdfs:label "Pset_FlowMeterTypeEnergyMeter"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FlowMeterTypeEnergyMeter> a bsdd:Class ;
+    rdfs:label "Property Set: Flow Meter Type Energy Meter"@en ;
+    bsdd:definition "Device that measures, indicates and sometimes records, the energy usage in a system."@en .
+

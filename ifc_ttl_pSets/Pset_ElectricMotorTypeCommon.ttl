@@ -1,0 +1,89 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ElectricMotorEfficiency a bsdd:Property ;
+    rdfs:label "Electric Motor Efficiency"@en ;
+    bsdd:definition "The ratio of output capacity to intake capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:FrameSize a bsdd:Property ;
+    rdfs:label "Frame Size"@en ;
+    bsdd:definition "Designation of the frame size according to the named range of frame sizes designated at the place of use or according to a given standard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:HasPartWinding a bsdd:Property ;
+    rdfs:label "Has Part Wind Ing"@en ;
+    bsdd:definition "Indication of whether the motor is single speed, i.e. has a single winding (= FALSE) or multi-speed i.e.has part winding (= TRUE) ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:IsGuarded a bsdd:Property ;
+    rdfs:label "Is Guarded"@en ;
+    bsdd:definition "Indication of whether the motor enclosure is guarded (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:LockedRotorCurrent a bsdd:Property ;
+    rdfs:label "Locked Rotor Current"@en ;
+    bsdd:definition "Input current when a motor armature is energized but not rotating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:MaximumPowerOutput a bsdd:Property ;
+    rdfs:label "Maximum Power Output"@en ;
+    bsdd:definition "The maximum output power rating of the engine."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:MotorEnclosureType a bsdd:Property ;
+    rdfs:label "Motor En Closure Type"@en ;
+    bsdd:definition "A list of the available types of motor enclosure from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:StartCurrentFactor a bsdd:Property ;
+    rdfs:label "Start Current Factor"@en ;
+    bsdd:definition "IEC. Start current factor defines how large the peak starting current will become on the engine. [[StartCurrentFactor]] is multiplied to [[NominalCurrent]] and to give the start current."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:StartingTime a bsdd:Property ;
+    rdfs:label "Starting Time"@en ;
+    bsdd:definition "The time (in s) needed for the motor to reach its rated speed with its driven equipment attached, starting from standstill and at the nominal voltage applied at its terminals."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+ex:TeTime a bsdd:Property ;
+    rdfs:label "Te Time"@en ;
+    bsdd:definition "The maximum time (in s) at which the motor could run with locked rotor when the motor is used in an EX-environment. The time indicates that a protective device should trip before this time when the starting current of the motor is slowing through the device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricMotorTypeCommon .
+
+pset:Pset_ElectricMotorTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricMotorTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricMotorTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Electric Motor Type Common"@en ;
+    bsdd:definition "Defines a particular type of engine that is a machine for converting electrical energy into mechanical energy. Note that in cases where a close coupled or monobloc pump or close coupled fan is being driven by the motor, the motor may itself be considered to be directly part of the pump or fan. In this case , motor information may need to be specified directly at the pump or fan and not througfh separate motor/motor connection entities."@en .
+

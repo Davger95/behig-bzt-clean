@@ -1,0 +1,124 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcousticRating a bsdd:Property ;
+    rdfs:label "Acoustic Rating"@en ;
+    bsdd:definition "Acoustic rating for this object.; It is provided according to the national building code. It indicates the sound transmission resistance of this object by an index ratio (instead of providing full sound absorption values)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:FireExit a bsdd:Property ;
+    rdfs:label "Fire Exit"@en ;
+    bsdd:definition "Indication whether this object is designed to serve as an exit in the case of fire (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:FireRating a bsdd:Property ;
+    rdfs:label "Fire Rating"@en ;
+    bsdd:definition "Fire rating for this object. It is given according to the national fire safety classification."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:GlazingAreaFraction a bsdd:Property ;
+    rdfs:label "Glazing Area Fraction"@en ;
+    bsdd:definition "Fraction of the glazing area relative to the total area of the filling element.; It shall be used, if the glazing area is not given separately for all panels within the filling element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:HasDrive a bsdd:Property ;
+    rdfs:label "Has Drive"@en ;
+    bsdd:definition "Indication whether this object has an automatic drive to operate it (TRUE) or no drive (FALSE)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:HasSillExternal a bsdd:Property ;
+    rdfs:label "Has Sill External"@en ;
+    bsdd:definition "Indication whether the window opening has an external sill (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:HasSillInternal a bsdd:Property ;
+    rdfs:label "Has Sill Internal"@en ;
+    bsdd:definition "Indication whether the window opening has an internal sill (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:Infiltration a bsdd:Property ;
+    rdfs:label "Infiltration"@en ;
+    bsdd:definition "[[Infiltration]] flowrate of outside air for the filler object based on the area of the filler object at a pressure level of 50 Pascals. It shall be used, if the length of all joints is unknown."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:IsExternal a bsdd:Property ;
+    rdfs:label "Is External"@en ;
+    bsdd:definition "Indication whether the element is designed for use in the exterior (TRUE) or not (FALSE). If (TRUE) it is an external element and faces the outside of the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:MechanicalLoadRating a bsdd:Property ;
+    rdfs:label "Mechanical Load Rating"@en ;
+    bsdd:definition "Mechanical load rating for this object.; It is provided according to the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:SecurityRating a bsdd:Property ;
+    rdfs:label "Security Rating"@en ;
+    bsdd:definition "Index based rating system indicating security level.; It is giving according to the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:SmokeStop a bsdd:Property ;
+    rdfs:label "Smoke Stop"@en ;
+    bsdd:definition "Indication whether the object is designed to provide a smoke stop (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:ThermalTransmittance a bsdd:Property ;
+    rdfs:label "Thermal Transmittance"@en ;
+    bsdd:definition "Thermal transmittance coefficient (U-[[Value]]) of an element, within the direction of the thermal flow (including all materials)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:WaterTightnessRating a bsdd:Property ;
+    rdfs:label "Water Tightness Rating"@en ;
+    bsdd:definition "[[Water]] tightness rating for this object.; It is provided according to the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+ex:WindLoadRating a bsdd:Property ;
+    rdfs:label "Wind Load Rating"@en ;
+    bsdd:definition "Wind load resistance rating for this object.; It is provided according to the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WindowCommon .
+
+pset:Pset_WindowCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_WindowCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Window Common"@en ;
+    bsdd:definition "Properties common to the definition of all occurrences of Window."@en .
+

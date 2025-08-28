@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:PanelDepth a bsdd:Property ;
+    rdfs:label "Panel Depth"@en ;
+    bsdd:definition "[[Depth]] of the panel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DoorPanelProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DoorPanelProperties .
+
+ex:PanelOperation a bsdd:Property ;
+    rdfs:label "Panel Operation"@en ;
+    bsdd:definition "The way of operation of a panel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DoorPanelProperties> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DoorPanelProperties .
+
+ex:PanelPosition a bsdd:Property ;
+    rdfs:label "Panel Position"@en ;
+    bsdd:definition "Position of the panel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DoorPanelProperties> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DoorPanelProperties .
+
+ex:PanelWidth a bsdd:Property ;
+    rdfs:label "Panel Width"@en ;
+    bsdd:definition "[[Width]] of the panel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DoorPanelProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DoorPanelProperties .
+
+pset:Pset_DoorPanelProperties a bsdd:PropertySet ;
+    rdfs:label "Pset_DoorPanelProperties"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DoorPanelProperties> a bsdd:Class ;
+    rdfs:label "Property Set: Door Panel Properties"@en ;
+    bsdd:definition "Properties of the door panel."@en .
+

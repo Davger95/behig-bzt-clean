@@ -1,0 +1,103 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyPlace a bsdd:Property ;
+    rdfs:label "Assembly Place"@en ;
+    bsdd:definition "Enumeration defining where the assembly is intended to take place, either in a factory, other offsite location or on the building site."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:CastingMethod a bsdd:Property ;
+    rdfs:label "Casting Method"@en ;
+    bsdd:definition "The method of casting the concrete into its designed form."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ConcreteCover a bsdd:Property ;
+    rdfs:label "Concrete Cover"@en ;
+    bsdd:definition "The protective concrete cover at the reinforcing bars according to local building regulations."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ConcreteCoverAtLinks a bsdd:Property ;
+    rdfs:label "Concrete Cover at Links"@en ;
+    bsdd:definition "The protective concrete cover at the reinforcement links according to local building regulations."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ConcreteCoverAtMainBars a bsdd:Property ;
+    rdfs:label "Concrete Cover at Main Bars"@en ;
+    bsdd:definition "The protective concrete cover at the main reinforcing bars according to local building regulations."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ConstructionToleranceClass a bsdd:Property ;
+    rdfs:label "Construction Tolerance Class"@en ;
+    bsdd:definition "Classification designation of the on-site construction tolerances according to local standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:DimensionalAccuracyClass a bsdd:Property ;
+    rdfs:label "Dimensional Accuracy Class"@en ;
+    bsdd:definition "Classification designation of the dimensional accuracy requirement according to local standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ExposureClass a bsdd:Property ;
+    rdfs:label "Exposure Class"@en ;
+    bsdd:definition "Classification of exposure to environmental conditions, usually specified in accordance with the concrete design code which is applied in the project."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ReinforcementAreaRatio a bsdd:Property ;
+    rdfs:label "Reinforcement Area Ratio"@en ;
+    bsdd:definition "The required ratio of the effective area of the reinforcement to the effective area of the concrete At any section of a reinforced concrete structural element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ReinforcementStrengthClass a bsdd:Property ;
+    rdfs:label "Reinforcement Strength Class"@en ;
+    bsdd:definition "Classification of the reinforcement strength in accordance with the concrete design code which is applied in the project. The reinforcing strength class often combines strength and ductility."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:ReinforcementVolumeRatio a bsdd:Property ;
+    rdfs:label "Reinforcement Volume Ratio"@en ;
+    bsdd:definition "The required ratio of the effective mass of the reinforcement to the effective volume of the concrete of a reinforced concrete structural element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:StrengthClass a bsdd:Property ;
+    rdfs:label "Strength Class"@en ;
+    bsdd:definition "Classification of the concrete strength in accordance with the concrete design code which is applied in the project."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+ex:StructuralClass a bsdd:Property ;
+    rdfs:label "Structural Class"@en ;
+    bsdd:definition "The structural class defined for the concrete structure (e.g. '1')."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConcreteElementGeneral .
+
+pset:Pset_ConcreteElementGeneral a bsdd:PropertySet ;
+    rdfs:label "Pset_ConcreteElementGeneral"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConcreteElementGeneral> a bsdd:Class ;
+    rdfs:label "Property Set: Concrete Element General"@en ;
+    bsdd:definition "General properties common to different types of concrete elements, including reinforced concrete elements. The property set can be used by a number of subtypes of [[IfcBuiltElement]], indicated that such element is designed or constructed using a concrete construction method."@en .
+

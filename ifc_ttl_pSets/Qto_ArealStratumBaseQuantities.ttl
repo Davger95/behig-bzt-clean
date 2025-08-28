@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Area a bsdd:Property ;
+    rdfs:label "Area"@en ;
+    bsdd:definition "Calculated area for the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ArealStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ArealStratumBaseQuantities .
+
+ex:Length a bsdd:Property ;
+    rdfs:label "Length"@en ;
+    bsdd:definition "The length of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ArealStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ArealStratumBaseQuantities .
+
+ex:PlanLength a bsdd:Property ;
+    rdfs:label "Plan Length"@en ;
+    bsdd:definition "Projected plan length of upper edge of slice."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ArealStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ArealStratumBaseQuantities .
+
+pset:Qto_ArealStratumBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_ArealStratumBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ArealStratumBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Areal Stratum Base Quantities"@en ;
+    bsdd:definition "Quantity measures associated to areal stratum such as in a geotechnical slice. Uncertainty is documented in [[Pset_Uncertainty]]."@en .
+

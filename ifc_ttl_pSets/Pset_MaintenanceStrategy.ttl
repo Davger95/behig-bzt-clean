@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AccidentResponse a bsdd:Property ;
+    rdfs:label "Accident Response"@en ;
+    bsdd:definition "Accident response chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssetCriticality a bsdd:Property ;
+    rdfs:label "Asset Criticality"@en ;
+    bsdd:definition "Rating of the asset's criticality to the operation of the facility"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssetFrailty a bsdd:Property ;
+    rdfs:label "Asset F Rail TY"@en ;
+    bsdd:definition "Rating of the asset's frailty to breakage or deterioration"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:AssetPriority a bsdd:Property ;
+    rdfs:label "Asset Priority"@en ;
+    bsdd:definition "Combined criticality and frailty rating indicating the operational and maintenance priority of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+ex:MonitoringType a bsdd:Property ;
+    rdfs:label "Monitoring Type"@en ;
+    bsdd:definition "Monitoring strategy chosen for the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceStrategy .
+
+pset:Pset_MaintenanceStrategy a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceStrategy"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceStrategy> a bsdd:Class ;
+    rdfs:label "Property Set: Maintenance Strategy"@en ;
+    bsdd:definition "Property set for the association of a maintenance strategy to an element, asset of system."@en .
+

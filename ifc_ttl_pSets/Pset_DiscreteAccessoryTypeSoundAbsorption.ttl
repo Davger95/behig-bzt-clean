@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:SoundAbsorptionLimit a bsdd:Property ;
+    rdfs:label "Sound Absorption Limit"@en ;
+    bsdd:definition "Mandatory limit values in sound absorption."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeSoundAbsorption> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeSoundAbsorption .
+
+pset:Pset_DiscreteAccessoryTypeSoundAbsorption a bsdd:PropertySet ;
+    rdfs:label "Pset_DiscreteAccessoryTypeSoundAbsorption"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeSoundAbsorption> a bsdd:Class ;
+    rdfs:label "Property Set: Discrete Accessory Type Sound Absorption"@en ;
+    bsdd:definition "Properties of sound absorption equipment used in railway. The property set can be used by the predefined type SOUNDABSORPTION of [[IfcDiscreteAccessory]]."@en .
+

@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NominalWeight a bsdd:Property ;
+    rdfs:label "Nominal Weight"@en ;
+    bsdd:definition "Nominal weight of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpringTensioner> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpringTensioner .
+
+ex:TensileStrength a bsdd:Property ;
+    rdfs:label "Tensile Strength"@en ;
+    bsdd:definition "Indicates the ability to withstand breakage apart under applied force."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpringTensioner> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpringTensioner .
+
+ex:TensioningWorkingRange a bsdd:Property ;
+    rdfs:label "Tensioning Working Range"@en ;
+    bsdd:definition "The working range of the tensioning equipment under normal operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpringTensioner> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpringTensioner .
+
+pset:Pset_SpringTensioner a bsdd:PropertySet ;
+    rdfs:label "Pset_SpringTensioner"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpringTensioner> a bsdd:Class ;
+    rdfs:label "Property Set: Spring Tensioner"@en ;
+    bsdd:definition "Properties of spring tensioner used in railway. The property set can be used by the predefined type TENSIONINGEQUIPMENT of [[IfcDiscreteAccessory]]."@en .
+

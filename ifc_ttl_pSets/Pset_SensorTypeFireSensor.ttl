@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AccuracyOfFireSensor a bsdd:Property ;
+    rdfs:label "Accuracy of Fire Sensor"@en ;
+    bsdd:definition "The accuracy of the sensor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeFireSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeFireSensor .
+
+ex:FireSensorSetPoint a bsdd:Property ;
+    rdfs:label "Fire Sensor Set Point"@en ;
+    bsdd:definition "The temperature value to be sensed to indicate the presence of fire."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeFireSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeFireSensor .
+
+ex:TimeConstant a bsdd:Property ;
+    rdfs:label "Time Constant"@en ;
+    bsdd:definition "The time constant of the sensor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeFireSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeFireSensor .
+
+pset:Pset_SensorTypeFireSensor a bsdd:PropertySet ;
+    rdfs:label "Pset_SensorTypeFireSensor"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeFireSensor> a bsdd:Class ;
+    rdfs:label "Property Set: Sensor Type Fire Sensor"@en ;
+    bsdd:definition "A device that senses or detects the presence of fire."@en .
+

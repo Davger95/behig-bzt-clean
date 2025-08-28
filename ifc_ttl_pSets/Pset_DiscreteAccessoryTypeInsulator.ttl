@@ -1,0 +1,96 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BendingStrength a bsdd:Property ;
+    rdfs:label "Bending Strength"@en ;
+    bsdd:definition "Bending strength."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:BreakdownVoltageTolerance a bsdd:Property ;
+    rdfs:label "Break Down Voltage Tolerance"@en ;
+    bsdd:definition "Nominal value of the spark gap breakdown voltage tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:CreepageDistance a bsdd:Property ;
+    rdfs:label "Creepage Distance"@en ;
+    bsdd:definition "Shortest distance or the sum of the shortest distances along the surface on an insulator between two conductive parts which normally have the operating voltage between them. (IEV ref 471-01-04)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:InstallationMethod a bsdd:Property ;
+    rdfs:label "Installation Method"@en ;
+    bsdd:definition "Method of installation of cable/conductor. Installation methods are typically defined by reference in standards such as IEC 60364-5-52, table 52A-1 or BS7671 Appendix 4 Table 4A1 etc. Selection of the value to be used should be determined from such a standard according to local usage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:InsulationMethod a bsdd:Property ;
+    rdfs:label "Insulation Method"@en ;
+    bsdd:definition "The method used to insulate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:InsulationVoltage a bsdd:Property ;
+    rdfs:label "Insulation Voltage"@en ;
+    bsdd:definition "The insulation voltage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:LightningPeakVoltage a bsdd:Property ;
+    rdfs:label "Lightning Peak Voltage"@en ;
+    bsdd:definition "The peak lightning voltage that the insulator could withstand."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:OperationalTemperatureRange a bsdd:Property ;
+    rdfs:label "Operational Temperature Range"@en ;
+    bsdd:definition "The temperature range in which the device operates normally."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:RMSWithstandVoltage a bsdd:Property ;
+    rdfs:label "Rms with Stand Voltage"@en ;
+    bsdd:definition "Rms value of sinusoidal power frequency voltage that the insulation of the given equipment can withstand during tests made under specified conditions and for a specified duration. (IEV ref 614-03-22"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:RatedCurrent a bsdd:Property ;
+    rdfs:label "Rated Current"@en ;
+    bsdd:definition "The current that a device is designed to handle."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:RatedVoltage a bsdd:Property ;
+    rdfs:label "Rated Voltage"@en ;
+    bsdd:definition "The range of allowed voltage that a device is certified to handle. The upper bound of this value is the maximum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+ex:Voltage a bsdd:Property ;
+    rdfs:label "Voltage"@en ;
+    bsdd:definition "The actual voltage and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryTypeInsulator .
+
+pset:Pset_DiscreteAccessoryTypeInsulator a bsdd:PropertySet ;
+    rdfs:label "Pset_DiscreteAccessoryTypeInsulator"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryTypeInsulator> a bsdd:Class ;
+    rdfs:label "Property Set: Discrete Accessory Type Insulator"@en ;
+    bsdd:definition "Properties of an insulator. The property set can be used by the predefined type INSULATOR of [[IfcDiscreteAccessory]]."@en .
+

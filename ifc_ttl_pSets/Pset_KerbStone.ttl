@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NominalHeight a bsdd:Property ;
+    rdfs:label "Nominal Height"@en ;
+    bsdd:definition "The nominal height of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_KerbStone .
+
+ex:NominalLength a bsdd:Property ;
+    rdfs:label "Nominal Length"@en ;
+    bsdd:definition "The nominal overall length of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In case of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_KerbStone .
+
+ex:NominalWidth a bsdd:Property ;
+    rdfs:label "Nominal Width"@en ;
+    bsdd:definition "The nominal overall width of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_KerbStone .
+
+ex:StoneFinishes a bsdd:Property ;
+    rdfs:label "Stone Finishes"@en ;
+    bsdd:definition "Eg. 'Polished', 'Bush Hammered', 'Split', 'Sawn', 'Flamed'"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_KerbStone .
+
+ex:TypeDesignation a bsdd:Property ;
+    rdfs:label "Type Designation"@en ;
+    bsdd:definition "[[Type]] designator for the element. The content depends on local standards. Eg. 'Bull nose', 'Half batter', 'Dropper', 'Chamfer' etc"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_KerbStone .
+
+pset:Pset_KerbStone a bsdd:PropertySet ;
+    rdfs:label "Pset_KerbStone"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_KerbStone> a bsdd:Class ;
+    rdfs:label "Property Set: Kerb Stone"@en ;
+    bsdd:definition "Properties for kerb stones."@en .
+

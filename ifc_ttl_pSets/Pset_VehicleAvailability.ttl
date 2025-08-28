@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MaintenanceDowntime a bsdd:Property ;
+    rdfs:label "Maintenance Down Time"@en ;
+    bsdd:definition "Maintenance downtime proportion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_VehicleAvailability> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_VehicleAvailability .
+
+ex:VehicleAvailability a bsdd:Property ;
+    rdfs:label "Vehicle Availability"@en ;
+    bsdd:definition "Vehicle or Plant availability"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_VehicleAvailability> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_VehicleAvailability .
+
+ex:WeatherDowntime a bsdd:Property ;
+    rdfs:label "Weather Down Time"@en ;
+    bsdd:definition "Weather downtime proportion"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_VehicleAvailability> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_VehicleAvailability .
+
+pset:Pset_VehicleAvailability a bsdd:PropertySet ;
+    rdfs:label "Pset_VehicleAvailability"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_VehicleAvailability> a bsdd:Class ;
+    rdfs:label "Property Set: Vehicle Availability"@en ;
+    bsdd:definition "Property set for the application of availability data to vehicles and equipment."@en .
+

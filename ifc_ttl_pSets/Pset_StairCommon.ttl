@@ -1,0 +1,138 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FireExit a bsdd:Property ;
+    rdfs:label "Fire Exit"@en ;
+    bsdd:definition "Indication whether this object is designed to serve as an exit in the case of fire (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:FireRating a bsdd:Property ;
+    rdfs:label "Fire Rating"@en ;
+    bsdd:definition "Fire rating for this object. It is given according to the national fire safety classification."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:HandicapAccessible a bsdd:Property ;
+    rdfs:label "Handicap Accessible"@en ;
+    bsdd:definition "Indication that this object is designed to be accessible by the handicapped. Set to (TRUE) if this object is rated as handicap accessible according to the local building codes, otherwise (FALSE). It is giving according to the requirements of the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:HasNonSkidSurface a bsdd:Property ;
+    rdfs:label "Has Non Skid Surface"@en ;
+    bsdd:definition "Indication whether the surface finish is designed to prevent slippery (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:IsExternal a bsdd:Property ;
+    rdfs:label "Is External"@en ;
+    bsdd:definition "Indication whether the element is designed for use in the exterior (TRUE) or not (FALSE). If (TRUE) it is an external element and faces the outside of the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:LoadBearing a bsdd:Property ;
+    rdfs:label "Load Bearing"@en ;
+    bsdd:definition "Indicates whether the object is intended to carry loads (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:NosingLength a bsdd:Property ;
+    rdfs:label "Nosing Length"@en ;
+    bsdd:definition "Horizontal distance from the front of the tread to the riser underneath. It is the overhang of the tread."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:NumberOfRiser a bsdd:Property ;
+    rdfs:label "Number of Riser"@en ;
+    bsdd:definition "Total number of the risers included in the stair or stair flight."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:NumberOfTreads a bsdd:Property ;
+    rdfs:label "Number of Treads"@en ;
+    bsdd:definition "Total number of treads included in the stair or stairflight."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:RequiredHeadroom a bsdd:Property ;
+    rdfs:label "Required Headroom"@en ;
+    bsdd:definition "Required headroom clearance for the passageway according to the applicable building code or additional requirements."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:RiserHeight a bsdd:Property ;
+    rdfs:label "Riser Height"@en ;
+    bsdd:definition "Vertical distance from tread to tread.; The riser height is supposed to be equal for all steps of a stair or stair flight."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:ThermalTransmittance a bsdd:Property ;
+    rdfs:label "Thermal Transmittance"@en ;
+    bsdd:definition "Thermal transmittance coefficient (U-[[Value]]) of an element, within the direction of the thermal flow (including all materials)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:TreadLength a bsdd:Property ;
+    rdfs:label "Tread Length"@en ;
+    bsdd:definition "Horizontal distance from the front of the thread to the front of the next tread.; The tread length is supposed to be equal for all steps of the stair or stair flight at the walking line."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:TreadLengthAtInnerSide a bsdd:Property ;
+    rdfs:label "Tread Length at Inner Side"@en ;
+    bsdd:definition "Minimum length of treads at the inner side of the winder.; Only relevant in case of winding flights, for straight flights it is identical with [[IfcStairFlight]].[[TreadLength]]. It is a pre-calculated value, in case of inconsistencies, the value derived from the shape representation shall take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:TreadLengthAtOffset a bsdd:Property ;
+    rdfs:label "Tread Length at Off Set"@en ;
+    bsdd:definition "[[Length]] of treads at a given offset.; Walking line position is given by the '[[WalkingLineOffset]]'. The resulting value should normally be identical with [[TreadLength]], it may be given in addition, if the walking line offset for building code calculations is different from that used in design."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:WaistThickness a bsdd:Property ;
+    rdfs:label "Waist Thickness"@en ;
+    bsdd:definition "Minimum thickness of the stair flight, measured perpendicular to the slope of the flight to the inner corner of riser and tread. It is a pre-calculated value, in case of inconsistencies, the value derived from the shape representation shall take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+ex:WalkingLineOffset a bsdd:Property ;
+    rdfs:label "Walking Line Off Set"@en ;
+    bsdd:definition "Offset of the walking line from the inner side of the flight.;the walking line may have a own shape representation (in case of inconsistencies, the value derived from the shape representation shall take precedence)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_StairCommon .
+
+pset:Pset_StairCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_StairCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_StairCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Stair Common"@en ;
+    bsdd:definition "Properties common to the definition of all occurrences of [[IfcStair]]."@en .
+

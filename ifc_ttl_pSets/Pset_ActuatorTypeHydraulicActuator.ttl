@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:InputFlowrate a bsdd:Property ;
+    rdfs:label "Input Flow Rate"@en ;
+    bsdd:definition "Maximum input flowrate requirement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeHydraulicActuator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ActuatorTypeHydraulicActuator .
+
+ex:InputPressure a bsdd:Property ;
+    rdfs:label "Input Pressure"@en ;
+    bsdd:definition "Maximum input or design pressure for the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeHydraulicActuator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ActuatorTypeHydraulicActuator .
+
+pset:Pset_ActuatorTypeHydraulicActuator a bsdd:PropertySet ;
+    rdfs:label "Pset_ActuatorTypeHydraulicActuator"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeHydraulicActuator> a bsdd:Class ;
+    rdfs:label "Property Set: Actuator Type Hydraulic Actuator"@en ;
+    bsdd:definition "A device that hydraulically actuates a control element."@en .
+

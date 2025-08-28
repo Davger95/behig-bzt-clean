@@ -1,0 +1,89 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ConductorFunction a bsdd:Property ;
+    rdfs:label "Conductor Function"@en ;
+    bsdd:definition "Indicates function of the conductors to which the load is connected. Where L1, L2 and L3 represent the phase lines according to IEC 60446 notation (sometimes phase lines may be referenced by color Red, Blue, Yellow or by number 1, 2, 3 etc). Protective Earth is sometimes also known as CPC or common protective conductor. Note that for an electrical device, a set of line conductor functions may be applied."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:ConnectionGender a bsdd:Property ;
+    rdfs:label "Connection Gender"@en ;
+    bsdd:definition "The physical connection gender."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:ConnectionSubtype a bsdd:Property ;
+    rdfs:label "Connection Subtype"@en ;
+    bsdd:definition "The physical port connection subtype that further qualifies the [[ConnectionType]].A, B, C, D, E, F, EF, G, H, I, J, K, L, M;Mini3P, Mini4P, Mini5P, Mini6P, Mini7P, Mini8P, Mini9P;DA15, DB25, DC37, DD50, DE9, DE15;RC5720;A, B, C;IEEE802.11g, IEEE802.11n;4P4C, 6P2C, 8P8C;E-11, E-12, E-14, E-17, E-26, E-27, E-39, E-40;TS_Mini, TS_SubMini, TRS_Mini, TRS_SubMini"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:Current a bsdd:Property ;
+    rdfs:label "Current"@en ;
+    bsdd:definition "The actual current and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:CurrentContent3rdHarmonic a bsdd:Property ;
+    rdfs:label "Current Content 3Rd Harmonic"@en ;
+    bsdd:definition "The ratio between the third harmonic current and the phase current."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:ElectricalConnectionType a bsdd:Property ;
+    rdfs:label "Electrical Connection Type"@en ;
+    bsdd:definition "AC plug;DC plug;bare wire"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:HasConnector a bsdd:Property ;
+    rdfs:label "Has Connector"@en ;
+    bsdd:definition "Indicate whether the wire pair end point is terminated with a connector or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:IsWelded a bsdd:Property ;
+    rdfs:label "Is Welded"@en ;
+    bsdd:definition "Indicates whether the wire pair end point is joined to another wire pair end point by means of a welded junction."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:Power a bsdd:Property ;
+    rdfs:label "Power"@en ;
+    bsdd:definition "The actual power and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:Protocols a bsdd:Property ;
+    rdfs:label "Protocols"@en ;
+    bsdd:definition "For data ports, identifies the protocols used as defined by the Open [[System]] Interconnection (OSI) Basic Reference Model (ISO 7498).1. Physical; 2. DataLink; 3. Network; 4. Transport; 5. Session; 6. Presentation; 7. [[Application]].IP,TCP,HTTP"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+ex:Voltage a bsdd:Property ;
+    rdfs:label "Voltage"@en ;
+    bsdd:definition "The actual voltage and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionPortTypeCable .
+
+pset:Pset_DistributionPortTypeCable a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionPortTypeCable"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortTypeCable> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Port Type Cable"@en ;
+    bsdd:definition "Cable port occurrence attributes attached to an instance of [[IfcDistributionPort]]."@en .
+

@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:WithLightningRod a bsdd:Property ;
+    rdfs:label "with Lightning Rod"@en ;
+    bsdd:definition "Indicates whether the element is equipped with a lightning rod (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeMast> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeMast .
+
+pset:Pset_ElementAssemblyTypeMast a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementAssemblyTypeMast"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeMast> a bsdd:Class ;
+    rdfs:label "Property Set: Element Assembly Type Mast"@en ;
+    bsdd:definition "Telecom Tower properties used in railway. The property set can be used by the predefined type MAST of [[IfcElementAssembly]]."@en .
+

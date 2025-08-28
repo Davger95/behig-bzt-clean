@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Diversity a bsdd:Property ;
+    rdfs:label "Diversity"@en ;
+    bsdd:definition "The ratio, expressed as a numerical; value or as a percentage, of the; simultaneous maximum demand of; a group of electrical appliances or; consumers within a specified period,; to the sum of their individual maximum; demands within the same; period. The group of electrical appliances is in this case connected to this circuit. Definition from IEC 60050, IEV 691-10-04;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:ElectricalSystemCategory a bsdd:Property ;
+    rdfs:label "Electrical System Category"@en ;
+    bsdd:definition "Designates the voltage range of the circuit, according to IEC. [[HIGHVOLTAGE]] indicates >1000V AC or >1500V DV; [[LOWVOLTAGE]] indicates 50-1000V AC or 120-1500V DC; [[EXTRALOWVOLTAGE]] indicates <50V AC or <120V DC."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:ElectricalSystemType a bsdd:Property ;
+    rdfs:label "Electrical System Type"@en ;
+    bsdd:definition "For certain purposes of electrical regulations, IEC 60364 defines types of system using type identifiers. Assignment of identifiers depends upon the relationship of the source, and of exposed conductive parts of the installation, to Ground (Earth).TN type system, a system having one or more points of the source of energy directly earthed, the exposed conductive parts of the installation being connected to that point by protective conductors,; TN C type system, a TN type system in which neutral and protective functions are combined in a single conductor throughout the system,; TN S type system, a TN type system having separate neutral and protective conductors throughout the system,; TN C S type system, a TN type system in which neutral and protective functions are combined in a single conductor in part of the system,; TT type system, a system having one point of the source of energy directly earthed, the exposed conductive parts of the installation being connected to earth electrodes electrically independent of the earth electrodes of the source,; IT type system, a system having no direct connection between live parts and Earth, the exposed conductive parts of the electrical installation being earthed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:MaximumAllowedVoltageDrop a bsdd:Property ;
+    rdfs:label "Maximum Allowed Voltage Drop"@en ;
+    bsdd:definition "The maximum voltage drop across the circuit that must not be exceeded.; There are two voltage drop limit settings that may be applied; one for sub-main circuits, and one in each Distribution Board or Consumer Unit for final circuits connected to that board. The settings should limit the overall voltage drop to the required level. Default settings of 1.5% for sub-main circuits and 2.5% for final circuits, giving an overall limit of 4% may be applied.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:NetImpedance a bsdd:Property ;
+    rdfs:label "Net Impedance"@en ;
+    bsdd:definition "The maximum earth loop impedance upstream of a circuit (typically stated as the variable Zs). This value is for 55o C (130oF) Celsius usage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:NumberOfLiveConductors a bsdd:Property ;
+    rdfs:label "Number of Live Conductors"@en ;
+    bsdd:definition "Number of live conductors within this circuit. Either this property or the [[ConductorFunction]] property (if only one) may be asserted."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+ex:RatedVoltageRange a bsdd:Property ;
+    rdfs:label "Rated Voltage Range"@en ;
+    bsdd:definition "2010, 3.3.10.5."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionSystemTypeElectrical .
+
+pset:Pset_DistributionSystemTypeElectrical a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionSystemTypeElectrical"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeElectrical> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution System Type Electrical"@en ;
+    bsdd:definition "Properties of electrical circuits."@en .
+

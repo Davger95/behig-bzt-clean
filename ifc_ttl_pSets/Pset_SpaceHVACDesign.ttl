@@ -1,0 +1,152 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirConditioning a bsdd:Property ;
+    rdfs:label "Air Conditioning"@en ;
+    bsdd:definition "Indication whether this space requires air conditioning provided (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:AirConditioningCentral a bsdd:Property ;
+    rdfs:label "Air Conditioning Central"@en ;
+    bsdd:definition "Indication whether the space requires a central air conditioning provided (TRUE) or not (FALSE).; It should only be given, if the property '[[AirConditioning]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:AirHandlingName a bsdd:Property ;
+    rdfs:label "Air Handling Name"@en ;
+    bsdd:definition "The name of the air side system.IfcRelServicesBuildings should be used to reference the correct AirHandlingSystem ([[IfcSystem]])"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:DiscontinuedHeating a bsdd:Property ;
+    rdfs:label "Discontinued Heating"@en ;
+    bsdd:definition "Indication whether discontinued heating is required/desirable from user/designer view point. (TRUE) if yes, (FALSE) otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:HumidityMax a bsdd:Property ;
+    rdfs:label "Humidity Max"@en ;
+    bsdd:definition "Maximal permitted humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:HumidityMin a bsdd:Property ;
+    rdfs:label "Humidity Min"@en ;
+    bsdd:definition "Minimal permitted humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:HumiditySetPoint a bsdd:Property ;
+    rdfs:label "Humidity Set Point"@en ;
+    bsdd:definition "Humidity of the space or zone that is required from user/designer view point. If no summer or winter space humidity requirements are given, it applies all year, otherwise for the intermediate period. Provide this property, if no humidity range (Min-Max) is available."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:HumiditySummer a bsdd:Property ;
+    rdfs:label "Humidity Summer"@en ;
+    bsdd:definition "Humidity of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:HumidityWinter a bsdd:Property ;
+    rdfs:label "Humidity Winter"@en ;
+    bsdd:definition "Humidity of the space or zone for the cold (winter) period that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:MechanicalVentilation a bsdd:Property ;
+    rdfs:label "Mechanical Ventilation"@en ;
+    bsdd:definition "Indication whether the space is required to have mechanical ventilation (TRUE), or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:MechanicalVentilationRate a bsdd:Property ;
+    rdfs:label "Mechanical Ventilation Rate"@en ;
+    bsdd:definition "Indication of the requirement of a particular mechanical air ventilation rate, given in air changes per hour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:NaturalVentilation a bsdd:Property ;
+    rdfs:label "Natural Ventilation"@en ;
+    bsdd:definition "Indication whether the space is required to have natural ventilation (TRUE), or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:NaturalVentilationRate a bsdd:Property ;
+    rdfs:label "Natural Ventilation Rate"@en ;
+    bsdd:definition "Indication of the requirement of a particular natural air ventilation rate, given in air changes per hour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureMax a bsdd:Property ;
+    rdfs:label "Temperature Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone, that is required from user/designer view point. If no summer or winter space temperature requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureMin a bsdd:Property ;
+    rdfs:label "Temperature Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone, that is required from user/designer view point. If no summer or winter space temperature requirements are given, it applies all year, otherwise for the intermediate period."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureSetPoint a bsdd:Property ;
+    rdfs:label "Temperature Set Point"@en ;
+    bsdd:definition "The temperature setpoint range and default setpoint."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureSummerMax a bsdd:Property ;
+    rdfs:label "Temperature Summer Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureSummerMin a bsdd:Property ;
+    rdfs:label "Temperature Summer Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone for the hot (summer) period, that is required from user/designer view point and provided as requirement for cooling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureWinterMax a bsdd:Property ;
+    rdfs:label "Temperature Winter Max"@en ;
+    bsdd:definition "Maximal temperature of the space or zone for the cold (winter) period, that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+ex:TemperatureWinterMin a bsdd:Property ;
+    rdfs:label "Temperature Winter Min"@en ;
+    bsdd:definition "Minimal temperature of the space or zone for the cold (winter) period, that is required from user/designer view point and provided as requirement for heating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceHVACDesign .
+
+pset:Pset_SpaceHVACDesign a bsdd:PropertySet ;
+    rdfs:label "Pset_SpaceHVACDesign"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceHVACDesign> a bsdd:Class ;
+    rdfs:label "Property Set: Space Hvacdesign"@en ;
+    bsdd:definition "Properties for HVAC requirements for spaces."@en .
+

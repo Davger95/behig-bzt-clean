@@ -1,0 +1,96 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Activation a bsdd:Property ;
+    rdfs:label "Activation"@en ;
+    bsdd:definition "Identifies the predefined methods of sprinkler activation from which that required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:ActivationTemperature a bsdd:Property ;
+    rdfs:label "Activation Temperature"@en ;
+    bsdd:definition "The temperature at which the object is designed to activate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:BulbLiquidColour a bsdd:Property ;
+    rdfs:label "Bulb Liquid Colour"@en ;
+    bsdd:definition "The colour of the liquid in the bulb for a bulb activated sprinkler. Note that the liquid colour varies according to the activation temperature requirement of the sprinkler head. Note also that this property does not need to be asserted for quick response activated sprinklers."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:ConnectionSize a bsdd:Property ;
+    rdfs:label "Connection Size"@en ;
+    bsdd:definition "The connection size of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:CoverageArea a bsdd:Property ;
+    rdfs:label "Coverage Area"@en ;
+    bsdd:definition "The area that is covered by the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:DischargeCoefficient a bsdd:Property ;
+    rdfs:label "Discharge Coefficient"@en ;
+    bsdd:definition "The coefficient of flow at the sprinkler."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:DischargeFlowRate a bsdd:Property ;
+    rdfs:label "Discharge Flow Rate"@en ;
+    bsdd:definition "The volumetric rate of fluid discharge."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:HasDeflector a bsdd:Property ;
+    rdfs:label "Has Deflector"@en ;
+    bsdd:definition "Indication of whether the sprinkler has a deflector (baffle) fitted to diffuse the discharge on activation (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:MaximumWorkingPressure a bsdd:Property ;
+    rdfs:label "Maximum Working Pressure"@en ;
+    bsdd:definition "Maximum pressure that the object is manufactured to withstand."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:ResidualFlowingPressure a bsdd:Property ;
+    rdfs:label "Residual Flow Ing Pressure"@en ;
+    bsdd:definition "The residual flowing pressure in the pipeline at which the discharge flow rate is determined."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:Response a bsdd:Property ;
+    rdfs:label "Response"@en ;
+    bsdd:definition "Identifies the predefined methods of sprinkler response from which that required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+ex:SprinklerType a bsdd:Property ;
+    rdfs:label "Sprinkler Type"@en ;
+    bsdd:definition "Identifies the predefined types of sprinkler from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeSprinkler .
+
+pset:Pset_FireSuppressionTerminalTypeSprinkler a bsdd:PropertySet ;
+    rdfs:label "Pset_FireSuppressionTerminalTypeSprinkler"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeSprinkler> a bsdd:Class ;
+    rdfs:label "Property Set: Fire Suppression Terminal Type Sprinkler"@en ;
+    bsdd:definition "Device for sprinkling water from a pipe under pressure over an area (BS6100 100 3432)"@en .
+

@@ -1,0 +1,25 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyInstruction a bsdd:Property ;
+    rdfs:label "Assembly Instruction"@en ;
+    bsdd:definition "Instructions to describe how the system / equipment / facility is assembled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypeOCSRigidSupport> ;
+    bsdd:propertySet pset:Pset_MemberTypeOCSRigidSupport .
+
+ex:ContactWireStagger a bsdd:Property ;
+    rdfs:label "Contact Wire Stagger"@en ;
+    bsdd:definition "Lateral displacement of the contact wire to opposite sides of the track centre at successive supports."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypeOCSRigidSupport> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypeOCSRigidSupport .
+
+pset:Pset_MemberTypeOCSRigidSupport a bsdd:PropertySet ;
+    rdfs:label "Pset_MemberTypeOCSRigidSupport"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypeOCSRigidSupport> a bsdd:Class ;
+    rdfs:label "Property Set: Member Type Ocsrigid Support"@en ;
+    bsdd:definition "Properties of rigid catenary support used in railway overhead contact system."@en .
+

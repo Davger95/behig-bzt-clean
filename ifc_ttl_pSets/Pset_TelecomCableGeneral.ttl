@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Attenuation a bsdd:Property ;
+    rdfs:label "Attenuation"@en ;
+    bsdd:definition "Indicates the optical or electrical attenuation of the cable measured in dB, at a certain wavelength or frequency, changing with the length of the cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:CableArmourType a bsdd:Property ;
+    rdfs:label "Cable Armour Type"@en ;
+    bsdd:definition "The armour type of the cable for mechanical protection."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:CableFunctionType a bsdd:Property ;
+    rdfs:label "Cable Function Type"@en ;
+    bsdd:definition "Distinguishes between Telecom and [[Power]] Supply cables."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:FireRating a bsdd:Property ;
+    rdfs:label "Fire Rating"@en ;
+    bsdd:definition "Fire rating for this object. It is given according to the national fire safety classification."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:IsFireResistant a bsdd:Property ;
+    rdfs:label "Is Fire Resistant"@en ;
+    bsdd:definition "Indicates whether the cable is fire resistant."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:JacketColour a bsdd:Property ;
+    rdfs:label "Jacket Colour"@en ;
+    bsdd:definition "Indicates the colour of the cable or fitting jacket."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+ex:NominalDiameter a bsdd:Property ;
+    rdfs:label "Nominal Diameter"@en ;
+    bsdd:definition "Nominal diameter or width of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TelecomCableGeneral .
+
+pset:Pset_TelecomCableGeneral a bsdd:PropertySet ;
+    rdfs:label "Pset_TelecomCableGeneral"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TelecomCableGeneral> a bsdd:Class ;
+    rdfs:label "Property Set: Telecom Cable General"@en ;
+    bsdd:definition "Properties common to occurrences and types of [[IfcCableSegment]] and [[IfcCableFitting]] applied in telecommunication domain."@en .
+

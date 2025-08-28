@@ -1,0 +1,67 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirPressureDropCurve a bsdd:Property ;
+    rdfs:label "Air Pressure Drop Curve"@en ;
+    bsdd:definition "Air pressure drop as a function of air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:EffectivenessTable a bsdd:Property ;
+    rdfs:label "Effectiveness Table"@en ;
+    bsdd:definition "Total heat transfer effectiveness curve as a function of the primary air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:FlowArrangement a bsdd:Property ;
+    rdfs:label "Flow Arrangement"@en ;
+    bsdd:definition "Air and water flow enter in different directions.;Air and water flow are perpendicular.;Air and water flow enter in same directions.;Multipass flow heat exchanger arrangement. ;Other type of heat exchanger flow arrangement not defined above."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:HeatExchangeArea a bsdd:Property ;
+    rdfs:label "Heat Exchange Area"@en ;
+    bsdd:definition "[[Heat]] exchange area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:OperationTemperatureRange a bsdd:Property ;
+    rdfs:label "Operation Temperature Range"@en ;
+    bsdd:definition "Allowable operation ambient air temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:WaterPressDropCurve a bsdd:Property ;
+    rdfs:label "Water Press Drop Curve"@en ;
+    bsdd:definition "[[Water]] pressure drop as function of water flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+ex:WaterRequirement a bsdd:Property ;
+    rdfs:label "Water Requirement"@en ;
+    bsdd:definition "Make-up water requirement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporativeCoolerTypeCommon .
+
+pset:Pset_EvaporativeCoolerTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_EvaporativeCoolerTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporativeCoolerTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Evaporative Cooler Type Common"@en ;
+    bsdd:definition "Evaporative cooler type common attributes.;Use IfcSoundProperties instead. [[WaterRequirement]] attribute unit type modified in IFC2x2 Pset Addendum."@en .
+

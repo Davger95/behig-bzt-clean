@@ -1,0 +1,40 @@
+{
+  "OrganizationCode": "sbb",
+  "DictionaryCode": "strucSteel",
+  "DictionaryVersion": "2.0",
+  "LanguageIsoCode": "en",
+  "UseOwnUri": true,
+  "Classes": [
+    {
+      "Code": "StrucSteelIntop",
+      "Name": "Intop",
+      "ClassType": "Class",
+      "RelatedIfcEntityNamesList": [
+        "ifcRail"
+      ],
+      "DocumentReference": "Intop-Test123",
+      "Uri": null
+    }
+  ],
+  "Properties": [
+    {
+      "Code": "ContentcIntop",
+      "Name": "carbon content percentage of Intop",
+      "Definition": null,
+      "DataType": "Real",
+      "Unit": "%",
+      "Dimension": null,
+      "Uri": "http://example.org/property/HazardousWaste",
+      "AllowedValues": []
+    }
+  ],
+  "ClassProperties": [
+    {
+      "ClassCode": "StrucSteelIntop",
+      "PropertyCode": "ContentcIntop",
+      "PropertySet": "Intop_TestSet",
+      "IsRequired": true,
+      "Constraints": null
+    }
+  ]
+}

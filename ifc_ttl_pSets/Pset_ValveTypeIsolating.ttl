@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:IsNormallyOpen a bsdd:Property ;
+    rdfs:label "Is Normally Open"@en ;
+    bsdd:definition "If TRUE, the valve is normally open. If FALSE is is normally closed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeIsolating> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ValveTypeIsolating .
+
+ex:IsolatingPurpose a bsdd:Property ;
+    rdfs:label "Isolating Purpose"@en ;
+    bsdd:definition "Defines the purpose for which the isolating valve is used since the way in which the valve is identified as an isolating valve may be in the context of its use. Note that unless there is a contextual name for the isolating valve (as in the case of a Landing Valve on a rising fire main), then the value assigned shoulkd be [[UNSET]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeIsolating> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeIsolating .
+
+pset:Pset_ValveTypeIsolating a bsdd:PropertySet ;
+    rdfs:label "Pset_ValveTypeIsolating"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeIsolating> a bsdd:Class ;
+    rdfs:label "Property Set: Valve Type Isolating"@en ;
+    bsdd:definition "Valve that is used to isolate system components.; Note that an isolating valve is constrained to have a 2 port pattern."@en .
+

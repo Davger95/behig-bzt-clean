@@ -1,0 +1,102 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CoverLength a bsdd:Property ;
+    rdfs:label "Cover Length"@en ;
+    bsdd:definition "The length measured along the x-axis in the local coordinate system or the radius (in the case of a circular shape in plan) of the cover of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:CoverMaterial a bsdd:Property ;
+    rdfs:label "Cover Material"@en ;
+    bsdd:definition "Material from which the cover or grating is constructed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:CoverWidth a bsdd:Property ;
+    rdfs:label "Cover Width"@en ;
+    bsdd:definition "The length measured along the y-axis in the local coordinate system of the cover of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:HasStrainer a bsdd:Property ;
+    rdfs:label "Has St Rain Er"@en ;
+    bsdd:definition "Indicates whether the gully trap has a strainer (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:InletConnectionSize a bsdd:Property ;
+    rdfs:label "Inlet Connection Size"@en ;
+    bsdd:definition "[[Size]] of the inlet connection.; Note that all inlet connections are assumed to be the same size."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:InletPatternType a bsdd:Property ;
+    rdfs:label "Inlet Pattern Type"@en ;
+    bsdd:definition "Identifies the pattern of inlet connections to a trap.A trap may have 0,1,2,3 or 4 inlet connections and the pattern of their arrangement may vary. The enumeration makes the convention that an outlet is either vertical or is placed at the bottom (south side) of the trap (when viewed in plan). Position 1 is to the left (west), position 2 is to the top (north), position 3 is to the right (east) and position 4 is to the bottom (south)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:IsForSullageWater a bsdd:Property ;
+    rdfs:label "Is for Sullage Water"@en ;
+    bsdd:definition "Indicates if the purpose of the floor trap is to receive sullage water, or if that is amongst its purposes (= TRUE), or not (= FALSE). Note that if TRUE, it is expected that an upstand or kerb will be placed around the floor trap to prevent the ingress of surface water runoff; the provision of the upstand or kerb is not dealt with in this property set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:NominalBodyDepth a bsdd:Property ;
+    rdfs:label "Nominal Body Depth"@en ;
+    bsdd:definition "Nominal or quoted length measured along the z-axis of the local coordinate system of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:NominalBodyLength a bsdd:Property ;
+    rdfs:label "Nominal Body Length"@en ;
+    bsdd:definition "Nominal or quoted length measured along the x-axis of the local coordinate system of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:NominalBodyWidth a bsdd:Property ;
+    rdfs:label "Nominal Body Width"@en ;
+    bsdd:definition "Nominal or quoted length, measured along the y-axis of the local coordinate system of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:OutletConnectionSize a bsdd:Property ;
+    rdfs:label "Outlet Connection Size"@en ;
+    bsdd:definition "[[Size]] of the outlet connection from the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:SpilloverLevel a bsdd:Property ;
+    rdfs:label "Spillover Level"@en ;
+    bsdd:definition "The level at which water spills out of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+ex:TrapType a bsdd:Property ;
+    rdfs:label "Trap Type"@en ;
+    bsdd:definition "Identifies the predefined types of trap from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeFloorTrap .
+
+pset:Pset_WasteTerminalTypeFloorTrap a bsdd:PropertySet ;
+    rdfs:label "Pset_WasteTerminalTypeFloorTrap"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeFloorTrap> a bsdd:Class ;
+    rdfs:label "Property Set: Waste Terminal Type Floor Trap"@en ;
+    bsdd:definition "Pipe fitting, set into the floor, that retains liquid to prevent the passage of foul air."@en .
+

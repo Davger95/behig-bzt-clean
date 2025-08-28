@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AccuracyQualityExpected a bsdd:Property ;
+    rdfs:label "Accuracy Quality Expected"@en ;
+    bsdd:definition "A measure of the accuracy quality of survey points as expected expressed in percentage terms."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AnnotationSurveyArea> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AnnotationSurveyArea .
+
+ex:AccuracyQualityObtained a bsdd:Property ;
+    rdfs:label "Accuracy Quality Obtained"@en ;
+    bsdd:definition "A measure of the accuracy quality of survey points as obtained expressed in percentage terms."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AnnotationSurveyArea> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AnnotationSurveyArea .
+
+ex:AcquisitionMethod a bsdd:Property ;
+    rdfs:label "Acquisition Method"@en ;
+    bsdd:definition "The means by which survey data was acquired."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AnnotationSurveyArea> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AnnotationSurveyArea .
+
+pset:Pset_AnnotationSurveyArea a bsdd:PropertySet ;
+    rdfs:label "Pset_AnnotationSurveyArea"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AnnotationSurveyArea> a bsdd:Class ;
+    rdfs:label "Property Set: Annotation Survey Area"@en ;
+    bsdd:definition "Specifies particular properties of survey methods to be assigned to survey point set or resulting surface patches"@en .
+

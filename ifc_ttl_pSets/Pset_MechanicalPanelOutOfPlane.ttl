@@ -1,0 +1,89 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BearingStrength a bsdd:Property ;
+    rdfs:label "Bearing Strength"@en ;
+    bsdd:definition "α;bearing strength of bolt holes, i.e. intrados pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:BendingStrength a bsdd:Property ;
+    rdfs:label "Bending Strength"@en ;
+    bsdd:definition "Bending strength."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:CompressiveStrength a bsdd:Property ;
+    rdfs:label "Compressive Strength"@en ;
+    bsdd:definition "The compressive strength of the object or material."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:RaisedCompressiveStrength a bsdd:Property ;
+    rdfs:label "Raised Compressive Strength"@en ;
+    bsdd:definition "Alternative value for compressive strength which may be used under material and code dependent conditions (e.g. if deformation is tolerable, or far from ends of the member); conditions should be stated in IfcProperty.[[Description]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:ReferenceDepth a bsdd:Property ;
+    rdfs:label "Reference Depth"@en ;
+    bsdd:definition "[[Depth]] in bending for which the mechanical properties are valid; provided as a means to check the integrity of material assignment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:ShearModulus a bsdd:Property ;
+    rdfs:label "Shear Modulus"@en ;
+    bsdd:definition "A measure of the shear modulus of elasticity of the material."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:ShearStrength a bsdd:Property ;
+    rdfs:label "Shear Strength"@en ;
+    bsdd:definition "α;shear strength."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:TensileStrength a bsdd:Property ;
+    rdfs:label "Tensile Strength"@en ;
+    bsdd:definition "Indicates the ability to withstand breakage apart under applied force."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:YoungModulusBending a bsdd:Property ;
+    rdfs:label "Young Modulus Bending"@en ;
+    bsdd:definition "α;elastic modulus in bending."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:YoungModulusCompression a bsdd:Property ;
+    rdfs:label "Young Modulus Compression"@en ;
+    bsdd:definition "Elastic modulus in compression."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+ex:YoungModulusTension a bsdd:Property ;
+    rdfs:label "Young Modulus Tension"@en ;
+    bsdd:definition "α;elastic modulus in tension."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MechanicalPanelOutOfPlane .
+
+pset:Pset_MechanicalPanelOutOfPlane a bsdd:PropertySet ;
+    rdfs:label "Pset_MechanicalPanelOutOfPlane"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MechanicalPanelOutOfPlane> a bsdd:Class ;
+    rdfs:label "Property Set: Mechanical Panel Out Of Plane"@en ;
+    bsdd:definition "Properties for Mechanica lPanels Out Of Plane."@en .
+

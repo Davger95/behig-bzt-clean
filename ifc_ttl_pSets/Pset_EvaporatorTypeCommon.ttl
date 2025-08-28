@@ -1,0 +1,82 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:EvaporatorCoolant a bsdd:Property ;
+    rdfs:label "Evaporator Coolant"@en ;
+    bsdd:definition "The fluid used for the coolant in the evaporator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:EvaporatorMediumType a bsdd:Property ;
+    rdfs:label "Evaporator Medium Type"@en ;
+    bsdd:definition "Evaporator is using liquid type of fluid to exchange heat with refrigerant.;Evaporator is using air to exchange heat with refrigerant."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:ExternalSurfaceArea a bsdd:Property ;
+    rdfs:label "External Surface Area"@en ;
+    bsdd:definition "External surface area (both primary and secondary area)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:InternalRefrigerantVolume a bsdd:Property ;
+    rdfs:label "Internal Refrigerant Volume"@en ;
+    bsdd:definition "Internal volume of object (refrigerant side)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:InternalSurfaceArea a bsdd:Property ;
+    rdfs:label "Internal Surface Area"@en ;
+    bsdd:definition "Internal surface area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:InternalWaterVolume a bsdd:Property ;
+    rdfs:label "Internal Water Volume"@en ;
+    bsdd:definition "Internal volume of object (water side)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:NominalHeatTransferArea a bsdd:Property ;
+    rdfs:label "Nominal Heat Transfer Area"@en ;
+    bsdd:definition "Nominal heat transfer surface area associated with nominal overall heat transfer coefficient."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:NominalHeatTransferCoefficient a bsdd:Property ;
+    rdfs:label "Nominal Heat Transfer Coefficient"@en ;
+    bsdd:definition "Nominal overall heat transfer coefficient associated with nominal heat transfer area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:RefrigerantClass a bsdd:Property ;
+    rdfs:label "Refrigerant Class"@en ;
+    bsdd:definition "Refrigerant class used by the object.;Chlorofluorocarbons.;Hydrochlorofluorocarbons.;Hydrofluorocarbons."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_EvaporatorTypeCommon .
+
+pset:Pset_EvaporatorTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_EvaporatorTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Evaporator Type Common"@en ;
+    bsdd:definition "Evaporator type common attributes."@en .
+

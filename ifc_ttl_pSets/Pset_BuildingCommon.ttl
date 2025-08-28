@@ -1,0 +1,116 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BuildingID a bsdd:Property ;
+    rdfs:label "Building ID"@en ;
+    bsdd:definition "A unique identifier assigned to a building. A temporary identifier is initially assigned at the time of making a planning application. This temporary identifier is changed to a permanent identifier when the building is registered into a statutory buildings and properties database."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:ConstructionMethod a bsdd:Property ;
+    rdfs:label "Construction Method"@en ;
+    bsdd:definition "The type of construction action to the object, e.g. new construction, renovation, refurbishment, etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:ElevationOfRefHeight a bsdd:Property ;
+    rdfs:label "Elevation of Ref Height"@en ;
+    bsdd:definition "[[Elevation]] above sea level of the reference height used for all storey elevation measures, equals to height 0.0. It is usually the ground floor level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:ElevationOfTerrain a bsdd:Property ;
+    rdfs:label "Elevation of Ter Rain"@en ;
+    bsdd:definition "[[Elevation]] above the minimal terrain level around the foot print of the building, given in elevation above sea level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:FireProtectionClass a bsdd:Property ;
+    rdfs:label "Fire Protection Class"@en ;
+    bsdd:definition "Main fire protection class for the building which is assigned from the fire protection classification table as given by the relevant national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:GrossPlannedArea a bsdd:Property ;
+    rdfs:label "Gross Planned Area"@en ;
+    bsdd:definition "Total planned gross area of the spatial structure element. Used for programming the spatial structure element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:IsLandmarked a bsdd:Property ;
+    rdfs:label "Is Landmarked"@en ;
+    bsdd:definition "This builing is listed as a historic building (TRUE), or not (FALSE), or unknown."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:IsPermanentID a bsdd:Property ;
+    rdfs:label "Is Permanent ID"@en ;
+    bsdd:definition "Indicates whether the identity assigned to the object is permanent (= TRUE) or temporary (=FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:NetPlannedArea a bsdd:Property ;
+    rdfs:label "Net Planned Area"@en ;
+    bsdd:definition "Total planned net area of the object. Used for programming the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:NumberOfStoreys a bsdd:Property ;
+    rdfs:label "Number of Storeys"@en ;
+    bsdd:definition "The number of storeys within a building.; Captured for those cases where the [[IfcBuildingStorey]] entity is not used. Note that if [[IfcBuildingStorey]] is asserted and the number of storeys in a building can be determined from it, then this approach should be used in preference to setting a property for the number of storeys."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:OccupancyType a bsdd:Property ;
+    rdfs:label "Occupancy Type"@en ;
+    bsdd:definition "Occupancy type for this object.; It is defined according to the presiding national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:SprinklerProtection a bsdd:Property ;
+    rdfs:label "Sprinkler Protection"@en ;
+    bsdd:definition "Indication whether this object is sprinkler protected (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:SprinklerProtectionAutomatic a bsdd:Property ;
+    rdfs:label "Sprinkler Protection Automatic"@en ;
+    bsdd:definition "Indication whether this object has an automatic sprinkler protection (TRUE) or not (FALSE).; It should only be given, if the property '[[SprinklerProtection]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:YearOfConstruction a bsdd:Property ;
+    rdfs:label "Year of Construction"@en ;
+    bsdd:definition "Year of construction of this building, including expected year of completion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+ex:YearOfLastRefurbishment a bsdd:Property ;
+    rdfs:label "Year of Last Refurbishment"@en ;
+    bsdd:definition "Year of last major refurbishment, or reconstruction, of the building (applies to reconstruction works)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingCommon .
+
+pset:Pset_BuildingCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_BuildingCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Building Common"@en ;
+    bsdd:definition "Properties common to the definition of all instances of [[IfcBuilding]]. Please note that several building attributes are handled directly at the [[IfcBuilding]] instance, the building number (or short name) by [[IfcBuilding]].[[Name]], the building name (or long name) by [[IfcBuilding]].[[LongName]], and the description (or comments) by [[IfcBuilding]].[[Description]]. Actual building quantities, like building perimeter, building area and building volume are provided by IfcElementQuantity, and the building classification according to national building code by IfcClassificationReference."@en .
+

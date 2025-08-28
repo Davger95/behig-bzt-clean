@@ -1,0 +1,31 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Flowrate a bsdd:Property ;
+    rdfs:label "Flow Rate"@en ;
+    bsdd:definition "The flowrate of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryPipe> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryPipe .
+
+ex:Pressure a bsdd:Property ;
+    rdfs:label "Pressure"@en ;
+    bsdd:definition "The pressure of fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryPipe> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryPipe .
+
+ex:Temperature a bsdd:Property ;
+    rdfs:label "Temperature"@en ;
+    bsdd:definition "[[Temperature]] of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryPipe> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryPipe .
+
+pset:Pset_DistributionPortPHistoryPipe a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionPortPHistoryPipe"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryPipe> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Port Phistory Pipe"@en ;
+    bsdd:definition "Log of substance usage attached to an instance of [[IfcPerformanceHistory]] having an assigned [[IfcDistributionPort]] of type PIPE."@en .
+

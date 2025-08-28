@@ -1,0 +1,131 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CurrentTolerance1 a bsdd:Property ;
+    rdfs:label "Current Tolerance1"@en ;
+    bsdd:definition "The tolerance for the current of time/current-curve in %."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:CurrentTolerance2 a bsdd:Property ;
+    rdfs:label "Current Tolerance2"@en ;
+    bsdd:definition "The tolerance for the current of time/current-curve in % valid for times above CurrentTolereanceLimit1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:CurrentToleranceLimit1 a bsdd:Property ;
+    rdfs:label "Current Tolerance Limit 1"@en ;
+    bsdd:definition "The time limit in s limiting the application of [[CurrentTolerance1]], if any. If the value is set to 0, the value of the [[CurrentTolerance1]] is valid for the whole time/current-curve."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ExternalAdjusted a bsdd:Property ;
+    rdfs:label "External Adjusted"@en ;
+    bsdd:definition "An indication if the ground fault protection may be adjusted according to an external current coil or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:IsCurrentTolerancePositiveOnly a bsdd:Property ;
+    rdfs:label "Is Current Tolerance Positive Only"@en ;
+    bsdd:definition "Indication whether the value of [[CurrentTolerance1]] is provided as a positive tolereance only or not. If not, the value is proved as a pluss/minus tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:IsSelectable a bsdd:Property ;
+    rdfs:label "Is Selectable"@en ;
+    bsdd:definition "Indication whether something can be switched off or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:IsTimeTolerancePositiveOnly a bsdd:Property ;
+    rdfs:label "Is Time Tolerance Positive Only"@en ;
+    bsdd:definition "Indication whether the value of [[TimeTolerance1]] is provided as a positive tolereance only or not. If not, the value is proved as a pluss/minus tolerance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:NominalCurrentAdjusted a bsdd:Property ;
+    rdfs:label "Nominal Current Adjusted"@en ;
+    bsdd:definition "An indication if the tripping currents of the short time protection is related to the nominal current multiplied with the actual setting of the current adjustment, if any, of the long time protection part of the protective device, or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseCurrent a bsdd:Property ;
+    rdfs:label "Release Current"@en ;
+    bsdd:definition "The release current in x In for the initial tripping of the S-function."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseCurrentI2tEnd a bsdd:Property ;
+    rdfs:label "Release Current I2T End"@en ;
+    bsdd:definition "The release current in x In."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseCurrentI2tStart a bsdd:Property ;
+    rdfs:label "Release Current I2T Start"@en ;
+    bsdd:definition "The release current in x In."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseTime a bsdd:Property ;
+    rdfs:label "Release Time"@en ;
+    bsdd:definition "The release time in s for the initial tripping of the relevant part. This time indicates that for current lower than the indicated release current, the tripping time will be longer than the indicated release time. The value is given as a mean value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseTimeI2tEnd a bsdd:Property ;
+    rdfs:label "Release Time I2T End"@en ;
+    bsdd:definition "The release time in s."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:ReleaseTimeI2tStart a bsdd:Property ;
+    rdfs:label "Release Time I2T Start"@en ;
+    bsdd:definition "The release time in s."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:TimeTolerance1 a bsdd:Property ;
+    rdfs:label "Time Tolerance1"@en ;
+    bsdd:definition "The tolerance for the time of time/current-curve in %."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:TimeTolerance2 a bsdd:Property ;
+    rdfs:label "Time Tolerance2"@en ;
+    bsdd:definition "The tolerance for the time of the time/current-curve in % valid for currents above [[TimeToleranceLimit1]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+ex:TimeToleranceLimit1 a bsdd:Property ;
+    rdfs:label "Time Tolerance Limit1"@en ;
+    bsdd:definition "The current limit in x In limiting the application of [[TimeTolerance1]], if any. If the value is set to 0, the value of the [[TimeTolerance1]] is valid for the whole time/current-curve."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingFunctionGCurve .
+
+pset:Pset_ProtectiveDeviceTrippingFunctionGCurve a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceTrippingFunctionGCurve"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingFunctionGCurve> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Tripping Function Gcurve"@en ;
+    bsdd:definition "Tripping functions are applied to electronic tripping units (i.e. tripping units having type property sets for electronic tripping defined). They are not applied to thermal, thermal magnetic or RCD tripping units.; This property set represent the ground fault protection (G-curve) of an electronic protection device"@en .
+

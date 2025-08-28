@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:PanMounting a bsdd:Property ;
+    rdfs:label "Pan Mounting"@en ;
+    bsdd:definition "The property enumeration Pset_SanitaryMountingEnum defines the forms of mounting or fixing of the sanitary terminal that may be specified within property sets used to define sanitary terminals (WCs, basins, sinks, etc. A pedestal mounted sanitary terminal that fits flush to the wall at the rear to cover its service connections.; A floor mounted sanitary terminal that has an integral base.; A sanitary terminal that is installed into a horizontal surface that is installed into a horizontal surface.When applied to a wash hand basin, the term more normally used is vanity. See also Wash Hand Basin [[Type]] specification.; A sanitary terminal cantilevered clear of the floor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeToiletPan> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeToiletPan .
+
+ex:SpilloverLevel a bsdd:Property ;
+    rdfs:label "Spillover Level"@en ;
+    bsdd:definition "The level at which water spills out of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeToiletPan> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeToiletPan .
+
+ex:ToiletPanType a bsdd:Property ;
+    rdfs:label "Toilet Pan Type"@en ;
+    bsdd:definition "Toilet pan in which excrement is removed by siphonage induced by the flushing water.; Toilet pan with an elongated bowl installed with its top edge at or near floor level, so that the user has to squat.; Toilet pan in which excrement is removed by the momentum of the flushing water.; A washdown toilet pan in which excrement falls first into a shallow water filled bowl."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeToiletPan> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeToiletPan .
+
+ex:ToiletType a bsdd:Property ;
+    rdfs:label "Toilet Type"@en ;
+    bsdd:definition "Enclosed soil appliance in which bedpans and urinal bottles are emptied and cleansed.;Portable receptacle or soil appliance that receives and retains excrement in either an integral or a separate container, in which it is chemically treated and from which it has to be emptied periodically.; Toilet suite in which a flushing cistern is connected directly to the water closet pan.; Toilet arrangement in which a flushing cistern is connected to the water closet pan through a flushing pipe.; Hopper shaped soil appliance with a flushing rim and outlet similar to those of a toilet pan, into which human excrement is emptied for disposal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeToiletPan> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeToiletPan .
+
+pset:Pset_SanitaryTerminalTypeToiletPan a bsdd:PropertySet ;
+    rdfs:label "Pset_SanitaryTerminalTypeToiletPan"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeToiletPan> a bsdd:Class ;
+    rdfs:label "Property Set: Sanitary Terminal Type Toilet Pan"@en ;
+    bsdd:definition "Soil appliance for the disposal of excrement."@en .
+

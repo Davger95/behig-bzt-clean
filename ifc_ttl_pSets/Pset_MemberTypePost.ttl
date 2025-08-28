@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BendingStrength a bsdd:Property ;
+    rdfs:label "Bending Strength"@en ;
+    bsdd:definition "Bending strength."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+ex:ConicityRatio a bsdd:Property ;
+    rdfs:label "Conicity Ratio"@en ;
+    bsdd:definition "The ratio of the diameter of the cone bottom surface to the height of the pole."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+ex:LoadBearingCapacity a bsdd:Property ;
+    rdfs:label "Load Bearing Capacity"@en ;
+    bsdd:definition "Maximum load bearing capacity of the floor structure throughtout the storey as designed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+ex:NominalHeight a bsdd:Property ;
+    rdfs:label "Nominal Height"@en ;
+    bsdd:definition "The nominal height of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+ex:TorsionalStrength a bsdd:Property ;
+    rdfs:label "Torsional Strength"@en ;
+    bsdd:definition "Shear strength in torsion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+ex:WindLoadRating a bsdd:Property ;
+    rdfs:label "Wind Load Rating"@en ;
+    bsdd:definition "Wind load resistance rating for this object.; It is provided according to the national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MemberTypePost .
+
+pset:Pset_MemberTypePost a bsdd:PropertySet ;
+    rdfs:label "Pset_MemberTypePost"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MemberTypePost> a bsdd:Class ;
+    rdfs:label "Property Set: Member Type Post"@en ;
+    bsdd:definition "Properties of a post. A post is a linear (usually vertical) member used to support something or to mark a point."@en .
+

@@ -1,0 +1,187 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirDiffusionPerformanceIndex a bsdd:Property ;
+    rdfs:label "Air Diffusion Performance Index"@en ;
+    bsdd:definition "The Air Diffusion [[Performance]] Index (ADPI) is used for cooling mode conditions. If several measurements of air velocity and air temperature are made throughout the occupied zone of a space, the ADPI is the percentage of locations where measurements were taken that meet the specifications for effective draft temperature and air velocity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:AirFlowRateRange a bsdd:Property ;
+    rdfs:label "Air Flow Rate Range"@en ;
+    bsdd:definition "Possible range of airflow that can be delivered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:AirFlowrateVersusFlowControlElement a bsdd:Property ;
+    rdfs:label "Air Flow Rate Versus Flow Control Element"@en ;
+    bsdd:definition "Air flowrate versus flow control element position at nominal pressure drop."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:AirTerminalMountingType a bsdd:Property ;
+    rdfs:label "Air Terminal Mounting Type"@en ;
+    bsdd:definition "The way the air terminal is mounted to the ceiling, wall, etc.mounted to the surface of something (e.g., wall, duct, etc.).;mounted flat and flush with a surface.;mounted in a lay-in type ceiling (e.g., a dropped ceiling grid)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:AirTerminalShape a bsdd:Property ;
+    rdfs:label "Air Terminal Shape"@en ;
+    bsdd:definition "Shape of the air terminal. Slot is typically a long narrow supply device with an aspect ratio generally greater than 10 to 1."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:CoreSetHorizontal a bsdd:Property ;
+    rdfs:label "Core Set Horizontal"@en ;
+    bsdd:definition "Degree of horizontal (in the X-axis of the LocalPlacement) blade set from the centerline."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:CoreSetVertical a bsdd:Property ;
+    rdfs:label "Core Set Vertical"@en ;
+    bsdd:definition "Degree of vertical (in the Y-axis of the LocalPlacement) blade set from the centerline."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:CoreType a bsdd:Property ;
+    rdfs:label "Core Type"@en ;
+    bsdd:definition "Identifies the way the core of the AirTerminal is constructed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:DischargeDirection a bsdd:Property ;
+    rdfs:label "Discharge Direction"@en ;
+    bsdd:definition "Discharge direction of the air terminal.discharges parallel to mounting surface designed so that flow attaches to the surface.; discharges away from mounting surface.;both parallel and perpendicular discharge."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:EffectiveArea a bsdd:Property ;
+    rdfs:label "Effective Area"@en ;
+    bsdd:definition "Effective discharge area of the air terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:FaceType a bsdd:Property ;
+    rdfs:label "Face Type"@en ;
+    bsdd:definition "Identifies how the terminal face of an AirTerminal is constructed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:FinishColour a bsdd:Property ;
+    rdfs:label "Finish Colour"@en ;
+    bsdd:definition "The finish colour of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:FinishType a bsdd:Property ;
+    rdfs:label "Finish Type"@en ;
+    bsdd:definition "The type of finish for the air terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:FlowControlType a bsdd:Property ;
+    rdfs:label "Flow Control Type"@en ;
+    bsdd:definition "[[Type]] of flow control element that may be included as a part of the construction of the air terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:FlowPattern a bsdd:Property ;
+    rdfs:label "Flow Pattern"@en ;
+    bsdd:definition "Flow pattern."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:HasIntegralControl a bsdd:Property ;
+    rdfs:label "Has Integral Control"@en ;
+    bsdd:definition "If TRUE, a self powered temperature control is included in the AirTerminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:HasSoundAttenuator a bsdd:Property ;
+    rdfs:label "Has Sound Attenuator"@en ;
+    bsdd:definition "If TRUE, the object has sound attenuation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:HasThermalInsulation a bsdd:Property ;
+    rdfs:label "Has Thermal Insulation"@en ;
+    bsdd:definition "If TRUE, the air terminal has thermal insulation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:NeckArea a bsdd:Property ;
+    rdfs:label "Neck Area"@en ;
+    bsdd:definition "Neck area of the air terminal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:NumberOfSlots a bsdd:Property ;
+    rdfs:label "Number of Slots"@en ;
+    bsdd:definition "Indicates the number of slots."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:SlotLength a bsdd:Property ;
+    rdfs:label "Slot Length"@en ;
+    bsdd:definition "Slot length."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:SlotWidth a bsdd:Property ;
+    rdfs:label "Slot Width"@en ;
+    bsdd:definition "Slot width."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:TemperatureRange a bsdd:Property ;
+    rdfs:label "Temperature Range"@en ;
+    bsdd:definition "Allowable maximum and minimum temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+ex:ThrowLength a bsdd:Property ;
+    rdfs:label "Throw Length"@en ;
+    bsdd:definition "The horizontal or vertical axial distance an airstream travels after leaving an AirTerminal before the maximum stream velocity is reduced to a specified terminal velocity under isothermal conditions at the upper value of the AirFlowrateRange."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirTerminalTypeCommon .
+
+pset:Pset_AirTerminalTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_AirTerminalTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirTerminalTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Air Terminal Type Common"@en ;
+    bsdd:definition "Air terminal type common attributes.;Use IfcSoundProperties instead."@en .
+

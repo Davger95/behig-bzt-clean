@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FrequencyResponse a bsdd:Property ;
+    rdfs:label "Frequency Response"@en ;
+    bsdd:definition "Indicates the output over a specified range of frequencies."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeSpeaker .
+
+ex:Impedence a bsdd:Property ;
+    rdfs:label "Impedence"@en ;
+    bsdd:definition "Indicates the speaker impedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeSpeaker .
+
+ex:SpeakerDriverSize a bsdd:Property ;
+    rdfs:label "Speaker Driver Size"@en ;
+    bsdd:definition "Indicates the number of drivers and their sizes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeSpeaker .
+
+ex:SpeakerMounting a bsdd:Property ;
+    rdfs:label "Speaker Mounting"@en ;
+    bsdd:definition "Indicates how the speaker is designed to be mounted."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeSpeaker .
+
+ex:SpeakerType a bsdd:Property ;
+    rdfs:label "Speaker Type"@en ;
+    bsdd:definition "Indicates the type of speaker."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeSpeaker .
+
+pset:Pset_AudioVisualApplianceTypeSpeaker a bsdd:PropertySet ;
+    rdfs:label "Pset_AudioVisualApplianceTypeSpeaker"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeSpeaker> a bsdd:Class ;
+    rdfs:label "Property Set: Audio Visual Appliance Type Speaker"@en ;
+    bsdd:definition "An audio-visual speaker is a device that converts amplified audio signals into sound waves."@en .
+

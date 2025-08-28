@@ -1,0 +1,75 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AppearanceGrade a bsdd:Property ;
+    rdfs:label "Appearance Grade"@en ;
+    bsdd:definition "Grade with respect to visual quality."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:DimensionalChangeCoefficient a bsdd:Property ;
+    rdfs:label "Dimensional Change Coefficient"@en ;
+    bsdd:definition "Weighted dimensional change coefficient, relative to 1% change in moisture content."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:Layers a bsdd:Property ;
+    rdfs:label "Layer S"@en ;
+    bsdd:definition "Number of layers."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:Layup a bsdd:Property ;
+    rdfs:label "Layup"@en ;
+    bsdd:definition "Configuration of the lamination."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:MoistureContent a bsdd:Property ;
+    rdfs:label "Moisture Content"@en ;
+    bsdd:definition "Total weight of moisture relative to oven-dried weight of the wood."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:Plies a bsdd:Property ;
+    rdfs:label "Plies"@en ;
+    bsdd:definition "Number of plies."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:Species a bsdd:Property ;
+    rdfs:label "Species"@en ;
+    bsdd:definition "Wood species of a solid wood or laminated wood product."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:StrengthGrade a bsdd:Property ;
+    rdfs:label "Strength Grade"@en ;
+    bsdd:definition "Grade with respect to mechanical strength and stiffness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+ex:ThicknessSwelling a bsdd:Property ;
+    rdfs:label "Thickness Swelling"@en ;
+    bsdd:definition "Swelling ratio relative to board depth."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWood .
+
+pset:Pset_MaterialWood a bsdd:PropertySet ;
+    rdfs:label "Pset_MaterialWood"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWood> a bsdd:Class ;
+    rdfs:label "Property Set: Material Wood"@en ;
+    bsdd:definition "This is a collection of properties applicable to wood-based materials that specify kind and grade of material as well as moisture related parameters."@en .
+

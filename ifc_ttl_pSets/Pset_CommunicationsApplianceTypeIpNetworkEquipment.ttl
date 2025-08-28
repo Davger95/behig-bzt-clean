@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:EquipmentCapacity a bsdd:Property ;
+    rdfs:label "Equipment Capacity"@en ;
+    bsdd:definition "Indicates the equipment capacity of the appliance. The value is defined in bits/s."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+ex:ManagingSoftware a bsdd:Property ;
+    rdfs:label "Managing Soft Ware"@en ;
+    bsdd:definition "Indicates the type of software responsible for managing the equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+ex:NumberOfCoolingFans a bsdd:Property ;
+    rdfs:label "Number of Cooling Fans"@en ;
+    bsdd:definition "Indicates the number of cooling fans in the equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+ex:NumberOfInterfaces a bsdd:Property ;
+    rdfs:label "Number of Interfaces"@en ;
+    bsdd:definition "Indicates the types of interfaces and their number in the device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+ex:NumberOfSlots a bsdd:Property ;
+    rdfs:label "Number of Slots"@en ;
+    bsdd:definition "Indicates the number of slots."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+ex:SupportedProtocol a bsdd:Property ;
+    rdfs:label "Supported Protocol"@en ;
+    bsdd:definition "Indicates the protocol supported by the IP network equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment .
+
+pset:Pset_CommunicationsApplianceTypeIpNetworkEquipment a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeIpNetworkEquipment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIpNetworkEquipment> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Ip Network Equipment"@en ;
+    bsdd:definition "Properties common to a IP network equipment. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with predefined type of IP_NETWORK_EQUIPMENT."@en .
+

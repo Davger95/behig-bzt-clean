@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowRateRange a bsdd:Property ;
+    rdfs:label "Air Flow Rate Range"@en ;
+    bsdd:definition "Possible range of airflow that can be delivered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:CoilPlacement a bsdd:Property ;
+    rdfs:label "Coil Placement"@en ;
+    bsdd:definition "Indicates the placement of the coil.; [[FLOOR]] indicates an under floor heater (if coil type is WATERHEATINGCOIL or ELECTRICHEATINGCOIL);; [[CEILING]] indicates a cooling ceiling (if coil type is WATERCOOLINGCOIL);; [[UNIT]] indicates that the coil is part of a cooling or heating unit, like cooled beam, etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:NominalLatentCapacity a bsdd:Property ;
+    rdfs:label "Nominal Latent Capacity"@en ;
+    bsdd:definition "Nominal latent capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:NominalSensibleCapacity a bsdd:Property ;
+    rdfs:label "Nominal Sensible Capacity"@en ;
+    bsdd:definition "Nominal sensible capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:NominalUA a bsdd:Property ;
+    rdfs:label "Nominal Ua"@en ;
+    bsdd:definition "Nominal UA value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:OperationalTemperatureRange a bsdd:Property ;
+    rdfs:label "Operational Temperature Range"@en ;
+    bsdd:definition "The temperature range in which the device operates normally."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoilTypeCommon .
+
+pset:Pset_CoilTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_CoilTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Coil Type Common"@en ;
+    bsdd:definition "Coil type common attributes."@en .
+

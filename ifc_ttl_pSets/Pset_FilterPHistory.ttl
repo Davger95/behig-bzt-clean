@@ -1,0 +1,30 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CountedEfficiency a bsdd:Property ;
+    rdfs:label "Counted Efficiency"@en ;
+    bsdd:definition "Filter efficiency based the particle counts concentration before and after filter against particles with certain size distribution."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FilterPHistory> ;
+    bsdd:propertySet pset:Pset_FilterPHistory .
+
+ex:ParticleMassHolding a bsdd:Property ;
+    rdfs:label "Particle Mass Holding"@en ;
+    bsdd:definition "[[Mass]] of particle holding in the filter."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FilterPHistory> ;
+    bsdd:propertySet pset:Pset_FilterPHistory .
+
+ex:WeightedEfficiency a bsdd:Property ;
+    rdfs:label "Weighted Efficiency"@en ;
+    bsdd:definition "Filter efficiency based the particle weight concentration before and after filter against particles with certain size distribution."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FilterPHistory> ;
+    bsdd:propertySet pset:Pset_FilterPHistory .
+
+pset:Pset_FilterPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_FilterPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FilterPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Filter Phistory"@en ;
+    bsdd:definition "Filter performance history attributes."@en .
+

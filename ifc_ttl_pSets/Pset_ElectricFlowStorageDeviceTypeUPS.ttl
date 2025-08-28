@@ -1,0 +1,39 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyInstruction a bsdd:Property ;
+    rdfs:label "Assembly Instruction"@en ;
+    bsdd:definition "Instructions to describe how the system / equipment / facility is assembled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeUPS> ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeUPS .
+
+ex:CurrentRegulationRate a bsdd:Property ;
+    rdfs:label "Current Regulation Rate"@en ;
+    bsdd:definition "It shows the ability of DC regulated power supply to suppress the fluctuation of output voltage caused by the change of load current (output current) when the input voltage is constant."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeUPS> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeUPS .
+
+ex:NominalSupplyCurrent a bsdd:Property ;
+    rdfs:label "Nominal Supply Current"@en ;
+    bsdd:definition "The nominal current of the supply."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeUPS> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeUPS .
+
+ex:VoltageRegulationRate a bsdd:Property ;
+    rdfs:label "Voltage Regulation Rate"@en ;
+    bsdd:definition "When the input side voltage changes from the lowest allowable input value to the specified maximum value, the relative change value of the output voltage is the percentage of the rated output voltage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeUPS> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeUPS .
+
+pset:Pset_ElectricFlowStorageDeviceTypeUPS a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricFlowStorageDeviceTypeUPS"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeUPS> a bsdd:Class ;
+    rdfs:label "Property Set: Electric Flow Storage Device Type Ups"@en ;
+    bsdd:definition "Properties of uninterruptible power supply equipment. The property set can be used by the predefined type UPS of [[IfcElectricFlowStorageDevice]]."@en .
+

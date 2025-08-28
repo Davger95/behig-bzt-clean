@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Application a bsdd:Property ;
+    rdfs:label "Application"@en ;
+    bsdd:definition "Indicates application of controller."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeProgrammable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeProgrammable .
+
+ex:ControlType a bsdd:Property ;
+    rdfs:label "Control Type"@en ;
+    bsdd:definition "The type controller, signal modification effected and applicable ports"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeProgrammable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeProgrammable .
+
+ex:FirmwareVersion a bsdd:Property ;
+    rdfs:label "Firmware Version"@en ;
+    bsdd:definition "Indicates version of device firmware according to device manufacturer."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeProgrammable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeProgrammable .
+
+ex:SoftwareVersion a bsdd:Property ;
+    rdfs:label "Soft Ware Version"@en ;
+    bsdd:definition "Indicates version of application software according to systems integrator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeProgrammable> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeProgrammable .
+
+pset:Pset_ControllerTypeProgrammable a bsdd:PropertySet ;
+    rdfs:label "Pset_ControllerTypeProgrammable"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeProgrammable> a bsdd:Class ;
+    rdfs:label "Property Set: Controller Type Programmable"@en ;
+    bsdd:definition "Properties for Discrete Digital Control (DDC) or programmable logic controllers."@en .
+

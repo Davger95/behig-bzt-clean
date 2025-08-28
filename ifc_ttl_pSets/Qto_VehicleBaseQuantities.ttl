@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Height a bsdd:Property ;
+    rdfs:label "Height"@en ;
+    bsdd:definition "Characteristic height"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VehicleBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VehicleBaseQuantities .
+
+ex:Length a bsdd:Property ;
+    rdfs:label "Length"@en ;
+    bsdd:definition "The length of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VehicleBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VehicleBaseQuantities .
+
+ex:Width a bsdd:Property ;
+    rdfs:label "Width"@en ;
+    bsdd:definition "The width of the object. Only given, if the object has constant thickness (prismatic)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VehicleBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VehicleBaseQuantities .
+
+pset:Qto_VehicleBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_VehicleBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VehicleBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Vehicle Base Quantities"@en ;
+    bsdd:definition "Quantities for vehicles"@en .
+

@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:HoopBarPitch a bsdd:Property ;
+    rdfs:label "Hoop Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the hoop bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:ReinforcementBarType a bsdd:Property ;
+    rdfs:label "Reinforcement Bar Type"@en ;
+    bsdd:definition "Defines the type of the reinforcement bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:XDirectionTieHoopBarPitch a bsdd:Property ;
+    rdfs:label "Xdirection Tie Hoop Bar Pitch"@en ;
+    bsdd:definition "The X direction pitch length of the tie hoop."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:XDirectionTieHoopCount a bsdd:Property ;
+    rdfs:label "Xdirection Tie Hoop Count"@en ;
+    bsdd:definition "The number of bars with X direction tie hoop bars."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:YDirectionTieHoopBarPitch a bsdd:Property ;
+    rdfs:label "Ydirection Tie Hoop Bar Pitch"@en ;
+    bsdd:definition "The Y direction pitch length of the tie hoop."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+ex:YDirectionTieHoopCount a bsdd:Property ;
+    rdfs:label "Ydirection Tie Hoop Count"@en ;
+    bsdd:definition "The number of bars with Y direction tie hoop bars."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfColumn .
+
+pset:Pset_ReinforcementBarPitchOfColumn a bsdd:PropertySet ;
+    rdfs:label "Pset_ReinforcementBarPitchOfColumn"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfColumn> a bsdd:Class ;
+    rdfs:label "Property Set: Reinforcement Bar Pitch Of Column"@en ;
+    bsdd:definition "The pitch length information of reinforcement bar with the column. The X and Y direction are based on the local coordinate system of building storey. The X and Y direction of the reinforcement bar are parallel to the X and Y axis of the [[IfcBuildingStorey]]'s local coordinate system, respectively."@en .
+

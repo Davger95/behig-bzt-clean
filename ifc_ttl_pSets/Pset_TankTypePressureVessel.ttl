@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ChargePressure a bsdd:Property ;
+    rdfs:label "Charge Pressure"@en ;
+    bsdd:definition "Nominal or design operating pressure of the tank."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePressureVessel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TankTypePressureVessel .
+
+ex:PressureRegulatorSetting a bsdd:Property ;
+    rdfs:label "Pressure Regulator Setting"@en ;
+    bsdd:definition "[[Pressure]] that is automatically maintained in the tank."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePressureVessel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TankTypePressureVessel .
+
+ex:ReliefValveSetting a bsdd:Property ;
+    rdfs:label "Relief Valve Setting"@en ;
+    bsdd:definition "[[Pressure]] at which the relief valve activates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePressureVessel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TankTypePressureVessel .
+
+pset:Pset_TankTypePressureVessel a bsdd:PropertySet ;
+    rdfs:label "Pset_TankTypePressureVessel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePressureVessel> a bsdd:Class ;
+    rdfs:label "Property Set: Tank Type Pressure Vessel"@en ;
+    bsdd:definition "Common attributes of a pressure vessel."@en .
+

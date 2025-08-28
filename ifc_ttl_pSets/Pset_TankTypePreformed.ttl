@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:EndShapeType a bsdd:Property ;
+    rdfs:label "End Shape Type"@en ;
+    bsdd:definition "Defines the types of end shapes that can be used for preformed tanks. The convention for reading these enumerated values is that for a vertical cylinder, the first value is the base and the second is the top; for a horizontal cylinder, the order of reading should be left to right. For a speherical tank, the value [[UNSET]] should be used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePreformed> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TankTypePreformed .
+
+ex:FirstCurvatureRadius a bsdd:Property ;
+    rdfs:label "First Curvature Radius"@en ;
+    bsdd:definition "[[FirstCurvatureRadius]] should be defined as the base or left side radius of curvature value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePreformed> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TankTypePreformed .
+
+ex:PatternType a bsdd:Property ;
+    rdfs:label "Pattern Type"@en ;
+    bsdd:definition "Defines the types of pattern (or shape of a tank that may be specified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePreformed> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TankTypePreformed .
+
+ex:SecondCurvatureRadius a bsdd:Property ;
+    rdfs:label "Second Curvature Radius"@en ;
+    bsdd:definition "[[SecondCurvatureRadius]] should be defined as the top or right side radius of curvature value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePreformed> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TankTypePreformed .
+
+pset:Pset_TankTypePreformed a bsdd:PropertySet ;
+    rdfs:label "Pset_TankTypePreformed"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TankTypePreformed> a bsdd:Class ;
+    rdfs:label "Property Set: Tank Type Preformed"@en ;
+    bsdd:definition "Fixed vessel manufactured as a single unit with one or more compartments for storing a liquid."@en .
+

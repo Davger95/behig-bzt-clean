@@ -1,0 +1,135 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AccessCoverLoadRating a bsdd:Property ;
+    rdfs:label "Access Cover Load Rating"@en ;
+    bsdd:definition "The load rating of the access cover (which may be a value or an alphanumerically defined class rating)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:AccessCoverMaterial a bsdd:Property ;
+    rdfs:label "Access Cover Material"@en ;
+    bsdd:definition "The material from which the access cover to the chamber is constructed.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:AccessLengthOrRadius a bsdd:Property ;
+    rdfs:label "Access Length or Radius"@en ;
+    bsdd:definition "The length of the chamber access cover or, where the plan shape of the cover is circular, the radius."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:AccessWidth a bsdd:Property ;
+    rdfs:label "Access Width"@en ;
+    bsdd:definition "The width of the chamber access cover where the plan shape of the cover is not circular."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:BaseMaterial a bsdd:Property ;
+    rdfs:label "Base Material"@en ;
+    bsdd:definition "The material from which the base of the chamber is constructed.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:BaseThickness a bsdd:Property ;
+    rdfs:label "Base Thickness"@en ;
+    bsdd:definition "The thickness of the base construction, assumed to be constructed at a single thickness."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:HasSteps a bsdd:Property ;
+    rdfs:label "Has Steps"@en ;
+    bsdd:definition "Indicates whether the chamber has steps (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:InvertLevel a bsdd:Property ;
+    rdfs:label "Invert Level"@en ;
+    bsdd:definition "Level of the lowest part of the cross section as measured from ground level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:IsAccessibleOnFoot a bsdd:Property ;
+    rdfs:label "Is Accessible On Foot"@en ;
+    bsdd:definition "Indicates whether the element is accessible on foot (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:IsLocked a bsdd:Property ;
+    rdfs:label "Is Locked"@en ;
+    bsdd:definition "Indicates whether the element is locked (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:IsShallow a bsdd:Property ;
+    rdfs:label "Is Shallow"@en ;
+    bsdd:definition "Indicates whether the chamber has been designed as being shallow (TRUE) or deep (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:NumberOfCableEntries a bsdd:Property ;
+    rdfs:label "Number of Cable Entries"@en ;
+    bsdd:definition "Indicates the number of cable entries in the manhole."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:NumberOfManholeCovers a bsdd:Property ;
+    rdfs:label "Number of Manhole Covers"@en ;
+    bsdd:definition "Indicates the number of manhole covers."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:SoffitLevel a bsdd:Property ;
+    rdfs:label "S Off It Level"@en ;
+    bsdd:definition "Level of the highest internal part of the cross section as measured from ground level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:TypeOfShaft a bsdd:Property ;
+    rdfs:label "Type of Shaft"@en ;
+    bsdd:definition "Additional information on the purpose of the shaft."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:WallMaterial a bsdd:Property ;
+    rdfs:label "Wall Material"@en ;
+    bsdd:definition "The material from which the wall of the chamber is constructed.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:WallThickness a bsdd:Property ;
+    rdfs:label "Wall Thickness"@en ;
+    bsdd:definition "The thickness of the wall construction.;"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+ex:WithBackdrop a bsdd:Property ;
+    rdfs:label "with Backdrop"@en ;
+    bsdd:definition "Indicates whether the chamber has a backdrop or tumbling bay (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeManhole .
+
+pset:Pset_DistributionChamberElementTypeManhole a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionChamberElementTypeManhole"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeManhole> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Chamber Element Type Manhole"@en ;
+    bsdd:definition "Chamber constructed on a drain, sewer or pipeline and with a removable cover, that permits the entry of a person."@en .
+

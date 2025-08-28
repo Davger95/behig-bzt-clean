@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:JunctionLeftAngle a bsdd:Property ;
+    rdfs:label "Junction Left Angle"@en ;
+    bsdd:definition "The change of direction of flow for the left junction."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FittingJunction .
+
+ex:JunctionLeftRadius a bsdd:Property ;
+    rdfs:label "Junction Left Radius"@en ;
+    bsdd:definition "The radius of bending for the left junction."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FittingJunction .
+
+ex:JunctionRightAngle a bsdd:Property ;
+    rdfs:label "Junction Right Angle"@en ;
+    bsdd:definition "The change of direction of flow for the right junction where 0 indicates straight segment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FittingJunction .
+
+ex:JunctionRightRadius a bsdd:Property ;
+    rdfs:label "Junction Right Radius"@en ;
+    bsdd:definition "The radius of bending for the right junction where 0 indicates sharp bend."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FittingJunction .
+
+ex:JunctionType a bsdd:Property ;
+    rdfs:label "Junction Type"@en ;
+    bsdd:definition "The type of junction. TEE=3 ports, [[CROSS]] = 4 ports."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FittingJunction .
+
+pset:Pset_FittingJunction a bsdd:PropertySet ;
+    rdfs:label "Pset_FittingJunction"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FittingJunction> a bsdd:Class ;
+    rdfs:label "Property Set: Fitting Junction"@en ;
+    bsdd:definition "Properties about Fitting Junction."@en .
+

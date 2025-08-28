@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyPlace a bsdd:Property ;
+    rdfs:label "Assembly Place"@en ;
+    bsdd:definition "Enumeration defining where the assembly is intended to take place, either in a factory, other offsite location or on the building site."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FastenerRailWeld> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FastenerRailWeld .
+
+ex:IsLiftingBracket a bsdd:Property ;
+    rdfs:label "Is Lifting Bracket"@en ;
+    bsdd:definition "Indicates whether the connection is done between rail with different height (TRUE) or with same height (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FastenerRailWeld> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_FastenerRailWeld .
+
+ex:JointRelativePosition a bsdd:Property ;
+    rdfs:label "Joint Relative Position"@en ;
+    bsdd:definition "Indicates the relative position of the joint, which lies in the left or right rail or in the middle, or in combination. The left rail is to the left as facing in the direction of increasing stationing values, and the right rail is to the right."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FastenerRailWeld> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FastenerRailWeld .
+
+ex:TemperatureDuringInstallation a bsdd:Property ;
+    rdfs:label "Temperature During Installation"@en ;
+    bsdd:definition "Normalised working temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FastenerRailWeld> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FastenerRailWeld .
+
+pset:Pset_FastenerRailWeld a bsdd:PropertySet ;
+    rdfs:label "Pset_FastenerRailWeld"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FastenerRailWeld> a bsdd:Class ;
+    rdfs:label "Property Set: Fastener Rail Weld"@en ;
+    bsdd:definition "Properties of Welded rail joint used in railway. The property set can be used by the predefined type [[WELD]] of [[IfcFastener]]."@en .
+

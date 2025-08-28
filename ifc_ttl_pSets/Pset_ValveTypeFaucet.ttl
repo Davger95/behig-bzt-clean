@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FaucetFunction a bsdd:Property ;
+    rdfs:label "Faucet Function"@en ;
+    bsdd:definition "Defines the operating temperature of a faucet that may be specified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeFaucet .
+
+ex:FaucetOperation a bsdd:Property ;
+    rdfs:label "Faucet Operation"@en ;
+    bsdd:definition "Quick action faucet with a ceramic seal to open or close the orifice; .;Quick action faucet that is operated by a lever handle; .; Self closing faucet that does not induce surge pressure; .;Quick action faucet that can be fully opened or shut by turning the operating mechanism through 90 degrees.;Faucet that can be opened or closed fully with a single small movement of the operating mechanism; .;Faucet in which a plate or disc is moved, by the rotation of a screwed spindle, to close or open the orifice.;Faucet that is opened by pressure of the top of an operating spindle and is closed under the action of a spring or weight when the pressure is released.; Self closing faucet that discharges for a predetermined period of time; ."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeFaucet .
+
+ex:FaucetTopDescription a bsdd:Property ;
+    rdfs:label "Faucet Top Description"@en ;
+    bsdd:definition "[[Description]] of the operating mechanism/top of the faucet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeFaucet .
+
+ex:FaucetType a bsdd:Property ;
+    rdfs:label "Faucet Type"@en ;
+    bsdd:definition "Faucet with a horizontal inlet and a nozzle that discharges downwards.; Faucet fitted through the end of a bath, with a horizontal inlet, a partially spherical body and a vertical nozzle.; Combination faucet assembly with a valve to enable the flow of mixed water to be transferred to a showerhead.; Combination faucet assembly in which hot and cold water are kept separate until emerging from a common nozzle; .; Faucet that has a vertical inlet and a nozzle that discharges downwards; .; SingleOutletCombination = Combination faucet assembly in which hot and cold water mix before emerging from a common nozzle; .; Faucet with a spray outlet; .; Spray faucet connected to hot and cold water supplies that delivers water at a temperature determined during use."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeFaucet .
+
+ex:Finish a bsdd:Property ;
+    rdfs:label "Finish"@en ;
+    bsdd:definition "[[Description]] of the (surface) finish of the object for informational purposes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ValveTypeFaucet .
+
+pset:Pset_ValveTypeFaucet a bsdd:PropertySet ;
+    rdfs:label "Pset_ValveTypeFaucet"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ValveTypeFaucet> a bsdd:Class ;
+    rdfs:label "Property Set: Valve Type Faucet"@en ;
+    bsdd:definition "A small diameter valve, with a free outlet, from which water is drawn."@en .
+

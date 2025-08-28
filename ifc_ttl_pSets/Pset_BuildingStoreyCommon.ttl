@@ -1,0 +1,74 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AboveGround a bsdd:Property ;
+    rdfs:label "Above Ground"@en ;
+    bsdd:definition "Indication whether this building storey is fully above ground (TRUE), or below ground (FALSE), or partially above and below ground ([[UNKNOWN]]) - as in sloped terrain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:ElevationOfFFLRelative a bsdd:Property ;
+    rdfs:label "Elevation of FFL Relative"@en ;
+    bsdd:definition "[[Elevation]] of the top surface of the finished floor level given in elevation above the local zero height. If the level varies and there is no significantly more prominent elevation, then this property may be omitted. In case of any inconsistency with the geometric positioning of the top surface, the geometric representation takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:ElevationOfSSLRelative a bsdd:Property ;
+    rdfs:label "Elevation of SSL Relative"@en ;
+    bsdd:definition "[[Elevation]] of the top surface of the structural slab level given in elevation above the local zero height. If the level varies and there is no significantly more prominent elevation, then this property may be omitted. In case of any inconsistency with the geometric positioning of the top surface, the geometric representation takes precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:EntranceLevel a bsdd:Property ;
+    rdfs:label "Entrance Level"@en ;
+    bsdd:definition "Indication whether this building storey is an entrance level to the building (TRUE), or (FALSE) if otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:GrossPlannedArea a bsdd:Property ;
+    rdfs:label "Gross Planned Area"@en ;
+    bsdd:definition "Total planned gross area of the spatial structure element. Used for programming the spatial structure element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:LoadBearingCapacity a bsdd:Property ;
+    rdfs:label "Load Bearing Capacity"@en ;
+    bsdd:definition "Maximum load bearing capacity of the floor structure throughtout the storey as designed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:NetPlannedArea a bsdd:Property ;
+    rdfs:label "Net Planned Area"@en ;
+    bsdd:definition "Total planned net area of the object. Used for programming the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:SprinklerProtection a bsdd:Property ;
+    rdfs:label "Sprinkler Protection"@en ;
+    bsdd:definition "Indication whether this object is sprinkler protected (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+ex:SprinklerProtectionAutomatic a bsdd:Property ;
+    rdfs:label "Sprinkler Protection Automatic"@en ;
+    bsdd:definition "Indication whether this object has an automatic sprinkler protection (TRUE) or not (FALSE).; It should only be given, if the property '[[SprinklerProtection]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingStoreyCommon .
+
+pset:Pset_BuildingStoreyCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_BuildingStoreyCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingStoreyCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Building Storey Common"@en ;
+    bsdd:definition "Properties common to the definition of all instances of [[IfcBuildingStorey]]. Please note that several building attributes are handled directly at the [[IfcBuildingStorey]] instance, the building storey number (or short name) by [[IfcBuildingStorey]].[[Name]], the building storey name (or long name) by [[IfcBuildingStorey]].[[LongName]], and the description (or comments) by [[IfcBuildingStorey]].[[Description]]. Actual building storey quantities, like building storey perimeter, building storey area and building storey volume are provided by IfcElementQuantity, and the building storey classification according to national building code by IfcClassificationReference."@en .
+

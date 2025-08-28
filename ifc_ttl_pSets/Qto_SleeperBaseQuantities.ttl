@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Height a bsdd:Property ;
+    rdfs:label "Height"@en ;
+    bsdd:definition "Characteristic height"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_SleeperBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_SleeperBaseQuantities .
+
+ex:Length a bsdd:Property ;
+    rdfs:label "Length"@en ;
+    bsdd:definition "The length of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_SleeperBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_SleeperBaseQuantities .
+
+ex:Width a bsdd:Property ;
+    rdfs:label "Width"@en ;
+    bsdd:definition "The width of the object. Only given, if the object has constant thickness (prismatic)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_SleeperBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_SleeperBaseQuantities .
+
+pset:Qto_SleeperBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_SleeperBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_SleeperBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Sleeper Base Quantities"@en ;
+    bsdd:definition "Base quantities common to the definition to all occurrences of [[IfcTrackElement]] with PredefinedType set to SLEEPER."@en .
+

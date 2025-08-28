@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NumberOfOccupiedUnits a bsdd:Property ;
+    rdfs:label "Number of Occupied Unit S"@en ;
+    bsdd:definition "Indicates the number of vertical units occupied by the equipment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypeSubrack> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypeSubrack .
+
+ex:NumberOfSlots a bsdd:Property ;
+    rdfs:label "Number of Slots"@en ;
+    bsdd:definition "Indicates the number of slots."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypeSubrack> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypeSubrack .
+
+ex:NumberOfUnits a bsdd:Property ;
+    rdfs:label "Number of Unit S"@en ;
+    bsdd:definition "Indicates the number of vertical units."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypeSubrack> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypeSubrack .
+
+pset:Pset_SystemFurnitureElementTypeSubrack a bsdd:PropertySet ;
+    rdfs:label "Pset_SystemFurnitureElementTypeSubrack"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypeSubrack> a bsdd:Class ;
+    rdfs:label "Property Set: System Furniture Element Type Subrack"@en ;
+    bsdd:definition "Properties of subrack used in railway telecom. The property set can be used by the predefined type SUBRACK of [[IfcSystemFurnitureElement]]"@en .
+

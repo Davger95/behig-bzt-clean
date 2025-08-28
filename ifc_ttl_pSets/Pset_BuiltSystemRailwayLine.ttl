@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:IsElectrified a bsdd:Property ;
+    rdfs:label "Is Electrified"@en ;
+    bsdd:definition "Indicates whether the track system is electrified or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuiltSystemRailwayLine> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuiltSystemRailwayLine .
+
+ex:LineCharacteristic a bsdd:Property ;
+    rdfs:label "Line Characteristic"@en ;
+    bsdd:definition "Indicates the characteristic of the line."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuiltSystemRailwayLine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuiltSystemRailwayLine .
+
+ex:LineID a bsdd:Property ;
+    rdfs:label "Line ID"@en ;
+    bsdd:definition "The unique identifier of the line."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuiltSystemRailwayLine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuiltSystemRailwayLine .
+
+pset:Pset_BuiltSystemRailwayLine a bsdd:PropertySet ;
+    rdfs:label "Pset_BuiltSystemRailwayLine"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuiltSystemRailwayLine> a bsdd:Class ;
+    rdfs:label "Property Set: Built System Railway Line"@en ;
+    bsdd:definition "Properties common to the definition of a railway line system, which is a set of functional tracks with explicit terminals. It is usually composed of a set of tracks with continuous track parts and alignments."@en .
+

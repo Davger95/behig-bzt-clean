@@ -1,0 +1,31 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowRate a bsdd:Property ;
+    rdfs:label "Air Flow Rate"@en ;
+    bsdd:definition "Air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CooledBeamPHistoryActive> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CooledBeamPHistoryActive .
+
+ex:AirPressureDropCurves a bsdd:Property ;
+    rdfs:label "Air Pressure Drop Curves"@en ;
+    bsdd:definition "Air pressure drop as function of air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CooledBeamPHistoryActive> ;
+    bsdd:propertySet pset:Pset_CooledBeamPHistoryActive .
+
+ex:Throw a bsdd:Property ;
+    rdfs:label "Throw"@en ;
+    bsdd:definition "Distance cooled beam throws the air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CooledBeamPHistoryActive> ;
+    bsdd:propertySet pset:Pset_CooledBeamPHistoryActive .
+
+pset:Pset_CooledBeamPHistoryActive a bsdd:PropertySet ;
+    rdfs:label "Pset_CooledBeamPHistoryActive"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CooledBeamPHistoryActive> a bsdd:Class ;
+    rdfs:label "Property Set: Cooled Beam Phistory Active"@en ;
+    bsdd:definition "[[Performance]] history attributes for an active cooled beam."@en .
+

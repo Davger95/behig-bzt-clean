@@ -1,0 +1,96 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CoefficientOfPerformance a bsdd:Property ;
+    rdfs:label "Coefficient of Performance"@en ;
+    bsdd:definition "The [[Coefficient]] of performance (COP) is the ratio of heat removed to energy input.; The energy input may be obtained by multiplying; Pset_DistributionPortPHistoryGas.FlowRate on the '[[Fuel]]' port of the [[IfcChiller]] by [[Pset_MaterialFuel]].[[LowerHeatingValue]].; The [[IfcDistributionPort]] for fuel has an associated [[IfcMaterial]] with fuel properties and is assigned to an [[IfcPerformanceHistory]] object nested within this [[IfcPerformanceHistory]] object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:CompressionEfficiency a bsdd:Property ;
+    rdfs:label "Compression Efficiency"@en ;
+    bsdd:definition "Ratio of the work required for isentropic compression of the gas to the work delivered to the gas within the compression volume (as obtained by measurement)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:CompressorCapacity a bsdd:Property ;
+    rdfs:label "Compressor Capacity"@en ;
+    bsdd:definition "The product of the ideal capacity and the overall volumetric efficiency of the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:CompressorTotalEfficiency a bsdd:Property ;
+    rdfs:label "Compressor Total Efficiency"@en ;
+    bsdd:definition "Ratio of the thermal cooling capacity to electrical input."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:CompressorTotalHeatGain a bsdd:Property ;
+    rdfs:label "Compressor Total Heat Gain"@en ;
+    bsdd:definition "Compressor total heat gain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:EnergyEfficiencyRatio a bsdd:Property ;
+    rdfs:label "Energy Efficiency Ratio"@en ;
+    bsdd:definition "Energy efficiency ratio (EER)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:FrictionHeatGain a bsdd:Property ;
+    rdfs:label "Friction Heat Gain"@en ;
+    bsdd:definition "Friction heat gain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:FullLoadRatio a bsdd:Property ;
+    rdfs:label "Full Load Ratio"@en ;
+    bsdd:definition "Ratio of actual power to full load power as a quadratic function of part load, at certain condensing and evaporating temperature, FracFullLoadPower = f ( [[PartLoadRatio]])."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:InputPower a bsdd:Property ;
+    rdfs:label "Input Power"@en ;
+    bsdd:definition "Input power to the compressor motor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:IsentropicEfficiency a bsdd:Property ;
+    rdfs:label "Isentropic Efficiency"@en ;
+    bsdd:definition "Ratio of the work required for isentropic compression of the gas to work input to the compressor shaft."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:LubricantPumpHeatGain a bsdd:Property ;
+    rdfs:label "Lubricant Pump Heat Gain"@en ;
+    bsdd:definition "Lubricant pump heat gain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:MechanicalEfficiency a bsdd:Property ;
+    rdfs:label "Mechanical Efficiency"@en ;
+    bsdd:definition "The objects operational mechanical efficiency."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:ShaftPower a bsdd:Property ;
+    rdfs:label "Shaft Power"@en ;
+    bsdd:definition "The actual shaft power input to the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+ex:VolumetricEfficiency a bsdd:Property ;
+    rdfs:label "Volume Tric Efficiency"@en ;
+    bsdd:definition "Ratio of the actual volume of gas entering the compressor to the theoretical displacement of the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> ;
+    bsdd:propertySet pset:Pset_CompressorPHistory .
+
+pset:Pset_CompressorPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_CompressorPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CompressorPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Compressor Phistory"@en ;
+    bsdd:definition "Compressor performance history attributes."@en .
+

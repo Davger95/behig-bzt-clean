@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:EndDate a bsdd:Property ;
+    rdfs:label "End Date"@en ;
+    bsdd:definition "Date and time at which the permit ceases to be valid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Permit> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:EscortRequirement a bsdd:Property ;
+    rdfs:label "Escort Requirement"@en ;
+    bsdd:definition "Indicates whether or not an escort is required to accompany persons carrying out a work order at or to/from the place of work (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Permit> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:SpecialRequirements a bsdd:Property ;
+    rdfs:label "Special Requirements"@en ;
+    bsdd:definition "Any additional special requirements that need to be included in the permit to work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Permit> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+ex:StartDate a bsdd:Property ;
+    rdfs:label "Start Date"@en ;
+    bsdd:definition "Date and time from which the permit becomes valid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Permit> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Permit .
+
+pset:Pset_Permit a bsdd:PropertySet ;
+    rdfs:label "Pset_Permit"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Permit> a bsdd:Class ;
+    rdfs:label "Property Set: Permit"@en ;
+    bsdd:definition "A permit is a document that allows permission to gain access to an area or carry out work in a situation where security or other access restrictions apply.;"@en .
+

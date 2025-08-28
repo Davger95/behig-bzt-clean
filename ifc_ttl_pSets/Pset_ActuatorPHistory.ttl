@@ -1,0 +1,30 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:PositionHistory a bsdd:Property ;
+    rdfs:label "Position History"@en ;
+    bsdd:definition "Indicates position of the actuator over time where 0.0 is fully closed and 1.0 is fully open."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorPHistory> ;
+    bsdd:propertySet pset:Pset_ActuatorPHistory .
+
+ex:QualityHistory a bsdd:Property ;
+    rdfs:label "Quality History"@en ;
+    bsdd:definition "Indicates the quality of measurement or failure condition, which may be further qualified by the [[Status]].measured values are considered reliable;measured values are considered not reliable (i.e. a fault has been detected);reliability of values is uncertain."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorPHistory> ;
+    bsdd:propertySet pset:Pset_ActuatorPHistory .
+
+ex:StatusHistory a bsdd:Property ;
+    rdfs:label "Status History"@en ;
+    bsdd:definition "Indicates an error code or identifier, whose meaning is specific to the particular automation system.'ConfigurationError', 'NotConnected', 'DeviceFailure', 'SensorFailure', 'LastKnown, 'CommunicationsFailure', 'OutOfService'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorPHistory> ;
+    bsdd:propertySet pset:Pset_ActuatorPHistory .
+
+pset:Pset_ActuatorPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_ActuatorPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Actuator Phistory"@en ;
+    bsdd:definition "Properties for history of actuators."@en .
+

@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NumberOfInterfaces a bsdd:Property ;
+    rdfs:label "Number of Interfaces"@en ;
+    bsdd:definition "Indicates the types of interfaces and their number in the device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementBaseStationController> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementBaseStationController .
+
+ex:NumberOfManagedBTSs a bsdd:Property ;
+    rdfs:label "Number of Managed Btss"@en ;
+    bsdd:definition "Indicates the maximum number of base transceiver stations (BTSs) that can be handled by the device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementBaseStationController> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementBaseStationController .
+
+ex:NumberOfManagedCarriers a bsdd:Property ;
+    rdfs:label "Number of Managed Carriers"@en ;
+    bsdd:definition "Indicates how many carrier frequencies can be managed by the device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementBaseStationController> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementBaseStationController .
+
+pset:Pset_UnitaryControlElementBaseStationController a bsdd:PropertySet ;
+    rdfs:label "Pset_UnitaryControlElementBaseStationController"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementBaseStationController> a bsdd:Class ;
+    rdfs:label "Property Set: Unitary Control Element Base Station Controller"@en ;
+    bsdd:definition "Properties that are applicable to [[IfcUnitaryControlElement]] with the predefined type set to BASESTATIONCONTROLLER."@en .
+

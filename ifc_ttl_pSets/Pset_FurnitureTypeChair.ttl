@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:HighestSeatingHeight a bsdd:Property ;
+    rdfs:label "High Est Seat Ing Height"@en ;
+    bsdd:definition "The value of seating height of high level if the chair height is adjustable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FurnitureTypeChair> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FurnitureTypeChair .
+
+ex:LowestSeatingHeight a bsdd:Property ;
+    rdfs:label "Lowest Seat Ing Height"@en ;
+    bsdd:definition "The value of seating height of low level if the chair height is adjustable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FurnitureTypeChair> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FurnitureTypeChair .
+
+ex:SeatingHeight a bsdd:Property ;
+    rdfs:label "Seat Ing Height"@en ;
+    bsdd:definition "The value of seating height if the chair height is not adjustable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FurnitureTypeChair> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FurnitureTypeChair .
+
+pset:Pset_FurnitureTypeChair a bsdd:PropertySet ;
+    rdfs:label "Pset_FurnitureTypeChair"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FurnitureTypeChair> a bsdd:Class ;
+    rdfs:label "Property Set: Furniture Type Chair"@en ;
+    bsdd:definition "A set of specific properties for furniture type chair."@en .
+

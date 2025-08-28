@@ -1,0 +1,32 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:InstallationPlan a bsdd:Property ;
+    rdfs:label "Installation Plan"@en ;
+    bsdd:definition "Reference to external information source about installation or construction plan of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeTrackPanel> ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeTrackPanel .
+
+ex:IsAccessibleByVehicle a bsdd:Property ;
+    rdfs:label "Is Accessible By Vehicle"@en ;
+    bsdd:definition "Indicates whether the element is accessible by a vehicle or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeTrackPanel> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeTrackPanel .
+
+ex:TrackExpansion a bsdd:Property ;
+    rdfs:label "Track Expansion"@en ;
+    bsdd:definition "In curvature context, bounded value of the expansion distance that can be added to rail gauge."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeTrackPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeTrackPanel .
+
+pset:Pset_ElementAssemblyTypeTrackPanel a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementAssemblyTypeTrackPanel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeTrackPanel> a bsdd:Class ;
+    rdfs:label "Property Set: Element Assembly Type Track Panel"@en ;
+    bsdd:definition "Track panel properties used in railway. The property set can be used by the predefined type TRACK_PANEL of [[IfcElementAssembly]]."@en .
+

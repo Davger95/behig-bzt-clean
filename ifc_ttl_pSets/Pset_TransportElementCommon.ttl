@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CapacityPeople a bsdd:Property ;
+    rdfs:label "Capacity People"@en ;
+    bsdd:definition "[[Capacity]] of the transportation element measured in numbers of person."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportElementCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_TransportElementCommon .
+
+ex:CapacityWeight a bsdd:Property ;
+    rdfs:label "Capacity Weight"@en ;
+    bsdd:definition "[[Capacity]] of the transport element measured by weight."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportElementCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TransportElementCommon .
+
+ex:FireExit a bsdd:Property ;
+    rdfs:label "Fire Exit"@en ;
+    bsdd:definition "Indication whether this object is designed to serve as an exit in the case of fire (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportElementCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_TransportElementCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportElementCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_TransportElementCommon .
+
+pset:Pset_TransportElementCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_TransportElementCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TransportElementCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Transport Element Common"@en ;
+    bsdd:definition "Properties common to the definition of all occurrences of [[IfcTransportElement]] or IfcTransportElementType"@en .
+

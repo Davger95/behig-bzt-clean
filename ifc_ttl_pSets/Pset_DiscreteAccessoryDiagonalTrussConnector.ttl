@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:DiagonalTrussBaseBarDiameter a bsdd:Property ;
+    rdfs:label "Diagonal Truss Base Bar Diameter"@en ;
+    bsdd:definition "The nominal diameter of the base bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+ex:DiagonalTrussCrossBarDiameter a bsdd:Property ;
+    rdfs:label "Diagonal Truss Cross Bar Diameter"@en ;
+    bsdd:definition "The nominal diameter of the diagonal cross-bars."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+ex:DiagonalTrussCrossBarSpacing a bsdd:Property ;
+    rdfs:label "Diagonal Truss Cross Bar Spacing"@en ;
+    bsdd:definition "The spacing between diagonal cross-bar sections."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+ex:DiagonalTrussHeight a bsdd:Property ;
+    rdfs:label "Diagonal Truss Height"@en ;
+    bsdd:definition "The overall height of the truss connector."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+ex:DiagonalTrussLength a bsdd:Property ;
+    rdfs:label "Diagonal Truss Length"@en ;
+    bsdd:definition "The overall length of the truss connector."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+ex:DiagonalTrussSecondaryBarDiameter a bsdd:Property ;
+    rdfs:label "Diagonal Truss Secondary Bar Diameter"@en ;
+    bsdd:definition "The nominal diameter of the secondary bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DiscreteAccessoryDiagonalTrussConnector .
+
+pset:Pset_DiscreteAccessoryDiagonalTrussConnector a bsdd:PropertySet ;
+    rdfs:label "Pset_DiscreteAccessoryDiagonalTrussConnector"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DiscreteAccessoryDiagonalTrussConnector> a bsdd:Class ;
+    rdfs:label "Property Set: Discrete Accessory Diagonal Truss Connector"@en ;
+    bsdd:definition "Shape properties specific to connecting accessories in truss form with diagonal cross-bars."@en .
+

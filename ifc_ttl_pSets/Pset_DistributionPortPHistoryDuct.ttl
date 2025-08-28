@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FlowConditionHistory a bsdd:Property ;
+    rdfs:label "Flow Condition History"@en ;
+    bsdd:definition "Defines the flow condition as a percentage of the cross-sectional area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:MassFlowRateHistory a bsdd:Property ;
+    rdfs:label "Mass Flow Rate History"@en ;
+    bsdd:definition "The mass flow rate of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:PressureHisotry a bsdd:Property ;
+    rdfs:label "Pressure Hisotry"@en ;
+    bsdd:definition "The pressure of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:TemperatureHistory a bsdd:Property ;
+    rdfs:label "Temperature History"@en ;
+    bsdd:definition "[[Temperature]] of the fluid. For air this value represents the dry bulb temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:VelocityHistory a bsdd:Property ;
+    rdfs:label "Velocity History"@en ;
+    bsdd:definition "The velocity of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:VolumetricFlowRateHistory a bsdd:Property ;
+    rdfs:label "Volume Tric Flow Rate History"@en ;
+    bsdd:definition "The volumetric flow rate of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+ex:WetBulbTemperatureHistory a bsdd:Property ;
+    rdfs:label "Wet Bulb Temperature History"@en ;
+    bsdd:definition "Wet bulb temperature of the fluid; only applicable if the fluid is air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryDuct .
+
+pset:Pset_DistributionPortPHistoryDuct a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionPortPHistoryDuct"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryDuct> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Port Phistory Duct"@en ;
+    bsdd:definition "Fluid flow performance history attached to an instance of [[IfcPerformanceHistory]] assigned to [[IfcDistributionPort]]. This replaces the deprecated IfcFluidFlowProperties for performance values."@en .
+

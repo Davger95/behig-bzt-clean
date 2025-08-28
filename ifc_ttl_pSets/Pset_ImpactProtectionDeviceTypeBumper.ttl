@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:EnergyAbsorption a bsdd:Property ;
+    rdfs:label "Energy Absorption"@en ;
+    bsdd:definition "Energy absorption capacity of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ImpactProtectionDeviceTypeBumper> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ImpactProtectionDeviceTypeBumper .
+
+ex:IsAbsorbingEnergy a bsdd:Property ;
+    rdfs:label "Is Absorbing Energy"@en ;
+    bsdd:definition "Indicates whether the bumper absorbs energy or not."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ImpactProtectionDeviceTypeBumper> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ImpactProtectionDeviceTypeBumper .
+
+ex:MaximumLoadRetention a bsdd:Property ;
+    rdfs:label "Maximum Load Retention"@en ;
+    bsdd:definition "Maximum possible impact load retention."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ImpactProtectionDeviceTypeBumper> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ImpactProtectionDeviceTypeBumper .
+
+pset:Pset_ImpactProtectionDeviceTypeBumper a bsdd:PropertySet ;
+    rdfs:label "Pset_ImpactProtectionDeviceTypeBumper"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ImpactProtectionDeviceTypeBumper> a bsdd:Class ;
+    rdfs:label "Property Set: Impact Protection Device Type Bumper"@en ;
+    bsdd:definition "Properties common to all occurrences and types of [[IfcImpactProtectionDevice]] with PredefinedType set to BUMPER."@en .
+

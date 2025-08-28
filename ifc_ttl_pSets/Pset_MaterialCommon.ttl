@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MassDensity a bsdd:Property ;
+    rdfs:label "Mass Density"@en ;
+    bsdd:definition "Material mass density."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialCommon .
+
+ex:MolecularWeight a bsdd:Property ;
+    rdfs:label "Molecular Weight"@en ;
+    bsdd:definition "Molecular weight of material (typically gas)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialCommon .
+
+ex:Porosity a bsdd:Property ;
+    rdfs:label "Porosity"@en ;
+    bsdd:definition "The void fraction of the total volume occupied by material (Vbr - Vnet)/Vbr."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialCommon .
+
+pset:Pset_MaterialCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_MaterialCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Material Common"@en ;
+    bsdd:definition "A set of general material properties."@en .
+

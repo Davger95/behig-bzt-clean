@@ -1,0 +1,42 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Capacity a bsdd:Property ;
+    rdfs:label "Capacity"@en ;
+    bsdd:definition "The capacity of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> ;
+    bsdd:propertySet pset:Pset_CoolingTowerPHistory .
+
+ex:HeatTransferCoefficient a bsdd:Property ;
+    rdfs:label "Heat Transfer Coefficient"@en ;
+    bsdd:definition "[[Heat]] transfer coefficient-area product."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> ;
+    bsdd:propertySet pset:Pset_CoolingTowerPHistory .
+
+ex:Performance a bsdd:Property ;
+    rdfs:label "Performance"@en ;
+    bsdd:definition "[[Water]] temperature change as a function of wet-bulb temperature, water entering temperature, water flow rate, air flow rate, Tdiff = f ( Twet-bulb, Twater,in, mwater, mair)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> ;
+    bsdd:propertySet pset:Pset_CoolingTowerPHistory .
+
+ex:SumpHeaterPower a bsdd:Property ;
+    rdfs:label "Sump Heater Power"@en ;
+    bsdd:definition "Electrical heat power of sump heater."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> ;
+    bsdd:propertySet pset:Pset_CoolingTowerPHistory .
+
+ex:UACurve a bsdd:Property ;
+    rdfs:label "Uacurve"@en ;
+    bsdd:definition "UA value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> ;
+    bsdd:propertySet pset:Pset_CoolingTowerPHistory .
+
+pset:Pset_CoolingTowerPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_CoolingTowerPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Cooling Tower Phistory"@en ;
+    bsdd:definition "Cooling tower performance history attributes."@en .
+

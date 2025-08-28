@@ -1,0 +1,117 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ACResistance a bsdd:Property ;
+    rdfs:label "Acresistance"@en ;
+    bsdd:definition "The resistance under AC."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:CrossSectionalArea a bsdd:Property ;
+    rdfs:label "Cross Sectional Area"@en ;
+    bsdd:definition "Cross section area of the phase(s) lead(s)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:CurrentCarryingCapacity a bsdd:Property ;
+    rdfs:label "Current Carrying Capacity"@en ;
+    bsdd:definition "Maximum value of electric current which can be carried continuously by a conductor, a device or an apparatus, under specified conditions without its steady-state temperature exceeding a specified value. Based on IEC60826-11-13."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:DCResistance a bsdd:Property ;
+    rdfs:label "Dcresistance"@en ;
+    bsdd:definition "The resistance under direct current and 20 degrees centigrade."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:InsulationMethod a bsdd:Property ;
+    rdfs:label "Insulation Method"@en ;
+    bsdd:definition "The method used to insulate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:IsHorizontalBusbar a bsdd:Property ;
+    rdfs:label "Is Horizontal Busbar"@en ;
+    bsdd:definition "Indication of whether the busbar occurrences are routed horizontally (= TRUE) or vertically (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:MassPerLength a bsdd:Property ;
+    rdfs:label "Mass Per Length"@en ;
+    bsdd:definition "[[Mass]] per length, i.e. mass of a beam with a unit length of extrusion. For example measured in kg/m."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:NominalCurrent a bsdd:Property ;
+    rdfs:label "Nominal Current"@en ;
+    bsdd:definition "The nominal current that is designed to be measured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:OperationalTemperatureRange a bsdd:Property ;
+    rdfs:label "Operational Temperature Range"@en ;
+    bsdd:definition "The temperature range in which the device operates normally."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:OverallDiameter a bsdd:Property ;
+    rdfs:label "Overall Diameter"@en ;
+    bsdd:definition "The overall diameter of a object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:RatedVoltage a bsdd:Property ;
+    rdfs:label "Rated Voltage"@en ;
+    bsdd:definition "The range of allowed voltage that a device is certified to handle. The upper bound of this value is the maximum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:TensileStrength a bsdd:Property ;
+    rdfs:label "Tensile Strength"@en ;
+    bsdd:definition "Indicates the ability to withstand breakage apart under applied force."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:ThermalExpansionCoefficient a bsdd:Property ;
+    rdfs:label "Thermal Expansion Coefficient"@en ;
+    bsdd:definition "Quantity characterizing the variation with thermodynamic temperature T of the distance l between two points of a body, under given conditions (IEC 113-04-27). The ratio is defined per Kelvin."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:UltimateTensileStrength a bsdd:Property ;
+    rdfs:label "Ultimate Tensile Strength"@en ;
+    bsdd:definition "Indicates the maximum stress that a material or element can withstand before breaking while being stretched or pulled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+ex:YoungModulus a bsdd:Property ;
+    rdfs:label "Young Modulus"@en ;
+    bsdd:definition "A measure of the Young's modulus of elasticity of the material."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeBusBarSegment .
+
+pset:Pset_CableSegmentTypeBusBarSegment a bsdd:PropertySet ;
+    rdfs:label "Pset_CableSegmentTypeBusBarSegment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeBusBarSegment> a bsdd:Class ;
+    rdfs:label "Property Set: Cable Segment Type Bus Bar Segment"@en ;
+    bsdd:definition "Properties specific to busbar cable segments."@en .
+

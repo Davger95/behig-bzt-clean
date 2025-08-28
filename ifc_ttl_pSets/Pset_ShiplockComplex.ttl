@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:LockChamberLevels a bsdd:Property ;
+    rdfs:label "Lock Chamber Level S"@en ;
+    bsdd:definition "Number of steps (chambers) in a lock line"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShiplockComplex> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ShiplockComplex .
+
+ex:LockGrade a bsdd:Property ;
+    rdfs:label "Lock Grade"@en ;
+    bsdd:definition "Operational grading of the ship lock complex"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShiplockComplex> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ShiplockComplex .
+
+ex:LockLines a bsdd:Property ;
+    rdfs:label "Lock Lines"@en ;
+    bsdd:definition "Number of Parallel lock series"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShiplockComplex> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ShiplockComplex .
+
+ex:LockMode a bsdd:Property ;
+    rdfs:label "Lock Mode"@en ;
+    bsdd:definition "[[Type]] of lock system used."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShiplockComplex> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ShiplockComplex .
+
+pset:Pset_ShiplockComplex a bsdd:PropertySet ;
+    rdfs:label "Pset_ShiplockComplex"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShiplockComplex> a bsdd:Class ;
+    rdfs:label "Property Set: Shiplock Complex"@en ;
+    bsdd:definition "Properties common to the definition of occurrences of [[IfcMarineFacility]] with the predefined type set to SHIPLOCK, where the facility represents a complex of multiple shiplocks."@en .
+

@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NetSurfaceArea a bsdd:Property ;
+    rdfs:label "Net Surface Area"@en ;
+    bsdd:definition "Net surface area of the object, normally generated as perimeter * length + 2 * cross section area taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_BuildingElementProxyQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BuildingElementProxyQuantities .
+
+ex:NetVolume a bsdd:Property ;
+    rdfs:label "Net Volume"@en ;
+    bsdd:definition "Total net volume of the object, taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_BuildingElementProxyQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_BuildingElementProxyQuantities .
+
+pset:Qto_BuildingElementProxyQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_BuildingElementProxyQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_BuildingElementProxyQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Building Element Proxy Quantities"@en ;
+    bsdd:definition "Quantity set for Building Element Proxies."@en .
+

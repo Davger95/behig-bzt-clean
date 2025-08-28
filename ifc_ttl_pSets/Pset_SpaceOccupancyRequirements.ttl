@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AreaPerOccupant a bsdd:Property ;
+    rdfs:label "Area Per Occupant"@en ;
+    bsdd:definition "Design occupancy loading for this type of usage assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:IsOutlookDesirable a bsdd:Property ;
+    rdfs:label "Is Outlook Desirable"@en ;
+    bsdd:definition "An indication of whether the outlook is desirable (set TRUE) or not (set FALSE)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:MinimumHeadroom a bsdd:Property ;
+    rdfs:label "Minimum Headroom"@en ;
+    bsdd:definition "[[Headroom]] required for the activity assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:OccupancyNumber a bsdd:Property ;
+    rdfs:label "Occupancy Number"@en ;
+    bsdd:definition "Number of people required for the activity assigned to this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:OccupancyNumberPeak a bsdd:Property ;
+    rdfs:label "Occupancy Number Peak"@en ;
+    bsdd:definition "Maximal number of people required for the activity assigned to this space in peak time."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:OccupancyTimePerDay a bsdd:Property ;
+    rdfs:label "Occupancy Time Per Day"@en ;
+    bsdd:definition "The amount of time during the day that the activity is required within this space."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+ex:OccupancyType a bsdd:Property ;
+    rdfs:label "Occupancy Type"@en ;
+    bsdd:definition "Occupancy type for this object.; It is defined according to the presiding national building code."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SpaceOccupancyRequirements .
+
+pset:Pset_SpaceOccupancyRequirements a bsdd:PropertySet ;
+    rdfs:label "Pset_SpaceOccupancyRequirements"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceOccupancyRequirements> a bsdd:Class ;
+    rdfs:label "Property Set: Space Occupancy Requirements"@en ;
+    bsdd:definition "Properties concerning work activities occurring or expected to occur within one or a set of similar spatial structure elements."@en .
+

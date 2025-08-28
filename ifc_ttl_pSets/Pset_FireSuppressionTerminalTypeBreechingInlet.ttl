@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BreechingInletType a bsdd:Property ;
+    rdfs:label "Breeching Inlet Type"@en ;
+    bsdd:definition "Defines the type of breeching inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeBreechingInlet .
+
+ex:CouplingType a bsdd:Property ;
+    rdfs:label "Coupling Type"@en ;
+    bsdd:definition "Defines the type coupling on the inlet of the breeching inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeBreechingInlet .
+
+ex:HasCaps a bsdd:Property ;
+    rdfs:label "Has Caps"@en ;
+    bsdd:definition "Does the inlet connection have protective caps."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeBreechingInlet .
+
+ex:InletDiameter a bsdd:Property ;
+    rdfs:label "Inlet Diameter"@en ;
+    bsdd:definition "The inlet diameter of the breeching inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeBreechingInlet .
+
+ex:OutletDiameter a bsdd:Property ;
+    rdfs:label "Outlet Diameter"@en ;
+    bsdd:definition "The outlet diameter of the breeching inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeBreechingInlet .
+
+pset:Pset_FireSuppressionTerminalTypeBreechingInlet a bsdd:PropertySet ;
+    rdfs:label "Pset_FireSuppressionTerminalTypeBreechingInlet"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeBreechingInlet> a bsdd:Class ;
+    rdfs:label "Property Set: Fire Suppression Terminal Type Breeching Inlet"@en ;
+    bsdd:definition "Symmetrical pipe fitting that unites two or more inlets into a single pipe (BS6100 330 114 adapted)."@en .
+

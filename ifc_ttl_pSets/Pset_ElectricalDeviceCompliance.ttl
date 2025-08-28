@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ElectroMagneticStandardsCompliance a bsdd:Property ;
+    rdfs:label "Electro Magnetic Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to electro magnetic related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCompliance> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:ExplosiveAtmosphereStandardsCompliance a bsdd:Property ;
+    rdfs:label "Explosive Atmosphere Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to explosive atmosphere related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCompliance> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:FireProofingStandardsCompliance a bsdd:Property ;
+    rdfs:label "Fire P Roofing Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to fire proofing related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCompliance> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+ex:LightningProtectionStandardsCompliance a bsdd:Property ;
+    rdfs:label "Lightning Protection Standards Compliance"@en ;
+    bsdd:definition "Information about compliance with regard to lightning protection related standards."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCompliance> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCompliance .
+
+pset:Pset_ElectricalDeviceCompliance a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricalDeviceCompliance"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCompliance> a bsdd:Class ;
+    rdfs:label "Property Set: Electrical Device Compliance"@en ;
+    bsdd:definition "Properties related to information about compliance to standards or regulations of electric devices."@en .
+

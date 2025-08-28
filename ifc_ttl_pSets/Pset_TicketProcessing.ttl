@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:TicketProcessingTime a bsdd:Property ;
+    rdfs:label "Ticket Processing Time"@en ;
+    bsdd:definition "Indicates the processing time of a ticket."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketProcessing> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TicketProcessing .
+
+ex:TicketStuckRatio a bsdd:Property ;
+    rdfs:label "Ticket Stuck Ratio"@en ;
+    bsdd:definition "Indicates the ratio of tickets being stuck or jammed in the appliance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketProcessing> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_TicketProcessing .
+
+pset:Pset_TicketProcessing a bsdd:PropertySet ;
+    rdfs:label "Pset_TicketProcessing"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_TicketProcessing> a bsdd:Class ;
+    rdfs:label "Property Set: Ticket Processing"@en ;
+    bsdd:definition "Properties for indicating performance ratings for ticket processing of entry elements (e.g. turnstile, boom barrier)."@en .
+

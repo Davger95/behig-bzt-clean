@@ -1,0 +1,39 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyInstruction a bsdd:Property ;
+    rdfs:label "Assembly Instruction"@en ;
+    bsdd:definition "Instructions to describe how the system / equipment / facility is assembled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeRigidFrame> ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeRigidFrame .
+
+ex:LoadCapacity a bsdd:Property ;
+    rdfs:label "Load Capacity"@en ;
+    bsdd:definition "Indicates the highest permissible load capacity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeRigidFrame> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeRigidFrame .
+
+ex:NumberOfTracksCrossed a bsdd:Property ;
+    rdfs:label "Number of Tracks Crossed"@en ;
+    bsdd:definition "Indicates the number of tracks which OCS supporting system crosses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeRigidFrame> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeRigidFrame .
+
+ex:Span a bsdd:Property ;
+    rdfs:label "Span"@en ;
+    bsdd:definition "Clear span for this object.The shape information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the shape properties, provided in the attached property, the geometric parameters take precedence. For geometry editing applications,this value should be write-only."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeRigidFrame> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementAssemblyTypeRigidFrame .
+
+pset:Pset_ElementAssemblyTypeRigidFrame a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementAssemblyTypeRigidFrame"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementAssemblyTypeRigidFrame> a bsdd:Class ;
+    rdfs:label "Property Set: Element Assembly Type Rigid Frame"@en ;
+    bsdd:definition "Energy Cross Beam properties used in railway. The property set can be used by the predefined type RIGID_FRAME of [[IfcElementAssembly]]."@en .
+

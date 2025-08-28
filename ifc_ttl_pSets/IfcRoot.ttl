@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoot> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:GlobalId a bsdd:Property ;
+    rdfs:label "Global ID"@en ;
+    bsdd:definition "Assignment of a globally unique identifier within the entire software world."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoot> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+ex:Name a bsdd:Property ;
+    rdfs:label "Name"@en ;
+    bsdd:definition "Optional name for use by the participating software systems or users. For some subtypes of [[IfcRoot]] the insertion of the [[Name]] attribute may be required. This would be enforced by a where rule."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoot> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Attributes .
+
+pset:Attributes a bsdd:PropertySet ;
+    rdfs:label "Attributes"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcRoot> a bsdd:Class ;
+    rdfs:label "Root"@en ;
+    bsdd:definition "[[IfcRoot]] is the most abstract and root class for all entity definitions that roots in the kernel or in subsequent layers of the IFC specification. It is therefore the common supertype of all IFC entities, beside those defined in an IFC resource schema. All entities that are subtypes of [[IfcRoot]] can be used independently, whereas resource schema entities, that are not subtypes of [[IfcRoot]], are not supposed to be independent entities."@en .
+

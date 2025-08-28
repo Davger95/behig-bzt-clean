@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Category a bsdd:Property ;
+    rdfs:label "Category"@en ;
+    bsdd:definition "Definition of the category (group or type) of material, in more general terms than given by attribute [[Name]].It is recommended to use common terms for the material category,'concrete', 'steel', 'aluminium', 'block', 'brick', 'stone', 'wood', 'glass', 'gypsum', 'plastic', 'earth'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SignCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SignCommon .
+
+ex:IsExternal a bsdd:Property ;
+    rdfs:label "Is External"@en ;
+    bsdd:definition "Indication whether the element is designed for use in the exterior (TRUE) or not (FALSE). If (TRUE) it is an external element and faces the outside of the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SignCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SignCommon .
+
+ex:TactileMarking a bsdd:Property ;
+    rdfs:label "Tactile Marking"@en ;
+    bsdd:definition "The kind of Tactile Marking of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SignCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SignCommon .
+
+pset:Pset_SignCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_SignCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SignCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Sign Common"@en ;
+    bsdd:definition "Common properties for Signs."@en .
+

@@ -1,0 +1,75 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ActionBarMovementLength a bsdd:Property ;
+    rdfs:label "Action Bar Movement Length"@en ;
+    bsdd:definition "The movement of the bar that pulls the point of a turnout."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:ConversionTime a bsdd:Property ;
+    rdfs:label "Conversion Time"@en ;
+    bsdd:definition "Turnout conversion completion time."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:Current a bsdd:Property ;
+    rdfs:label "Current"@en ;
+    bsdd:definition "The actual current and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:HasLockInside a bsdd:Property ;
+    rdfs:label "Has Lock In Side"@en ;
+    bsdd:definition "Indicates whether the locking is inside (TRUE) or outside (FALSE) of the point machine."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:LockingForce a bsdd:Property ;
+    rdfs:label "Locking Force"@en ;
+    bsdd:definition "Locking force of the point machine motor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:MarkingRodMovementLength a bsdd:Property ;
+    rdfs:label "Marking Rod Movement Length"@en ;
+    bsdd:definition "The length of the movement bar which indicates the turnout position."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:MaximumOperatingTime a bsdd:Property ;
+    rdfs:label "Maximum Operating Time"@en ;
+    bsdd:definition "The maximum duration of the turnout movement before the interlocking turns to out of control status."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:MinimumOperatingSpeed a bsdd:Property ;
+    rdfs:label "Minimum Operating Speed"@en ;
+    bsdd:definition "Minimum operating speed of the point machine."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+ex:TractionForce a bsdd:Property ;
+    rdfs:label "Traction Force"@en ;
+    bsdd:definition "Traction force of the point machine in turnout conversion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PointMachine .
+
+pset:Pset_PointMachine a bsdd:PropertySet ;
+    rdfs:label "Pset_PointMachine"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PointMachine> a bsdd:Class ;
+    rdfs:label "Property Set: Point Machine"@en ;
+    bsdd:definition "Properties of point machine used in railway. The property set can be used by [[IfcActuator]] with predefined type set to ELECTRICACTUATOR, HYDRAULICACTUATOR, HANDOPERATEDACTUATOR, or PNEUMATICACTUATOR, indicated that such actuator is a point machine that can switch and lock the track turnout."@en .
+

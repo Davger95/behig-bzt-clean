@@ -1,0 +1,25 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowRate a bsdd:Property ;
+    rdfs:label "Air Flow Rate"@en ;
+    bsdd:definition "Air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSilencerPHistory> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DuctSilencerPHistory .
+
+ex:AirPressureDropCurve a bsdd:Property ;
+    rdfs:label "Air Pressure Drop Curve"@en ;
+    bsdd:definition "Air pressure drop as a function of air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSilencerPHistory> ;
+    bsdd:propertySet pset:Pset_DuctSilencerPHistory .
+
+pset:Pset_DuctSilencerPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_DuctSilencerPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSilencerPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Duct Silencer Phistory"@en ;
+    bsdd:definition "Duct silencer performance history common attributes."@en .
+

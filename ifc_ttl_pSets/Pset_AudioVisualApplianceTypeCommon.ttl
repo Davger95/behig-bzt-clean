@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AudioVolume a bsdd:Property ;
+    rdfs:label "Audio Volume"@en ;
+    bsdd:definition "Indicates discrete audio volume levels and corresponding sound power offsets, if applicable. Missing values may be interpolated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeCommon .
+
+ex:MediaSource a bsdd:Property ;
+    rdfs:label "Media Source"@en ;
+    bsdd:definition "Indicates media sources and corresponding names of ports ([[IfcDistributionPort]] with [[FlowDirection]]=[[SINK]] and PredefinedType=[[AUDIOVISUAL]]) or aggregated audio/video components ([[IfcAudioVisualAppliance]])."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeCommon .
+
+pset:Pset_AudioVisualApplianceTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_AudioVisualApplianceTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Audio Visual Appliance Type Common"@en ;
+    bsdd:definition "An audio-visual appliance is a device that renders or captures audio and/or video."@en .
+

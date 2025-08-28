@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NominalCurrent a bsdd:Property ;
+    rdfs:label "Nominal Current"@en ;
+    bsdd:definition "The nominal current that is designed to be measured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:NominalPower a bsdd:Property ;
+    rdfs:label "Nominal Power"@en ;
+    bsdd:definition "A conventional value of apparent power determining a value of the rated current that may be carried with rated voltage applied, under specified conditions. ( IEV ref 421-04-04)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:NumberOfPhases a bsdd:Property ;
+    rdfs:label "Number of Phases"@en ;
+    bsdd:definition "Number of phases that the equipment operates on."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:RatedFrequency a bsdd:Property ;
+    rdfs:label "Rated Frequency"@en ;
+    bsdd:definition "Frequency of the AC electric power supply when the device or system reaches its optimum operating condition."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:ReferenceEnvironmentTemperature a bsdd:Property ;
+    rdfs:label "Reference Environment Temperature"@en ;
+    bsdd:definition "Ideal temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:SelectorType a bsdd:Property ;
+    rdfs:label "Selector Type"@en ;
+    bsdd:definition "A list of the available types of selector switch from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:SwitchActivation a bsdd:Property ;
+    rdfs:label "Switch Activation"@en ;
+    bsdd:definition "A list of the available activations for switches from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+ex:SwitchUsage a bsdd:Property ;
+    rdfs:label "Switch Usage"@en ;
+    bsdd:definition "A list of the available usages for switches from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeSelectorSwitch .
+
+pset:Pset_SwitchingDeviceTypeSelectorSwitch a bsdd:PropertySet ;
+    rdfs:label "Pset_SwitchingDeviceTypeSelectorSwitch"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeSelectorSwitch> a bsdd:Class ;
+    rdfs:label "Property Set: Switching Device Type Selector Switch"@en ;
+    bsdd:definition "A selector switch is a switch that adjusts electrical power through a multi-position action."@en .
+

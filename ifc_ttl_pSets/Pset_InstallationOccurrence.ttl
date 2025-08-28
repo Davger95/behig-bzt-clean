@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcceptanceDate a bsdd:Property ;
+    rdfs:label "Acceptance Date"@en ;
+    bsdd:definition "Date on which the element is accepted by the manager or administrator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_InstallationOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_InstallationOccurrence .
+
+ex:InstallationDate a bsdd:Property ;
+    rdfs:label "Installation Date"@en ;
+    bsdd:definition "Date on which the element is installed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_InstallationOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_InstallationOccurrence .
+
+ex:PutIntoOperationDate a bsdd:Property ;
+    rdfs:label "Put Into Operation Date"@en ;
+    bsdd:definition "Date on which the element is put into operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_InstallationOccurrence> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_InstallationOccurrence .
+
+pset:Pset_InstallationOccurrence a bsdd:PropertySet ;
+    rdfs:label "Pset_InstallationOccurrence"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_InstallationOccurrence> a bsdd:Class ;
+    rdfs:label "Property Set: Installation Occurrence"@en ;
+    bsdd:definition "Properties defining installation information for occurrences of element, asset or system."@en .
+

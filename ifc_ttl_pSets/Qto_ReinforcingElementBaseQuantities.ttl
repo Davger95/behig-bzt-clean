@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Count a bsdd:Property ;
+    rdfs:label "Count"@en ;
+    bsdd:definition "Total count of reinforcing items."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ReinforcingElementBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ReinforcingElementBaseQuantities .
+
+ex:Length a bsdd:Property ;
+    rdfs:label "Length"@en ;
+    bsdd:definition "The length of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ReinforcingElementBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ReinforcingElementBaseQuantities .
+
+ex:Weight a bsdd:Property ;
+    rdfs:label "Weight"@en ;
+    bsdd:definition "Total weight of object"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ReinforcingElementBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_ReinforcingElementBaseQuantities .
+
+pset:Qto_ReinforcingElementBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_ReinforcingElementBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_ReinforcingElementBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Reinforcing Element Base Quantities"@en ;
+    bsdd:definition "Base quantities that are common to the definition of all occurrences of reinforcement."@en .
+

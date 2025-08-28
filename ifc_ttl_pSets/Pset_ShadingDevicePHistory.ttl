@@ -1,0 +1,24 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Azimuth a bsdd:Property ;
+    rdfs:label "Azimuth"@en ;
+    bsdd:definition "The azimuth of the outward normal for the outward or upward facing surface."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShadingDevicePHistory> ;
+    bsdd:propertySet pset:Pset_ShadingDevicePHistory .
+
+ex:TiltAngle a bsdd:Property ;
+    rdfs:label "Tilt Angle"@en ;
+    bsdd:definition "The angle of tilt defined in the plane perpendicular to the extrusion axis (X-Axis of the local placement). The angle shall be measured from the orientation of the Z-Axis in the local placement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShadingDevicePHistory> ;
+    bsdd:propertySet pset:Pset_ShadingDevicePHistory .
+
+pset:Pset_ShadingDevicePHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_ShadingDevicePHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ShadingDevicePHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Shading Device Phistory"@en ;
+    bsdd:definition "Shading device performance history attributes."@en .
+

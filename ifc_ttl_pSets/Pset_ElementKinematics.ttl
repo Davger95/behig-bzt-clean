@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CyclicPath a bsdd:Property ;
+    rdfs:label "Cyclic Path"@en ;
+    bsdd:definition "angle table of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:CyclicRange a bsdd:Property ;
+    rdfs:label "Cyclic Range"@en ;
+    bsdd:definition "Identifies the angular range of the kinematic behaviour"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:LinearPath a bsdd:Property ;
+    rdfs:label "Linear Path"@en ;
+    bsdd:definition "distance table of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:LinearRange a bsdd:Property ;
+    rdfs:label "Linear Range"@en ;
+    bsdd:definition "Identifies the linear range of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MaximumAngularVelocity a bsdd:Property ;
+    rdfs:label "Maximum Angular Velocity"@en ;
+    bsdd:definition "Identifies the maximum angular velocity of the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MaximumConstantSpeed a bsdd:Property ;
+    rdfs:label "Maximum Constant Speed"@en ;
+    bsdd:definition "Identifies the maximum constant speed over the kinematic path."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+ex:MinimumTime a bsdd:Property ;
+    rdfs:label "Minimum Time"@en ;
+    bsdd:definition "Identifies the minimum time for the kinematic behaviour."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElementKinematics .
+
+pset:Pset_ElementKinematics a bsdd:PropertySet ;
+    rdfs:label "Pset_ElementKinematics"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElementKinematics> a bsdd:Class ;
+    rdfs:label "Property Set: Element Kinematics"@en ;
+    bsdd:definition "Information confirming that the element has cyclic and/or pathed kinematic behaviour. The resulting envelope may be available as a 'clearance' shape representation."@en .
+

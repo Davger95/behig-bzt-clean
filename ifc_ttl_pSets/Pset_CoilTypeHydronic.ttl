@@ -1,0 +1,103 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BypassFactor a bsdd:Property ;
+    rdfs:label "Bypass Factor"@en ;
+    bsdd:definition "Fraction of air that is bypassed by the coil (0-1)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:CoilConnectionDirection a bsdd:Property ;
+    rdfs:label "Coil Connection Direction"@en ;
+    bsdd:definition "Coil connection direction (facing into the air stream)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:CoilCoolant a bsdd:Property ;
+    rdfs:label "Coil Coolant"@en ;
+    bsdd:definition "The fluid used for heating or cooling used by the hydronic coil."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:CoilFaceArea a bsdd:Property ;
+    rdfs:label "Coil Face Area"@en ;
+    bsdd:definition "Coil face area in the direction against air the flow."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:CoilFluidArrangement a bsdd:Property ;
+    rdfs:label "Coil Fluid Arrangement"@en ;
+    bsdd:definition "Fluid flow arrangement of the coil.Air and water flow enter in different directions.;Air and water flow are perpendicular.;Air and water flow enter in same directions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:FluidPressureRange a bsdd:Property ;
+    rdfs:label "Fluid Pressure Range"@en ;
+    bsdd:definition "Allowable water working pressure range inside the tube."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:HeatExchangeSurfaceArea a bsdd:Property ;
+    rdfs:label "Heat Exchange Surface Area"@en ;
+    bsdd:definition "[[Heat]] exchange surface area associated with U-value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:PrimarySurfaceArea a bsdd:Property ;
+    rdfs:label "Primary Surface Area"@en ;
+    bsdd:definition "Primary heat transfer surface area of the tubes and headers."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:SecondarySurfaceArea a bsdd:Property ;
+    rdfs:label "Secondary Surface Area"@en ;
+    bsdd:definition "Secondary heat transfer surface area created by fins."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:SensibleHeatRatio a bsdd:Property ;
+    rdfs:label "Sensible Heat Ratio"@en ;
+    bsdd:definition "Air-side sensible heat ratio, or fraction of sensible heat transfer to the total heat transfer."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:TotalUACurves a bsdd:Property ;
+    rdfs:label "Total Ua Curves"@en ;
+    bsdd:definition "Total UA curves, UA - air and water velocities, UA = (C1 * [[AirFlowRate]]\\0.8)\\-1 + (C2 * WaterFlowRate\\0.8)\\-1\\-1.as two variables are used, DefiningValues and DefinedValues are null,[[AirFlowRate]],WaterFlowRate,UA. The IfcTable is related to IfcPropertyTableValue using IfcMetric and IfcResourceConstraintRelationship."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:WaterPressureDropCurve a bsdd:Property ;
+    rdfs:label "Water Pressure Drop Curve"@en ;
+    bsdd:definition "[[Water]] pressure drop curve, pressure drop flow rate curve, WaterPressureDrop = f(WaterflowRate)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+ex:WetCoilFraction a bsdd:Property ;
+    rdfs:label "Wet Coil Fraction"@en ;
+    bsdd:definition "Fraction of coil surface area that is wet (0-1)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoilTypeHydronic .
+
+pset:Pset_CoilTypeHydronic a bsdd:PropertySet ;
+    rdfs:label "Pset_CoilTypeHydronic"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoilTypeHydronic> a bsdd:Class ;
+    rdfs:label "Property Set: Coil Type Hydronic"@en ;
+    bsdd:definition "Hydronic coil type attributes."@en .
+

@@ -1,0 +1,38 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ContainerMaterial a bsdd:Property ;
+    rdfs:label "Container Material"@en ;
+    bsdd:definition "Special requirements for material used to contain an artefact."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PackingInstructions> ;
+    bsdd:propertySet pset:Pset_PackingInstructions .
+
+ex:PackingCareType a bsdd:Property ;
+    rdfs:label "Packing Care Type"@en ;
+    bsdd:definition "artefact may be broken during a move through careless handling.;artefact may be damaged during a move through careless handling."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PackingInstructions> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PackingInstructions .
+
+ex:SpecialInstructions a bsdd:Property ;
+    rdfs:label "Special Instructions"@en ;
+    bsdd:definition "Special instructions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PackingInstructions> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_PackingInstructions .
+
+ex:WrappingMaterial a bsdd:Property ;
+    rdfs:label "Wrapping Material"@en ;
+    bsdd:definition "Special requirements for material used to wrap an artefact."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PackingInstructions> ;
+    bsdd:propertySet pset:Pset_PackingInstructions .
+
+pset:Pset_PackingInstructions a bsdd:PropertySet ;
+    rdfs:label "Pset_PackingInstructions"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PackingInstructions> a bsdd:Class ;
+    rdfs:label "Property Set: Packing Instructions"@en ;
+    bsdd:definition "Packing instructions are specific instructions relating to the packing that is required for an artifact in the event of a move (or transport)."@en .
+

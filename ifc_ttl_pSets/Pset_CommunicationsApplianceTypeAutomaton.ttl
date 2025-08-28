@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:InputSignalType a bsdd:Property ;
+    rdfs:label "Input Signal Type"@en ;
+    bsdd:definition "The type of the input signal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAutomaton> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAutomaton .
+
+ex:OutputSignalType a bsdd:Property ;
+    rdfs:label "Output Signal Type"@en ;
+    bsdd:definition "The type of the output signal."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAutomaton> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeAutomaton .
+
+pset:Pset_CommunicationsApplianceTypeAutomaton a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeAutomaton"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeAutomaton> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Automaton"@en ;
+    bsdd:definition "Properties common to automaton appliances. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with predefined type of AUTOMATON."@en .
+

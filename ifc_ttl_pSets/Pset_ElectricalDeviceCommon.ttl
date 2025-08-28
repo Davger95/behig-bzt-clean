@@ -1,0 +1,117 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ConductorFunction a bsdd:Property ;
+    rdfs:label "Conductor Function"@en ;
+    bsdd:definition "Indicates function of the conductors to which the load is connected. Where L1, L2 and L3 represent the phase lines according to IEC 60446 notation (sometimes phase lines may be referenced by color Red, Blue, Yellow or by number 1, 2, 3 etc). Protective Earth is sometimes also known as CPC or common protective conductor. Note that for an electrical device, a set of line conductor functions may be applied."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:EarthingStyle a bsdd:Property ;
+    rdfs:label "Earthing Style"@en ;
+    bsdd:definition "Indicates the earthing style of the electric device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:HasProtectiveEarth a bsdd:Property ;
+    rdfs:label "Has Protective Earth"@en ;
+    bsdd:definition "Indicates whether the object has a protective earth connection (=TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:HeatDissipation a bsdd:Property ;
+    rdfs:label "Heat Dissipation"@en ;
+    bsdd:definition "Indicates the heat dissipation of the electric device measured in power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:IK_Code a bsdd:Property ;
+    rdfs:label "Ik Code"@en ;
+    bsdd:definition "IK Code according to IEC 62262 (2002) is a numeric classification for the degree of protection provided by enclosures for electrical equipment against external mechanical impacts."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:IP_Code a bsdd:Property ;
+    rdfs:label "IP Code"@en ;
+    bsdd:definition "IP Code, the International Protection Marking, IEC 60529), classifies and rates the degree of protection provided against intrusion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:InsulationStandardClass a bsdd:Property ;
+    rdfs:label "Insulation Standard Class"@en ;
+    bsdd:definition "Insulation standard classes provides basic protection information against electric shock. Defines levels of insulation required in terms of constructional requirements (creepage and clearance distances) and electrical requirements (compliance with electric strength tests). Basic insulation is considered to be shorted under single fault conditions. The actual values required depend on the working voltage to which the insulation is subjected, as well as other factors. Also indicates whether the electrical device has a protective earth connection."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NominalFrequencyRange a bsdd:Property ;
+    rdfs:label "Nominal Frequency Range"@en ;
+    bsdd:definition "The upper and lower limits of frequency for which the operation of the device is certified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NominalPowerConsumption a bsdd:Property ;
+    rdfs:label "Nominal Power Consumption"@en ;
+    bsdd:definition "Nominal total power consumption."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NumberOfPoles a bsdd:Property ;
+    rdfs:label "Number of Poles"@en ;
+    bsdd:definition "Number of poles that the object would affect."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:NumberOfPowerSupplyPorts a bsdd:Property ;
+    rdfs:label "Number of Power Supply Ports"@en ;
+    bsdd:definition "Indicates the number of power supply ports of the electric device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:Power a bsdd:Property ;
+    rdfs:label "Power"@en ;
+    bsdd:definition "The actual power and operable range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:PowerFactor a bsdd:Property ;
+    rdfs:label "Power Factor"@en ;
+    bsdd:definition "[[Power]] factor; usually as ratio."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:RatedCurrent a bsdd:Property ;
+    rdfs:label "Rated Current"@en ;
+    bsdd:definition "The current that a device is designed to handle."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+ex:RatedVoltage a bsdd:Property ;
+    rdfs:label "Rated Voltage"@en ;
+    bsdd:definition "The range of allowed voltage that a device is certified to handle. The upper bound of this value is the maximum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalDeviceCommon .
+
+pset:Pset_ElectricalDeviceCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricalDeviceCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalDeviceCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Electrical Device Common"@en ;
+    bsdd:definition "A collection of properties that are commonly used by electrical device types."@en .
+

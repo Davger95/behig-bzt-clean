@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MarketCategory a bsdd:Property ;
+    rdfs:label "Market Category"@en ;
+    bsdd:definition "[[Category]] of use e.g. residential, commercial, recreation etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUseAdjacent> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUseAdjacent .
+
+ex:MarketSubCategory a bsdd:Property ;
+    rdfs:label "Market Sub Category"@en ;
+    bsdd:definition "Subset of category of use e.g. multi-family, 2 bedroom, low rise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUseAdjacent> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUseAdjacent .
+
+ex:NarrativeText a bsdd:Property ;
+    rdfs:label "Narrative Text"@en ;
+    bsdd:definition "Added information relating to the adjacent building use that is not appropriate to the general descriptive text associated with an entity through the inherited [[IfcRoot]].[[Description]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUseAdjacent> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUseAdjacent .
+
+ex:PlanningControlStatus a bsdd:Property ;
+    rdfs:label "Planning Control Status"@en ;
+    bsdd:definition "Label of zoning category or class, or planning control category for the site or facility."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUseAdjacent> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingUseAdjacent .
+
+pset:Pset_BuildingUseAdjacent a bsdd:PropertySet ;
+    rdfs:label "Pset_BuildingUseAdjacent"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingUseAdjacent> a bsdd:Class ;
+    rdfs:label "Property Set: Building Use Adjacent"@en ;
+    bsdd:definition "Provides information on adjacent buildings and their uses to enable their impact on the building of interest to be determined. Note that for each instance of the property set used, where there is an existence of risk, there will be an instance of the property set [[Pset_Risk]] (q.v)."@en .
+

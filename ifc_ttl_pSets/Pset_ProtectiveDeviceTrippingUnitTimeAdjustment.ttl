@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AdjustmentDesignation a bsdd:Property ;
+    rdfs:label "Adjustment Designation"@en ;
+    bsdd:definition "The desgnation on the device for the adjustment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:AdjustmentValueType a bsdd:Property ;
+    rdfs:label "Adjustment Value Type"@en ;
+    bsdd:definition "The type of adjustment value that is applied through the property set. This determines the properties that should be asserted (see below)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:CurrentForTimeDelay a bsdd:Property ;
+    rdfs:label "Current for Time Delay"@en ;
+    bsdd:definition "The tripping current in x In at which the time delay is specified. A value for this property should only be asserted for time delay of L-function, and for I2t of the S and G function."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:I2TApplicability a bsdd:Property ;
+    rdfs:label "I2Tapplicability"@en ;
+    bsdd:definition "The applicability of the time adjustment related to the tripping function."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:TimeAdjustmentRange a bsdd:Property ;
+    rdfs:label "Time Adjustment Range"@en ;
+    bsdd:definition "Upper and lower time adjustment limits for an [[AdjustmentValueType]] = [[RANGE]]. Note that this property should not have a value for an [[AdjustmentValueType]] = [[LIST]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:TimeAdjustmentRangeStepValue a bsdd:Property ;
+    rdfs:label "Time Adjustment Range Step Value"@en ;
+    bsdd:definition "Step value of time adjustment for an [[AdjustmentValueType]] = [[RANGE]]. Note that this property should not have a value for an [[AdjustmentValueType]] = [[LIST]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+ex:TimeAdjustmentValues a bsdd:Property ;
+    rdfs:label "Time Adjustment Value S"@en ;
+    bsdd:definition "A list of time adjustment values that may be applied to a tripping unit for an [[AdjustmentValueType]] = [[LIST]]. A minimum of 1 and a maximum of 16 adjustment values may be specified. Note that this property should not have a value for an [[AdjustmentValueType]] = [[RANGE]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment .
+
+pset:Pset_ProtectiveDeviceTrippingUnitTimeAdjustment a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceTrippingUnitTimeAdjustment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingUnitTimeAdjustment> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Tripping Unit Time Adjustment"@en ;
+    bsdd:definition "A set of time adjustment values that may be applied to an electronic or thermal tripping unit type."@en .
+

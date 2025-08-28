@@ -1,0 +1,82 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BackInletPatternType a bsdd:Property ;
+    rdfs:label "Back Inlet Pattern Type"@en ;
+    bsdd:definition "Identifies the pattern of inlet connections to a gully trap.A gulley trap may have 0,1,2,3 or 4 inlet connections and the pattern of their arrangement may vary. The enumeration makes the convention that an outlet is either vertical or is placed at the bottom (south side) of the gully trap (when viewed in plan). Position 1 is to the left (west), position 2 is to the top (north), position 3 is to the right (east) and position 4 is to the bottom (south).2; ! ; 1- -3; ! ; 4"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:CoverLength a bsdd:Property ;
+    rdfs:label "Cover Length"@en ;
+    bsdd:definition "The length measured along the x-axis in the local coordinate system or the radius (in the case of a circular shape in plan) of the cover of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:CoverWidth a bsdd:Property ;
+    rdfs:label "Cover Width"@en ;
+    bsdd:definition "The length measured along the y-axis in the local coordinate system of the cover of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:GullyType a bsdd:Property ;
+    rdfs:label "Gully Type"@en ;
+    bsdd:definition "Identifies the predefined types of gully from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:InletConnectionSize a bsdd:Property ;
+    rdfs:label "Inlet Connection Size"@en ;
+    bsdd:definition "[[Size]] of the inlet connection.; Note that all inlet connections are assumed to be the same size."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:NominalSumpDepth a bsdd:Property ;
+    rdfs:label "Nominal Sump Depth"@en ;
+    bsdd:definition "Nominal or quoted length measured along the z-axis in the local coordinate system of the sump."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:NominalSumpLength a bsdd:Property ;
+    rdfs:label "Nominal Sump Length"@en ;
+    bsdd:definition "Nominal or quoted length measured along the x-axis in the local coordinate system or the radius (in the case of a circular shape in plan) of the sump."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:NominalSumpWidth a bsdd:Property ;
+    rdfs:label "Nominal Sump Width"@en ;
+    bsdd:definition "Nominal or quoted length measured along the y-axis in the local coordinate system of the sump."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:OutletConnectionSize a bsdd:Property ;
+    rdfs:label "Outlet Connection Size"@en ;
+    bsdd:definition "[[Size]] of the outlet connection from the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+ex:TrapType a bsdd:Property ;
+    rdfs:label "Trap Type"@en ;
+    bsdd:definition "Identifies the predefined types of trap from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_WasteTerminalTypeGullySump .
+
+pset:Pset_WasteTerminalTypeGullySump a bsdd:PropertySet ;
+    rdfs:label "Pset_WasteTerminalTypeGullySump"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WasteTerminalTypeGullySump> a bsdd:Class ;
+    rdfs:label "Property Set: Waste Terminal Type Gully Sump"@en ;
+    bsdd:definition "Pipe fitting or assembly of fittings to receive surface water or waste water, fitted with a grating or sealed cover."@en .
+

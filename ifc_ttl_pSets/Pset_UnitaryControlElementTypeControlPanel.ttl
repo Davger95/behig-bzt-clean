@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:NominalCurrent a bsdd:Property ;
+    rdfs:label "Nominal Current"@en ;
+    bsdd:definition "The nominal current that is designed to be measured."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementTypeControlPanel .
+
+ex:NominalPower a bsdd:Property ;
+    rdfs:label "Nominal Power"@en ;
+    bsdd:definition "A conventional value of apparent power determining a value of the rated current that may be carried with rated voltage applied, under specified conditions. ( IEV ref 421-04-04)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementTypeControlPanel .
+
+ex:RatedVoltage a bsdd:Property ;
+    rdfs:label "Rated Voltage"@en ;
+    bsdd:definition "The range of allowed voltage that a device is certified to handle. The upper bound of this value is the maximum."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementTypeControlPanel .
+
+ex:ReferenceAirRelativeHumidity a bsdd:Property ;
+    rdfs:label "Reference Air Relative Humidity"@en ;
+    bsdd:definition "Measurement of the ratio of water vapor in the air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementTypeControlPanel .
+
+ex:ReferenceEnvironmentTemperature a bsdd:Property ;
+    rdfs:label "Reference Environment Temperature"@en ;
+    bsdd:definition "Ideal temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_UnitaryControlElementTypeControlPanel .
+
+pset:Pset_UnitaryControlElementTypeControlPanel a bsdd:PropertySet ;
+    rdfs:label "Pset_UnitaryControlElementTypeControlPanel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryControlElementTypeControlPanel> a bsdd:Class ;
+    rdfs:label "Property Set: Unitary Control Element Type Control Panel"@en ;
+    bsdd:definition "Properties that are applicable to [[IfcUnitaryControlElement]] with the predefined type set to CONTROLPANEL."@en .
+

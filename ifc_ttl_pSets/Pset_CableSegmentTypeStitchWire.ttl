@@ -1,0 +1,46 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssemblyInstruction a bsdd:Property ;
+    rdfs:label "Assembly Instruction"@en ;
+    bsdd:definition "Instructions to describe how the system / equipment / facility is assembled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeStitchWire .
+
+ex:MechanicalTension a bsdd:Property ;
+    rdfs:label "Mechanical Tension"@en ;
+    bsdd:definition "Nominal value of mechanical force applied to a flow segment."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeStitchWire .
+
+ex:NominalLength a bsdd:Property ;
+    rdfs:label "Nominal Length"@en ;
+    bsdd:definition "The nominal overall length of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In case of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeStitchWire .
+
+ex:TensileStrength a bsdd:Property ;
+    rdfs:label "Tensile Strength"@en ;
+    bsdd:definition "Indicates the ability to withstand breakage apart under applied force."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeStitchWire .
+
+ex:UltimateTensileStrength a bsdd:Property ;
+    rdfs:label "Ultimate Tensile Strength"@en ;
+    bsdd:definition "Indicates the maximum stress that a material or element can withstand before breaking while being stretched or pulled."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeStitchWire .
+
+pset:Pset_CableSegmentTypeStitchWire a bsdd:PropertySet ;
+    rdfs:label "Pset_CableSegmentTypeStitchWire"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeStitchWire> a bsdd:Class ;
+    rdfs:label "Property Set: Cable Segment Type Stitch Wire"@en ;
+    bsdd:definition "Properties of stitch wires. This property set is applicable to a type or occurrence of [[IfcCableSegment]] with predefined type STICHWIRE."@en .
+

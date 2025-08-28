@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirPressurization a bsdd:Property ;
+    rdfs:label "Air Pressurization"@en ;
+    bsdd:definition "Indication whether the space is required to have pressurized air (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+ex:FireExit a bsdd:Property ;
+    rdfs:label "Fire Exit"@en ;
+    bsdd:definition "Indication whether this object is designed to serve as an exit in the case of fire (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+ex:FireRiskFactor a bsdd:Property ;
+    rdfs:label "Fire Risk Factor"@en ;
+    bsdd:definition "Fire Risk factor assigned to the space according to local building regulations. It defines the fire risk of the space at several levels of fire hazard."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+ex:FlammableStorage a bsdd:Property ;
+    rdfs:label "Flammable Storage"@en ;
+    bsdd:definition "Indication whether the space is intended to serve as a storage of flammable material (which is regarded as such by the presiding building code. (TRUE) indicates yes, (FALSE) otherwise."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+ex:SprinklerProtection a bsdd:Property ;
+    rdfs:label "Sprinkler Protection"@en ;
+    bsdd:definition "Indication whether this object is sprinkler protected (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+ex:SprinklerProtectionAutomatic a bsdd:Property ;
+    rdfs:label "Sprinkler Protection Automatic"@en ;
+    bsdd:definition "Indication whether this object has an automatic sprinkler protection (TRUE) or not (FALSE).; It should only be given, if the property '[[SprinklerProtection]]' is set to TRUE."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SpaceFireSafetyRequirements .
+
+pset:Pset_SpaceFireSafetyRequirements a bsdd:PropertySet ;
+    rdfs:label "Pset_SpaceFireSafetyRequirements"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SpaceFireSafetyRequirements> a bsdd:Class ;
+    rdfs:label "Property Set: Space Fire Safety Requirements"@en ;
+    bsdd:definition "Properties related to fire protection of spaces that apply to the occurrences of [[IfcSpace]] or [[IfcZone]]."@en .
+

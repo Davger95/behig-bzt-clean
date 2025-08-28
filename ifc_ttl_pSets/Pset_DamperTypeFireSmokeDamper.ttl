@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ActuationType a bsdd:Property ;
+    rdfs:label "Actuation Type"@en ;
+    bsdd:definition "Enumeration that identifies the different types of dampers."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeFireSmokeDamper .
+
+ex:ClosureRatingEnum a bsdd:Property ;
+    rdfs:label "Closure Rating Enum"@en ;
+    bsdd:definition "Enumeration that identifies the closure rating for the damper."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeFireSmokeDamper .
+
+ex:DamperControlType a bsdd:Property ;
+    rdfs:label "Damper Control Type"@en ;
+    bsdd:definition "The type of control used to operate the damper (e.g., Open/Closed Indicator, Resettable [[Temperature]] Sensor, [[Temperature]] Override, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeFireSmokeDamper .
+
+ex:FireResistanceRating a bsdd:Property ;
+    rdfs:label "Fire Resistance Rating"@en ;
+    bsdd:definition "Measure of the fire resistance rating in hours (e.g., 1.5 hours, 2 hours, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeFireSmokeDamper .
+
+ex:FusibleLinkTemperature a bsdd:Property ;
+    rdfs:label "Fusible Link Temperature"@en ;
+    bsdd:definition "The temperature that the fusible link melts."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeFireSmokeDamper .
+
+pset:Pset_DamperTypeFireSmokeDamper a bsdd:PropertySet ;
+    rdfs:label "Pset_DamperTypeFireSmokeDamper"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeFireSmokeDamper> a bsdd:Class ;
+    rdfs:label "Property Set: Damper Type Fire Smoke Damper"@en ;
+    bsdd:definition "Combination Fire and Smoke damper type attributes.; New Pset in IFC2x2 Pset Addendum."@en .
+

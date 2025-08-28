@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ClearDepth a bsdd:Property ;
+    rdfs:label "Clear Depth"@en ;
+    bsdd:definition "The clear depth."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeCulvert> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeCulvert .
+
+ex:InternalWidth a bsdd:Property ;
+    rdfs:label "Internal Width"@en ;
+    bsdd:definition "The internal width of the culvert."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeCulvert> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_PipeSegmentTypeCulvert .
+
+pset:Pset_PipeSegmentTypeCulvert a bsdd:PropertySet ;
+    rdfs:label "Pset_PipeSegmentTypeCulvert"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PipeSegmentTypeCulvert> a bsdd:Class ;
+    rdfs:label "Property Set: Pipe Segment Type Culvert"@en ;
+    bsdd:definition "Covered channel or large pipe that forms a watercourse below ground level, usually under a road or railway (BS6100)."@en .
+

@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:TunerChannel a bsdd:Property ;
+    rdfs:label "Tuner Channel"@en ;
+    bsdd:definition "Indicates the tuner channels, if applicable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeTuner> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeTuner .
+
+ex:TunerFrequency a bsdd:Property ;
+    rdfs:label "Tuner Frequency"@en ;
+    bsdd:definition "Indicates the tuner frequencies, if applicable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeTuner> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeTuner .
+
+ex:TunerMode a bsdd:Property ;
+    rdfs:label "Tuner Mode"@en ;
+    bsdd:definition "Indicates the tuner modes (or bands). For example, 'AnalogCable', 'DigitalAir', 'AM', 'FM'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeTuner> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeTuner .
+
+ex:TunerType a bsdd:Property ;
+    rdfs:label "Tuner Type"@en ;
+    bsdd:definition "Indicates the tuner type."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeTuner> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeTuner .
+
+pset:Pset_AudioVisualApplianceTypeTuner a bsdd:PropertySet ;
+    rdfs:label "Pset_AudioVisualApplianceTypeTuner"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeTuner> a bsdd:Class ;
+    rdfs:label "Property Set: Audio Visual Appliance Type Tuner"@en ;
+    bsdd:definition "An audio-visual tuner is a device that demodulates a signal into a stream of audio and/or video."@en .
+

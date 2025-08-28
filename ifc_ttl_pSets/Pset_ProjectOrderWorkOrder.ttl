@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ContractualType a bsdd:Property ;
+    rdfs:label "Contractual Type"@en ;
+    bsdd:definition "The contractual type of the work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderWorkOrder .
+
+ex:IfNotAccomplished a bsdd:Property ;
+    rdfs:label "If Not Accomplished"@en ;
+    bsdd:definition "Comments if the job is not accomplished."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderWorkOrder .
+
+ex:ProductDescription a bsdd:Property ;
+    rdfs:label "Product Description"@en ;
+    bsdd:definition "A textual description of the products that require the work."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderWorkOrder .
+
+ex:WorkTypeRequested a bsdd:Property ;
+    rdfs:label "Work Type Requested"@en ;
+    bsdd:definition "Work type requested in circumstances where there are categorizations of types of work task. It could be used to identify a remedial task, minor work task, electrical task etc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderWorkOrder> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProjectOrderWorkOrder .
+
+pset:Pset_ProjectOrderWorkOrder a bsdd:PropertySet ;
+    rdfs:label "Pset_ProjectOrderWorkOrder"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProjectOrderWorkOrder> a bsdd:Class ;
+    rdfs:label "Property Set: Project Order Work Order"@en ;
+    bsdd:definition "Defines the requirements for purchase orders in a project."@en .
+

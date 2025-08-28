@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AssetAccountingType a bsdd:Property ;
+    rdfs:label "Asset Accounting Type"@en ;
+    bsdd:definition "Identifies the predefined types of risk from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Asset .
+
+ex:AssetInsuranceType a bsdd:Property ;
+    rdfs:label "Asset Insurance Type"@en ;
+    bsdd:definition "Identifies the predefined types of insurance rating from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Asset .
+
+ex:AssetStatus a bsdd:Property ;
+    rdfs:label "Asset Status"@en ;
+    bsdd:definition "[[Current]] status or stage in life cycle."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Asset .
+
+ex:AssetTaxType a bsdd:Property ;
+    rdfs:label "Asset Tax Type"@en ;
+    bsdd:definition "Identifies the predefined types of taxation group from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Asset .
+
+ex:AssetUse a bsdd:Property ;
+    rdfs:label "Asset Use"@en ;
+    bsdd:definition "General use category of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_Asset .
+
+pset:Pset_Asset a bsdd:PropertySet ;
+    rdfs:label "Pset_Asset"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_Asset> a bsdd:Class ;
+    rdfs:label "Property Set: Asset"@en ;
+    bsdd:definition "An asset is a uniquely identifiable element which has a financial value and against which maintenance actions are recorded."@en .
+

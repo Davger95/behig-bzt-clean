@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CurrentCarryingCapacity a bsdd:Property ;
+    rdfs:label "Current Carrying Capacity"@en ;
+    bsdd:definition "Maximum value of electric current which can be carried continuously by a conductor, a device or an apparatus, under specified conditions without its steady-state temperature exceeding a specified value. Based on IEC60826-11-13."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalFeederLine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalFeederLine .
+
+ex:DesignAmbientTemperature a bsdd:Property ;
+    rdfs:label "Design Ambient Temperature"@en ;
+    bsdd:definition "The highest and lowest local ambient temperature likely to be encountered."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalFeederLine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalFeederLine .
+
+ex:ElectricalClearanceDistance a bsdd:Property ;
+    rdfs:label "Electrical Clearance Distance"@en ;
+    bsdd:definition "The distance between two conductive parts along a string stretched the shortest way between these conductive parts. (IEV ref 441-17-31)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalFeederLine> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricalFeederLine .
+
+ex:ElectricalFeederType a bsdd:Property ;
+    rdfs:label "Electrical Feed Er Type"@en ;
+    bsdd:definition "[[Type]] of electrical feeder."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalFeederLine> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ElectricalFeederLine .
+
+pset:Pset_ElectricalFeederLine a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricalFeederLine"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricalFeederLine> a bsdd:Class ;
+    rdfs:label "Property Set: Electrical Feeder Line"@en ;
+    bsdd:definition "Properties of conductors used as feeder line. This property set is applicable to a type or occurrence of [[IfcCableSegment]] with predefined type CONDUCTORSEGMENT."@en .
+

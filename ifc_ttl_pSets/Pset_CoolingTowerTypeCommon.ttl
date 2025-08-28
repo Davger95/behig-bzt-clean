@@ -1,0 +1,110 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AmbientDesignDryBulbTemperature a bsdd:Property ;
+    rdfs:label "Ambient Design Dry Bulb Temperature"@en ;
+    bsdd:definition "Ambient design dry bulb temperature used for selecting the cooling tower."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:AmbientDesignWetBulbTemperature a bsdd:Property ;
+    rdfs:label "Ambient Design Wet Bulb Temperature"@en ;
+    bsdd:definition "Ambient design wet bulb temperature used for selecting the cooling tower."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:BasinReserveVolume a bsdd:Property ;
+    rdfs:label "Basin Reserve Volume"@en ;
+    bsdd:definition "[[Volume]] between operating and overflow levels in cooling tower basin."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:CapacityControl a bsdd:Property ;
+    rdfs:label "Capacity Control"@en ;
+    bsdd:definition "Fan is cycled on and off to control duty.;Fan is switched between low and high speed to control duty.;Fan speed is varied to control duty.;Dampers modulate the air flow to control duty.;Bypass valve modulates the water flow to control duty.;Turn on/off multiple series pump to control duty.;Switch between high/low pump speed to control duty.;vary pump speed to control duty."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:CircuitType a bsdd:Property ;
+    rdfs:label "Circuit Type"@en ;
+    bsdd:definition "Exposes water directly to the cooling atmosphere.;The fluid is separated from the atmosphere by a heat exchanger.;The air stream or the heat exchange surface is evaporatively cooled.;No evaporation into the air stream.;A combination of a dry tower and a wet tower."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:ControlStrategy a bsdd:Property ;
+    rdfs:label "Control St Rate Gy"@en ;
+    bsdd:definition "The capacity is controlled to maintain a fixed exiting water temperature.;The set-point is reset based on the wet-bulb temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:FlowArrangement a bsdd:Property ;
+    rdfs:label "Flow Arrangement"@en ;
+    bsdd:definition "Air and water flow enter in different directions.;Air and water flow are perpendicular.;Air and water flow enter in same directions.;Multipass flow heat exchanger arrangement. ;Other type of heat exchanger flow arrangement not defined above."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:LiftElevationDifference a bsdd:Property ;
+    rdfs:label "Lift Elevation Difference"@en ;
+    bsdd:definition "[[Elevation]] difference between cooling tower sump and the top of the tower."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:NominalCapacity a bsdd:Property ;
+    rdfs:label "Nominal Capacity"@en ;
+    bsdd:definition "The total nominal or volumetric capacity of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:NumberOfCells a bsdd:Property ;
+    rdfs:label "Number of Cells"@en ;
+    bsdd:definition "Number of cells in one cooling tower unit."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:OperationTemperatureRange a bsdd:Property ;
+    rdfs:label "Operation Temperature Range"@en ;
+    bsdd:definition "Allowable operation ambient air temperature range."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:SprayType a bsdd:Property ;
+    rdfs:label "Spray Type"@en ;
+    bsdd:definition "[[Water]] is sprayed into airflow.;water cascades over successive rows of splash bars.;water flows in a thin layer over closely spaced sheets."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+ex:WaterRequirement a bsdd:Property ;
+    rdfs:label "Water Requirement"@en ;
+    bsdd:definition "Make-up water requirement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CoolingTowerTypeCommon .
+
+pset:Pset_CoolingTowerTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_CoolingTowerTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CoolingTowerTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Cooling Tower Type Common"@en ;
+    bsdd:definition "Cooling tower type common attributes.; [[WaterRequirement]] attribute unit type modified in IFC2x2 Pset Addendum."@en .
+

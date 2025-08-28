@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MaxAmbientTemp a bsdd:Property ;
+    rdfs:label "Max Ambient Temp"@en ;
+    bsdd:definition "Maximum ambient temperature of the site used as a basis of design"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SiteWeather> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SiteWeather .
+
+ex:MinAmbientTemp a bsdd:Property ;
+    rdfs:label "Min Ambient Temp"@en ;
+    bsdd:definition "Minimum ambient temperature of the site used as a basis of design"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SiteWeather> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SiteWeather .
+
+pset:Pset_SiteWeather a bsdd:PropertySet ;
+    rdfs:label "Pset_SiteWeather"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SiteWeather> a bsdd:Class ;
+    rdfs:label "Property Set: Site Weather"@en ;
+    bsdd:definition "Properties for site weather"@en .
+

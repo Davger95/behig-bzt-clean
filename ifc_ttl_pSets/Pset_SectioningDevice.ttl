@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:SectioningDeviceType a bsdd:Property ;
+    rdfs:label "Sectioning Device Type"@en ;
+    bsdd:definition "Indicates the sectioning device type."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectioningDevice> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SectioningDevice .
+
+pset:Pset_SectioningDevice a bsdd:PropertySet ;
+    rdfs:label "Pset_SectioningDevice"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectioningDevice> a bsdd:Class ;
+    rdfs:label "Property Set: Sectioning Device"@en ;
+    bsdd:definition "Properties of sectioning device used in railway. The property set can be used by the predefined type INSULATOR of [[IfcDiscreteAccessory]]."@en .
+

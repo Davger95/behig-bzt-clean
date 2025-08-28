@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CurveShape a bsdd:Property ;
+    rdfs:label "Curve Shape"@en ;
+    bsdd:definition "Shape according to CurveShapeEnum"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RadiiKerbStone> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_RadiiKerbStone .
+
+ex:Radius a bsdd:Property ;
+    rdfs:label "Radius"@en ;
+    bsdd:definition "The radius of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RadiiKerbStone> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RadiiKerbStone .
+
+pset:Pset_RadiiKerbStone a bsdd:PropertySet ;
+    rdfs:label "Pset_RadiiKerbStone"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RadiiKerbStone> a bsdd:Class ;
+    rdfs:label "Property Set: Radii Kerb Stone"@en ;
+    bsdd:definition "Properties describing the keb stone radii."@en .
+

@@ -1,0 +1,48 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Flowrate a bsdd:Property ;
+    rdfs:label "Flow Rate"@en ;
+    bsdd:definition "The flowrate of the fluid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+ex:MechanicalEfficiency a bsdd:Property ;
+    rdfs:label "Mechanical Efficiency"@en ;
+    bsdd:definition "The objects operational mechanical efficiency."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+ex:OverallEfficiency a bsdd:Property ;
+    rdfs:label "Overall Efficiency"@en ;
+    bsdd:definition "Total efficiency of object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+ex:PowerHistory a bsdd:Property ;
+    rdfs:label "Power History"@en ;
+    bsdd:definition "The actual power consumption of the pump."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+ex:PressureRise a bsdd:Property ;
+    rdfs:label "Pressure Rise"@en ;
+    bsdd:definition "The developed pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+ex:RotationSpeed a bsdd:Property ;
+    rdfs:label "Rotation Speed"@en ;
+    bsdd:definition "Pump rotational speed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> ;
+    bsdd:propertySet pset:Pset_PumpPHistory .
+
+pset:Pset_PumpPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_PumpPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_PumpPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Pump Phistory"@en ;
+    bsdd:definition "Pump performance history attributes."@en .
+

@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirHandlerConstruction a bsdd:Property ;
+    rdfs:label "Air Handler Construction"@en ;
+    bsdd:definition "Enumeration defining how the air handler might be fabricated."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryEquipmentTypeAirHandler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_UnitaryEquipmentTypeAirHandler .
+
+ex:AirHandlerFanCoilArrangement a bsdd:Property ;
+    rdfs:label "Air Handler Fan Coil Arrangement"@en ;
+    bsdd:definition "Enumeration defining the arrangement of the supply air fan and the cooling coil."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryEquipmentTypeAirHandler> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_UnitaryEquipmentTypeAirHandler .
+
+ex:DualDeck a bsdd:Property ;
+    rdfs:label "Dual Deck"@en ;
+    bsdd:definition "Does the AirHandler have a dual deck? TRUE = Yes, FALSE = No."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryEquipmentTypeAirHandler> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_UnitaryEquipmentTypeAirHandler .
+
+pset:Pset_UnitaryEquipmentTypeAirHandler a bsdd:PropertySet ;
+    rdfs:label "Pset_UnitaryEquipmentTypeAirHandler"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_UnitaryEquipmentTypeAirHandler> a bsdd:Class ;
+    rdfs:label "Property Set: Unitary Equipment Type Air Handler"@en ;
+    bsdd:definition "Air handler unitary equipment type attributes.; Note that these attributes were formerly Pset_AirHandler prior to IFC2x2."@en .
+

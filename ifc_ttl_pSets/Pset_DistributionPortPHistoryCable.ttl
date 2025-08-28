@@ -1,0 +1,60 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ApparentPower a bsdd:Property ;
+    rdfs:label "Apparent Power"@en ;
+    bsdd:definition "Apparent power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:CurrentHistory a bsdd:Property ;
+    rdfs:label "Current History"@en ;
+    bsdd:definition "Log of electrical current."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:DataReceived a bsdd:Property ;
+    rdfs:label "Data Received"@en ;
+    bsdd:definition "For data ports, captures log of data received. The [[LIST]] at IfcTimeSeriesValue.Values may split out data according to [[Pset_DistributionPortTypeCable]].[[Protocols]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:DataTransmitted a bsdd:Property ;
+    rdfs:label "Data Transmitted"@en ;
+    bsdd:definition "For data ports, captures log of data transmitted. The [[LIST]] at IfcTimeSeriesValue.Values may split out data according to [[Pset_DistributionPortTypeCable]].[[Protocols]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:PowerFactorHistory a bsdd:Property ;
+    rdfs:label "Power Factor History"@en ;
+    bsdd:definition "[[Power]] factor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:ReactivePower a bsdd:Property ;
+    rdfs:label "Reactive Power"@en ;
+    bsdd:definition "Reactive power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:RealPower a bsdd:Property ;
+    rdfs:label "Real Power"@en ;
+    bsdd:definition "Real power."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+ex:VoltageHistory a bsdd:Property ;
+    rdfs:label "Voltage History"@en ;
+    bsdd:definition "Log of electrical voltage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> ;
+    bsdd:propertySet pset:Pset_DistributionPortPHistoryCable .
+
+pset:Pset_DistributionPortPHistoryCable a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionPortPHistoryCable"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionPortPHistoryCable> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Port Phistory Cable"@en ;
+    bsdd:definition "Log of electrical activity attached to an instance of [[IfcPerformanceHistory]] having an assigned [[IfcDistributionPort]] of type CABLE."@en .
+

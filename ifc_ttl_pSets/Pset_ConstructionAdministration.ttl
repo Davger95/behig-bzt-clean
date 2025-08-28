@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ProcurementMethod a bsdd:Property ;
+    rdfs:label "Procurement Method"@en ;
+    bsdd:definition "The method by which an IfcProductType/[[IfcProduct]] is acquired and installed.CFCI (meaning Contractor Furnished Contractor Installed), OFCI (meaning Owner Furnished Contractor Installed), or OFOI (meaning Owner Furnished Owner Installed)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConstructionAdministration> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+ex:SpecificationSectionNumber a bsdd:Property ;
+    rdfs:label "Specification Section Number"@en ;
+    bsdd:definition "A reference number to an external contract technical specification section describing either (a) minimum performance requirements of a given IfcProductType/[[IfcProduct]] or (b) a preselection for a specific IfcProductType/[[IfcProduct]] made for this project."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConstructionAdministration> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+ex:SubmittalIdentifer a bsdd:Property ;
+    rdfs:label "Submittal Identifer"@en ;
+    bsdd:definition "The reference number to an external construction administration submittal used by the construction contractor and/or subcontractor to verify that the referenced IfcProductType/[[IfcProduct]] selection conforms with the requirements found in the referenced [[SpecificationSectionNumber]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConstructionAdministration> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ConstructionAdministration .
+
+pset:Pset_ConstructionAdministration a bsdd:PropertySet ;
+    rdfs:label "Pset_ConstructionAdministration"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ConstructionAdministration> a bsdd:Class ;
+    rdfs:label "Property Set: Construction Administration"@en ;
+    bsdd:definition "Properties for [[Construction]] Administration. Often used for facility and asset management."@en .
+

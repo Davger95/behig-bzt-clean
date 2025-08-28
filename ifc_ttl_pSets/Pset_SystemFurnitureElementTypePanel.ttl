@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FurniturePanelType a bsdd:Property ;
+    rdfs:label "Furniture Panel Type"@en ;
+    bsdd:definition "Available panel types from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypePanel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypePanel .
+
+ex:HasOpening a bsdd:Property ;
+    rdfs:label "Has Open Ing"@en ;
+    bsdd:definition "indicates whether the panel has an opening (= TRUE) or not (= FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypePanel> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypePanel .
+
+ex:NominalThickness a bsdd:Property ;
+    rdfs:label "Nominal Thickness"@en ;
+    bsdd:definition "The nominal thickness of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In case of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypePanel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SystemFurnitureElementTypePanel .
+
+pset:Pset_SystemFurnitureElementTypePanel a bsdd:PropertySet ;
+    rdfs:label "Pset_SystemFurnitureElementTypePanel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SystemFurnitureElementTypePanel> a bsdd:Class ;
+    rdfs:label "Property Set: System Furniture Element Type Panel"@en ;
+    bsdd:definition "A set of specific properties for vertical panels that assembly workstations."@en .
+

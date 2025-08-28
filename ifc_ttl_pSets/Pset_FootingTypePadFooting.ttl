@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:IsReinforced a bsdd:Property ;
+    rdfs:label "Is Reinforced"@en ;
+    bsdd:definition "Indicates whether the foundation is reinforced (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FootingTypePadFooting> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_FootingTypePadFooting .
+
+ex:LoadBearingCapacity a bsdd:Property ;
+    rdfs:label "Load Bearing Capacity"@en ;
+    bsdd:definition "Maximum load bearing capacity of the floor structure throughtout the storey as designed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FootingTypePadFooting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FootingTypePadFooting .
+
+pset:Pset_FootingTypePadFooting a bsdd:PropertySet ;
+    rdfs:label "Pset_FootingTypePadFooting"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FootingTypePadFooting> a bsdd:Class ;
+    rdfs:label "Property Set: Footing Type Pad Footing"@en ;
+    bsdd:definition "Properties of footing. The property set can be used by the predefined type PAD_FOOTING of [[IfcFooting]]."@en .
+

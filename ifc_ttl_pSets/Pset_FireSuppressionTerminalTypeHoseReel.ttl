@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ClassOfService a bsdd:Property ;
+    rdfs:label "Class of Service"@en ;
+    bsdd:definition "A classification of usage of the hose reel that may be applied."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:ClassificationAuthority a bsdd:Property ;
+    rdfs:label "Classification Authority"@en ;
+    bsdd:definition "The name of the authority that applies the classification of service to the hose reel (e.g. NFPA/FEMA)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:HoseDiameter a bsdd:Property ;
+    rdfs:label "Hose Diameter"@en ;
+    bsdd:definition "Notional diameter (bore) of the hose."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:HoseLength a bsdd:Property ;
+    rdfs:label "Hose Length"@en ;
+    bsdd:definition "Notional length of the hose fitted to the hose reel when fully extended."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:HoseNozzleType a bsdd:Property ;
+    rdfs:label "Hose Nozzle Type"@en ;
+    bsdd:definition "Identifies the predefined types of nozzle (in terms of spray pattern) fitted to the end of the hose from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:HoseReelMountingType a bsdd:Property ;
+    rdfs:label "Hose Reel Mounting Type"@en ;
+    bsdd:definition "Identifies the predefined types of hose reel mounting from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:HoseReelType a bsdd:Property ;
+    rdfs:label "Hose Reel Type"@en ;
+    bsdd:definition "Identifies the predefined types of hose arrangement from which the type required may be set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+ex:InletConnectionSize a bsdd:Property ;
+    rdfs:label "Inlet Connection Size"@en ;
+    bsdd:definition "[[Size]] of the inlet connection.; Note that all inlet connections are assumed to be the same size."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_FireSuppressionTerminalTypeHoseReel .
+
+pset:Pset_FireSuppressionTerminalTypeHoseReel a bsdd:PropertySet ;
+    rdfs:label "Pset_FireSuppressionTerminalTypeHoseReel"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_FireSuppressionTerminalTypeHoseReel> a bsdd:Class ;
+    rdfs:label "Property Set: Fire Suppression Terminal Type Hose Reel"@en ;
+    bsdd:definition "A supporting framework on which a hose may be wound (BS6100 155 8201)."@en .
+

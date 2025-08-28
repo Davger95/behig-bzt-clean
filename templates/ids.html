@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>IDS Wizard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.4; margin: 24px; }
+    h2 { margin: 0 0 12px; }
+    .row { display:flex; gap:16px; flex-wrap:wrap; }
+    .col { flex:1 1 380px; border:1px solid #eee; border-radius:12px; padding:14px; }
+    label { display:block; margin-top:10px; font-weight:600; }
+    input[type="text"], select, textarea { width:100%; padding:8px 10px; border:1px solid #ccc; border-radius:8px; }
+    button { padding:10px 16px; border:0; border-radius:10px; background:#111; color:#fff; cursor:pointer; }
+    button[disabled] { opacity:.6; cursor:not-allowed; }
+    .hint { color:#666; font-size:0.9em; }
+    .pset { border:1px solid #eee; border-radius:10px; margin:8px 0; }
+    .pset h4 { margin:0; padding:10px 12px; background:#f7f7f9; border-bottom:1px solid #eee; }
+    ul { margin:10px 0 12px 24px; }
+    .grid-3 { display:grid; grid-template-columns: 1fr 110px 150px; gap:8px; align-items:center; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .ok { color:#0a7a09; } .err { color:#b00020; }
+    pre { background:#f8f8f8; padding:12px; border-radius:10px; overflow:auto; }
+    .errors { background:#fff6f6; border:1px solid #ffd0d0; color:#900; padding:10px; border-radius:10px; margin-top:10px; }
+    .errors li { margin-left: 18px; }
+    .warn { color:#b26b00; }
+  </style>
+</head>
+<body>
+  <h2>IDS Wizard</h2>
+
+  <div class="row">
+    <div class="col">
+      <h3>1) Metadata</h3>
+      <label>Title <input id="meta_title" type="text" placeholder="My IDS Spec" /></label>
+      <label>Version <input id="meta_version" type="text" placeholder="1.0" /></label>
+      <label>Description <textarea id="meta_desc" rows="3" placeholder="Short description..."></textarea></label>
+      <label>Author <input id="meta_author" type="text" placeholder="Your name/org" /></label>
+      <label>IFC Schema
+        <select id="ifc_schema">
+          <option value="IFC4X3_ADD2">IFC4X3_ADD2</option>
+          <option value="IFC4X3">IFC4X3</option>
+          <option value="IFC4">IFC4</option>
+        </select>
+      </label>
+      <p class="hint">These fields go into the IDS <span class="mono">&lt;header&gt;</span>.</p>
+    </div>
+
+    <div class="col">
+      <h3>2) Applicability</h3>
+      <label>IFC Entity (Class):</label>
+      <select id="class_select">
+        <option value="">-- Loading IFC entities... --</option>
+      </select>
+      <div id="graph_hint" class="hint"></div>
+      <p id="class_uri_preview" class="hint warn" style="margin-top:6px;">No class selected.</p>
+
+      <label style="margin-top:12px;">PredefinedType (optional)</label>
+      <input id="predef" type="text" placeholder="e.g. WINDOW / DOOR / TYPE_A ..." />
+      <p class="hint">Entity facet = IFC class (+ optional PredefinedType).</p>
+
+      <div style="margin-top:16px;">
+        <button id="load_props" type="button" disabled>Load Class Property Sets</button>
+        <span id="load_msg" class="hint"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="col" style="margin-top:16px;">
+    <h3>3) Requirements (Property facets)</h3>
+    <div id="psets_container">
+      <p class="hint">Load a class to see its property sets and properties. Check properties to include as IDS facets.</p>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:16px;">
+    <div class="col">
+      <h3>4) Export</h3>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <button id="validate_ids" type="button" disabled>Validate</button>
+        <button id="export_ids" type="button" disabled>Export (preview + save)</button>
+        <button id="download_ids" type="button" disabled>Download (.ids)</button>
+      </div>
+      <div id="export_msg" class="hint"></div>
+      <div id="ids_errors"></div>
+      <div id="ids_output"></div>
+    </div>
+  </div>
+
+<script>
+function enableActions(enabled){["validate_ids","export_ids","download_ids","load_props"].forEach(id=>document.getElementById(id).disabled=!enabled);}
+
+async function fetchJSON(url, opts={}) {
+  const res = await fetch(url, opts);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const ct = res.headers.get("content-type") || "";
+  return ct.includes("application/json") ? res.json() : res.text();
+}
+
+async function loadEntities() {
+  const sel = document.getElementById("class_select");
+  const hint = document.getElementById("graph_hint");
+  try {
+    const items = await fetchJSON("/ifc-entities");
+    sel.innerHTML = '<option value="">-- Select IFC entity --</option>';
+    items.forEach(it => {
+      const opt = document.createElement("option");
+      opt.value = it.uri;           // value = IFC Klass-URI
+      opt.textContent = it.label;
+      opt.dataset.graph = it.graph; // graph für Subselektionen
+      sel.appendChild(opt);
+    });
+    hint.textContent = "Select a class, then click “Load Class Property Sets”.";
+  } catch (e) {
+    sel.innerHTML = '<option value="">⚠️ Failed to load entities</option>';
+    hint.textContent = e.message; hint.classList.add("err");
+  }
+}
+
+function onClassChange() {
+  const sel = document.getElementById("class_select");
+  const cls = sel.value;
+  const graph = sel.options[sel.selectedIndex]?.dataset?.graph || "";
+  const prev = document.getElementById("class_uri_preview");
+  if (cls && graph) { prev.textContent = `Selected IFC class URI: ${cls}`; prev.classList.remove("warn"); enableActions(true); }
+  else { prev.textContent = "No class selected."; prev.classList.add("warn"); enableActions(false); }
+}
+
+async function loadPsetsAndProps() {
+  const sel = document.getElementById("class_select");
+  const cls = sel.value;
+  const graph = sel.options[sel.selectedIndex]?.dataset?.graph || "";
+  const msg = document.getElementById("load_msg");
+  const box = document.getElementById("psets_container");
+  if (!cls || !graph) { msg.textContent = "Pick a class first."; return; }
+  msg.textContent = "Loading...";
+  try {
+    const q = new URLSearchParams({ class_uri: cls, graph_uri: graph });
+    const data = await fetchJSON(`/ids/data?${q.toString()}`);
+    if (!data.psets?.length) { box.innerHTML = '<p class="hint">No property sets found.</p>'; msg.textContent = "Loaded (0 psets)."; return; }
+    const frag = document.createDocumentFragment();
+    data.psets.forEach(ps => {
+      const wrap = document.createElement("div"); wrap.className = "pset";
+      wrap.innerHTML = `<h4>${ps.label} (${ps.props.length})</h4>`;
+      const ul = document.createElement("ul");
+      ps.props.forEach(p => {
+        const li = document.createElement("li");
+        const id = `chk_${btoa(p.uri).replace(/=/g,"")}`;
+        li.innerHTML = `
+          <div class="grid-3">
+            <label for="${id}">
+              <input id="${id}" type="checkbox"
+                data-prop-uri="${p.uri}" data-prop-label="${p.label}"
+                data-pset-uri="${ps.uri}" data-pset-label="${ps.label}">
+              ${p.label}
+            </label>
+            <select data-cardinality>
+              <option value="required">required</option>
+              <option value="optional">optional</option>
+              <option value="prohibited">prohibited</option>
+            </select>
+            <input data-value placeholder="value / pattern / enum" />
+          </div>`;
+        ul.appendChild(li);
+      });
+      wrap.appendChild(ul);
+      frag.appendChild(wrap);
+    });
+    box.innerHTML = ""; box.appendChild(frag);
+    msg.textContent = `Loaded (${data.psets.length} psets).`;
+  } catch (e) { msg.textContent = e.message; msg.classList.add("err"); }
+}
+
+function collectIdsPayload() {
+  const title = document.getElementById("meta_title").value || "Untitled";
+  const version = document.getElementById("meta_version").value || "1.0";
+  const description = document.getElementById("meta_desc").value || "";
+  const author = document.getElementById("meta_author").value || "";
+  const ifcSchema = document.getElementById("ifc_schema").value;
+
+  const sel = document.getElementById("class_select");
+  const classUri = sel.value;
+  const predef = (document.getElementById("predef").value || "").trim();
+
+  // === IMPORTANT: Struktur nach app.models.ids ===
+  const spec = {
+    name: title,
+    description,
+    ifcSchema,
+    applicability_entities: [{ ifcClass: classUri || null, predefinedType: predef || null }],
+    applicability_classifications: [],
+    applicability_materials: [],
+    requirements_properties: []
+  };
+
+  const checks = Array.from(document.querySelectorAll('#psets_container input[type="checkbox"]:checked'));
+  checks.forEach(chk => {
+    const li = chk.closest("li");
+    const card = li.querySelector('[data-cardinality]').value;
+    const val = li.querySelector('[data-value]').value.trim();
+    spec.requirements_properties.push({
+      propertySet: chk.dataset.psetLabel || null,
+      baseName: chk.dataset.propLabel || null,
+      uri: chk.dataset.propUri || null,
+      dataType: null,    // optional: kann aus bSDD gemappt werden
+      cardinality: card,
+      restriction: { pattern: null, enumerations: (val && val.includes(",")) ? val.split(",").map(s=>s.trim()).filter(Boolean) : null }
+    });
+  });
+
+  return { metadata: { title, version, description, author }, specifications: [spec] };
+}
+
+function showErrors(list){ const box=document.getElementById("ids_errors"); if(!list||!list.length){ box.innerHTML=""; return;} box.innerHTML=`<div class="errors"><b>Validation errors:</b><ul>${list.map(e=>`<li>${e}</li>`).join("")}</ul></div>`;}
+
+async function doValidate(){
+  const payload = collectIdsPayload();
+  const res = await fetch("/export/ids/validate", { method:"POST", headers:{ "content-type":"application/json" }, body: JSON.stringify(payload) });
+  const j = await res.json(); showErrors(j.errors||[]); document.getElementById("export_msg").textContent = j.ok ? "Valid ✅" : "Invalid ⚠️";
+}
+
+async function exportIDS(){
+  const payload = collectIdsPayload();
+  const res = await fetch("/export/ids", { method:"POST", headers:{ "content-type":"application/json" }, body: JSON.stringify(payload) });
+  if (res.status === 422){ const j = await res.json(); showErrors(j.detail?.errors||[]); document.getElementById("export_msg").textContent="Invalid payload."; return; }
+  showErrors([]); document.getElementById("ids_output").innerHTML = await res.text(); document.getElementById("export_msg").textContent="Saved & previewed.";
+}
+
+async function downloadIDS(){
+  const payload = collectIdsPayload();
+  const res = await fetch("/export/ids/download", { method:"POST", headers:{ "content-type":"application/json" }, body: JSON.stringify(payload) });
+  if (res.status === 422){ const j = await res.json(); showErrors(j.detail?.errors||[]); document.getElementById("export_msg").textContent="Invalid payload."; return; }
+  const blob = await res.blob(); const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=(payload.metadata.title||"ids")+".ids"; document.body.appendChild(a); a.click(); a.remove();
+}
+
+document.addEventListener("DOMContentLoaded", ()=>{
+  loadEntities().then(()=>onClassChange());
+  document.getElementById("class_select").addEventListener("change", onClassChange);
+  document.getElementById("load_props").addEventListener("click", loadPsetsAndProps);
+  document.getElementById("validate_ids").addEventListener("click", doValidate);
+  document.getElementById("export_ids").addEventListener("click", exportIDS);
+  document.getElementById("download_ids").addEventListener("click", downloadIDS);
+});
+</script>
+</body>
+</html>

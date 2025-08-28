@@ -1,0 +1,117 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AirFlowSensible a bsdd:Property ;
+    rdfs:label "Air Flow Sensible"@en ;
+    bsdd:definition "The air flowrate required to satisfy the sensible peak loads."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:AirSideSystemDistributionType a bsdd:Property ;
+    rdfs:label "Air Side System Distribution Type"@en ;
+    bsdd:definition "This enumeration defines the basic types of air side systems (e.g., SingleDuct, DualDuct, Multizone, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:AirSideSystemType a bsdd:Property ;
+    rdfs:label "Air Side System Type"@en ;
+    bsdd:definition "This enumeration specifies the basic types of possible air side systems (e.g., Constant [[Volume]], Variable [[Volume]], etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:ApplianceDiversity a bsdd:Property ;
+    rdfs:label "Appliance Diversity"@en ;
+    bsdd:definition "[[Diversity]] of appliance load."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:CoolingTemperatureDelta a bsdd:Property ;
+    rdfs:label "Cooling Temperature Delta"@en ;
+    bsdd:definition "Cooling temperature difference for calculating space air flow rates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:EnergyGainSensible a bsdd:Property ;
+    rdfs:label "Energy Gain Sensible"@en ;
+    bsdd:definition "The sum of total energy gains for the spaces served by the system during the peak cooling conditions, plus any system-level sensible energy gains."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:EnergyGainTotal a bsdd:Property ;
+    rdfs:label "Energy Gain Total"@en ;
+    bsdd:definition "The total amount of energy gains for the spaces served by the system during the peak cooling conditions, plus any system-level total energy gains."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:EnergyLoss a bsdd:Property ;
+    rdfs:label "Energy Loss"@en ;
+    bsdd:definition "The sum of energy losses for the spaces served by the system during the peak heating conditions."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:FanPower a bsdd:Property ;
+    rdfs:label "Fan Power"@en ;
+    bsdd:definition "Fan motor loads contributing to the cooling load."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:HeatingTemperatureDelta a bsdd:Property ;
+    rdfs:label "Heating Temperature Delta"@en ;
+    bsdd:definition "Heating temperature difference for calculating space air flow rates."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:InfiltrationDiversitySummer a bsdd:Property ;
+    rdfs:label "Infiltration Diversity Summer"@en ;
+    bsdd:definition "[[Diversity]] factor for Summer infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:InfiltrationDiversityWinter a bsdd:Property ;
+    rdfs:label "Infiltration Diversity Winter"@en ;
+    bsdd:definition "[[Diversity]] factor for Winter infiltration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:TotalAirFlow a bsdd:Property ;
+    rdfs:label "Total Air Flow"@en ;
+    bsdd:definition "The total design supply air flowrate required for the system for either heating or cooling conditions, whichever is greater."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+ex:Ventilation a bsdd:Property ;
+    rdfs:label "Ventilation"@en ;
+    bsdd:definition "Required outside air ventilation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_AirSideSystemInformation .
+
+pset:Pset_AirSideSystemInformation a bsdd:PropertySet ;
+    rdfs:label "Pset_AirSideSystemInformation"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AirSideSystemInformation> a bsdd:Class ;
+    rdfs:label "Property Set: Air Side System Information"@en ;
+    bsdd:definition "[[Attributes]] that apply to an air side HVAC system."@en .
+

@@ -1,0 +1,78 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CompressorEvaporatorHeatGain a bsdd:Property ;
+    rdfs:label "Compressor Evaporator Heat Gain"@en ;
+    bsdd:definition "[[Heat]] gain between the evaporator outlet and the compressor inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:CompressorEvaporatorPressureDrop a bsdd:Property ;
+    rdfs:label "Compressor Evaporator Pressure Drop"@en ;
+    bsdd:definition "[[Pressure]] drop between the evaporator outlet and the compressor inlet."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:EvaporatingTemperature a bsdd:Property ;
+    rdfs:label "Evaporating Temperature"@en ;
+    bsdd:definition "Refrigerant evaporating temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:EvaporatorMeanVoidFraction a bsdd:Property ;
+    rdfs:label "Evaporator Mean Void Fraction"@en ;
+    bsdd:definition "Mean void fraction in evaporator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:ExteriorHeatTransferCoefficient a bsdd:Property ;
+    rdfs:label "Exterior Heat Transfer Coefficient"@en ;
+    bsdd:definition "Exterior heat transfer coefficient associated with exterior surface area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:HeatRejectionRate a bsdd:Property ;
+    rdfs:label "Heat Rejection Rate"@en ;
+    bsdd:definition "Sum of the refrigeration effect and the heat equivalent of the power input to the compressor."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:InteriorHeatTransferCoefficient a bsdd:Property ;
+    rdfs:label "Interior Heat Transfer Coefficient"@en ;
+    bsdd:definition "Interior heat transfer coefficient associated with interior surface area."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:LogarithmicMeanTemperatureDifference a bsdd:Property ;
+    rdfs:label "Logarithmic Mean Temperature Difference"@en ;
+    bsdd:definition "Logarithmic mean temperature difference between refrigerant and water or air."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:RefrigerantFoulingResistance a bsdd:Property ;
+    rdfs:label "Refrigerant Fouling Resistance"@en ;
+    bsdd:definition "Fouling resistance on the refrigerant side."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:UAcurves a bsdd:Property ;
+    rdfs:label "Ua Curves"@en ;
+    bsdd:definition "UV = f (VExterior, VInterior), UV as a function of interior and exterior fluid flow velocity at the entrance."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+ex:WaterFoulingResistance a bsdd:Property ;
+    rdfs:label "Water Fouling Resistance"@en ;
+    bsdd:definition "Fouling resistance on water/air side."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> ;
+    bsdd:propertySet pset:Pset_EvaporatorPHistory .
+
+pset:Pset_EvaporatorPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_EvaporatorPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_EvaporatorPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Evaporator Phistory"@en ;
+    bsdd:definition "Evaporator performance history attributes."@en .
+

@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Inductance a bsdd:Property ;
+    rdfs:label "Inductance"@en ;
+    bsdd:definition "Measure of the [[Inductance]]."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeInductor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeInductor .
+
+ex:NumberOfPhases a bsdd:Property ;
+    rdfs:label "Number of Phases"@en ;
+    bsdd:definition "Number of phases that the equipment operates on."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeInductor> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_ElectricFlowStorageDeviceTypeInductor .
+
+pset:Pset_ElectricFlowStorageDeviceTypeInductor a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricFlowStorageDeviceTypeInductor"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowStorageDeviceTypeInductor> a bsdd:Class ;
+    rdfs:label "Property Set: Electric Flow Storage Device Type Inductor"@en ;
+    bsdd:definition "Properties of inductors. The property set can be used by the predefined type INDUCTOR of [[IfcElectricFlowStorageDevice]]."@en .
+

@@ -1,0 +1,7 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricFlowTreatmentDeviceTypeElectronicFilt> a bsdd:Class ;
+    rdfs:label "Property Set: Electric Flow Treatment Device Type Electronic Filter"@en ;
+    bsdd:definition "Properties associated to electronic filter.; An electronic filter is a device designed to transmit spectral components of signals according to a specified law, generally in order to pass the components in certain frequency bands and to attenuate those in other bands (IEC702-09-17)"@en .
+

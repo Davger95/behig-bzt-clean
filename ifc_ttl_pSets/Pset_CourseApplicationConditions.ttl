@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ApplicationTemperature a bsdd:Property ;
+    rdfs:label "Application Temperature"@en ;
+    bsdd:definition "Indicates the ambient temperature at which the course is applied"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CourseApplicationConditions> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_CourseApplicationConditions .
+
+ex:WeatherConditions a bsdd:Property ;
+    rdfs:label "Weather Conditions"@en ;
+    bsdd:definition "Indicates the weather conditions during the application of the course"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CourseApplicationConditions> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CourseApplicationConditions .
+
+pset:Pset_CourseApplicationConditions a bsdd:PropertySet ;
+    rdfs:label "Pset_CourseApplicationConditions"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CourseApplicationConditions> a bsdd:Class ;
+    rdfs:label "Property Set: Course Application Conditions"@en ;
+    bsdd:definition "Properties regarding the conditions when applying a course."@en .
+

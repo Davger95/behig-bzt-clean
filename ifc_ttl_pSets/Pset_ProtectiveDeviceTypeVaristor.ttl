@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CharacteristicFunction a bsdd:Property ;
+    rdfs:label "Characteristic Function"@en ;
+    bsdd:definition "The characteristic function to show the relationship between varistor current and voltage."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeVaristor> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeVaristor .
+
+ex:VaristorType a bsdd:Property ;
+    rdfs:label "Varistor Type"@en ;
+    bsdd:definition "A list of the available types of varistor from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeVaristor> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTypeVaristor .
+
+pset:Pset_ProtectiveDeviceTypeVaristor a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceTypeVaristor"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeVaristor> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Type Varistor"@en ;
+    bsdd:definition "A high voltage surge protection device."@en .
+

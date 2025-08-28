@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:MomentaryType a bsdd:Property ;
+    rdfs:label "Momentary Type"@en ;
+    bsdd:definition "A list of the available types of momentary switch from which that required may be selected."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeMomentarySwitch> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SwitchingDeviceTypeMomentarySwitch .
+
+pset:Pset_SwitchingDeviceTypeMomentarySwitch a bsdd:PropertySet ;
+    rdfs:label "Pset_SwitchingDeviceTypeMomentarySwitch"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SwitchingDeviceTypeMomentarySwitch> a bsdd:Class ;
+    rdfs:label "Property Set: Switching Device Type Momentary Switch"@en ;
+    bsdd:definition "A momentary switch is a switch that does not hold state."@en .
+

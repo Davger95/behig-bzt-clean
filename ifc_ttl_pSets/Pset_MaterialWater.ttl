@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AcidityConcentration a bsdd:Property ;
+    rdfs:label "Acidity Concentration"@en ;
+    bsdd:definition "Maximum CaCO3 equivalent that would neutralize the acid."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:AlkalinityConcentration a bsdd:Property ;
+    rdfs:label "Alkalinity Concentration"@en ;
+    bsdd:definition "Maximum alkalinity concentration (maximum sum of concentrations of each of the negative ions substances measured as CaCO3)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:DissolvedSolidsContent a bsdd:Property ;
+    rdfs:label "Dissolved Solid S Content"@en ;
+    bsdd:definition "Fraction of the dissolved solids to the total amount of water. This is measured in weight of dissolved solids per weight of water and is therefore unitless."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:Hardness a bsdd:Property ;
+    rdfs:label "Hardness"@en ;
+    bsdd:definition "[[Water]] hardness as positive, multivalent ion concentration in the water (usually concentrations of calcium and magnesium ions in terms of calcium carbonate)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:ImpuritiesContent a bsdd:Property ;
+    rdfs:label "Impurities Content"@en ;
+    bsdd:definition "Fraction of impurities such as dust to the total amount of water. This is measured in weight of impurities per weight of water and is therefore unitless."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:IsPotable a bsdd:Property ;
+    rdfs:label "Is Potable"@en ;
+    bsdd:definition "If TRUE, then the water is considered potable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+ex:PHLevel a bsdd:Property ;
+    rdfs:label "PH Level"@en ;
+    bsdd:definition "Maximum water PH in a range from 0-14."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MaterialWater .
+
+pset:Pset_MaterialWater a bsdd:PropertySet ;
+    rdfs:label "Pset_MaterialWater"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaterialWater> a bsdd:Class ;
+    rdfs:label "Property Set: Material Water"@en ;
+    bsdd:definition "A set of extended material properties for of water typically used within the context of building services and flow distribution systems."@en .
+

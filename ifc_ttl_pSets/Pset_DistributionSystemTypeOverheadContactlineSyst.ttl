@@ -1,0 +1,7 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionSystemTypeOverheadContactlineSyst> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution System Type Overhead Contactline System"@en ;
+    bsdd:definition "Properties of an overhead contact line system. The property set is associated with the predefined type OVERHEAD_CONTACT_LINE_SYSTEM of [[IfcDistributionSystem]]."@en .
+

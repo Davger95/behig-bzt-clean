@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:StorageCapacity a bsdd:Property ;
+    rdfs:label "Storage Capacity"@en ;
+    bsdd:definition "Indicates the total data storage capacity of the device. It is defined by bytes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeComputer> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeComputer .
+
+ex:UserInterfaceType a bsdd:Property ;
+    rdfs:label "User Interface Type"@en ;
+    bsdd:definition "Indicates the user interface of the computer."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeComputer> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CommunicationsApplianceTypeComputer .
+
+pset:Pset_CommunicationsApplianceTypeComputer a bsdd:PropertySet ;
+    rdfs:label "Pset_CommunicationsApplianceTypeComputer"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeComputer> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Computer"@en ;
+    bsdd:definition "Properties common to a computer. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with predefined type of COMPUTER."@en .
+

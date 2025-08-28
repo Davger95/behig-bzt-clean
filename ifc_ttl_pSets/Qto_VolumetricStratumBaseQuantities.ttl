@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Area a bsdd:Property ;
+    rdfs:label "Area"@en ;
+    bsdd:definition "Calculated area for the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VolumetricStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VolumetricStratumBaseQuantities .
+
+ex:Mass a bsdd:Property ;
+    rdfs:label "Mass"@en ;
+    bsdd:definition "[[Mass]] represented, if lower surface of stratum known."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VolumetricStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VolumetricStratumBaseQuantities .
+
+ex:PlanArea a bsdd:Property ;
+    rdfs:label "Plan Area"@en ;
+    bsdd:definition "Projected plan area of upper surface of model."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VolumetricStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VolumetricStratumBaseQuantities .
+
+ex:Volume a bsdd:Property ;
+    rdfs:label "Volume"@en ;
+    bsdd:definition "[[Volume]] of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VolumetricStratumBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_VolumetricStratumBaseQuantities .
+
+pset:Qto_VolumetricStratumBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_VolumetricStratumBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_VolumetricStratumBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Volumetric Stratum Base Quantities"@en ;
+    bsdd:definition "Quantity measures associated to volumetric stratum such as in a geotechnical model. Uncertainty is documented in [[Pset_Uncertainty]]."@en .
+

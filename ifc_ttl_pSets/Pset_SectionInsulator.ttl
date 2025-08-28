@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ACResistance a bsdd:Property ;
+    rdfs:label "Acresistance"@en ;
+    bsdd:definition "The resistance under AC."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectionInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SectionInsulator .
+
+ex:IsArcSuppressing a bsdd:Property ;
+    rdfs:label "Is Arc Suppressing"@en ;
+    bsdd:definition "Indicates whether the element has the ability to suppress an arc."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectionInsulator> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SectionInsulator .
+
+ex:NumberOfWires a bsdd:Property ;
+    rdfs:label "Number of Wire S"@en ;
+    bsdd:definition "The number of wires used in the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectionInsulator> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_SectionInsulator .
+
+ex:TensileStrength a bsdd:Property ;
+    rdfs:label "Tensile Strength"@en ;
+    bsdd:definition "Indicates the ability to withstand breakage apart under applied force."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectionInsulator> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SectionInsulator .
+
+pset:Pset_SectionInsulator a bsdd:PropertySet ;
+    rdfs:label "Pset_SectionInsulator"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SectionInsulator> a bsdd:Class ;
+    rdfs:label "Property Set: Section Insulator"@en ;
+    bsdd:definition "Properties applicable to the insulator type of discrete accessory, indicated that the insulator is a section insulator used in the overhead contact line system."@en .
+

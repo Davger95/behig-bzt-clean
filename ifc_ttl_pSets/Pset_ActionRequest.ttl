@@ -1,0 +1,32 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:RequestComments a bsdd:Property ;
+    rdfs:label "Request Comments"@en ;
+    bsdd:definition "Comments that may be made on the request."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActionRequest> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+ex:RequestSourceLabel a bsdd:Property ;
+    rdfs:label "Request Source Label"@en ;
+    bsdd:definition "A specific name or label that further qualifies the identity of a request source. In the event of an email, this may be the email address."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActionRequest> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+ex:RequestSourceName a bsdd:Property ;
+    rdfs:label "Request Source Name"@en ;
+    bsdd:definition "The person making the request, where known."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActionRequest> ;
+    bsdd:propertySet pset:Pset_ActionRequest .
+
+pset:Pset_ActionRequest a bsdd:PropertySet ;
+    rdfs:label "Pset_ActionRequest"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActionRequest> a bsdd:Class ;
+    rdfs:label "Property Set: Action Request"@en ;
+    bsdd:definition "An action request is a request for an action to fulfill a need."@en .
+

@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Colour a bsdd:Property ;
+    rdfs:label "Colour"@en ;
+    bsdd:definition "[[Colour]] of this object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeCommon .
+
+ex:NominalDepth a bsdd:Property ;
+    rdfs:label "Nominal Depth"@en ;
+    bsdd:definition "Nominal [[Depth]] of the object"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeCommon .
+
+ex:NominalLength a bsdd:Property ;
+    rdfs:label "Nominal Length"@en ;
+    bsdd:definition "The nominal overall length of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In case of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeCommon .
+
+ex:NominalWidth a bsdd:Property ;
+    rdfs:label "Nominal Width"@en ;
+    bsdd:definition "The nominal overall width of the object. The size information is provided in addition to the shape representation and the geometric parameters used within. In cases of inconsistency between the geometric parameters and the size properties, provided in the attached property set, the geometric parameters take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeCommon .
+
+pset:Pset_SanitaryTerminalTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_SanitaryTerminalTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Sanitary Terminal Type Common"@en ;
+    bsdd:definition "Common properties for sanitary terminals."@en .
+

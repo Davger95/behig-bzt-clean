@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FireRating a bsdd:Property ;
+    rdfs:label "Fire Rating"@en ;
+    bsdd:definition "Fire rating for this object. It is given according to the national fire safety classification."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingElementProxyCommon .
+
+ex:IsExternal a bsdd:Property ;
+    rdfs:label "Is External"@en ;
+    bsdd:definition "Indication whether the element is designed for use in the exterior (TRUE) or not (FALSE). If (TRUE) it is an external element and faces the outside of the building."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingElementProxyCommon .
+
+ex:LoadBearing a bsdd:Property ;
+    rdfs:label "Load Bearing"@en ;
+    bsdd:definition "Indicates whether the object is intended to carry loads (TRUE) or not (FALSE)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_BuildingElementProxyCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_BuildingElementProxyCommon .
+
+ex:ThermalTransmittance a bsdd:Property ;
+    rdfs:label "Thermal Transmittance"@en ;
+    bsdd:definition "Thermal transmittance coefficient (U-[[Value]]) of an element, within the direction of the thermal flow (including all materials)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_BuildingElementProxyCommon .
+
+pset:Pset_BuildingElementProxyCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_BuildingElementProxyCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_BuildingElementProxyCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Building Element Proxy Common"@en ;
+    bsdd:definition "Common properties for built elements that don't have a specific entity name."@en .
+

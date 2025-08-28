@@ -1,0 +1,18 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:PowerState a bsdd:Property ;
+    rdfs:label "Power State"@en ;
+    bsdd:definition "Indicates the power state of the device where True is on and False is off."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricAppliancePHistory> ;
+    bsdd:propertySet pset:Pset_ElectricAppliancePHistory .
+
+pset:Pset_ElectricAppliancePHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_ElectricAppliancePHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ElectricAppliancePHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Electric Appliance Phistory"@en ;
+    bsdd:definition "Captures realtime information for electric appliances, such as for energy usage."@en .
+

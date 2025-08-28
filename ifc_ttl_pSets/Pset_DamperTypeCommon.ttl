@@ -1,0 +1,173 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BladeAction a bsdd:Property ;
+    rdfs:label "Blade Action"@en ;
+    bsdd:definition "Blade action."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:BladeEdge a bsdd:Property ;
+    rdfs:label "Blade Edge"@en ;
+    bsdd:definition "Blade edge."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:BladeShape a bsdd:Property ;
+    rdfs:label "Blade Shape"@en ;
+    bsdd:definition "Blade shape. Flat means triple V-groove."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:BladeThickness a bsdd:Property ;
+    rdfs:label "Blade Thickness"@en ;
+    bsdd:definition "The thickness of the damper blade."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:CloseOffRating a bsdd:Property ;
+    rdfs:label "Close Off Rating"@en ;
+    bsdd:definition "Close off rating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:FaceArea a bsdd:Property ;
+    rdfs:label "Face Area"@en ;
+    bsdd:definition "Face area open to the airstream."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:FrameDepth a bsdd:Property ;
+    rdfs:label "Frame Depth"@en ;
+    bsdd:definition "The length (or depth) of the frame."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:FrameThickness a bsdd:Property ;
+    rdfs:label "Frame Thickness"@en ;
+    bsdd:definition "The thickness of the frame."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:FrameType a bsdd:Property ;
+    rdfs:label "Frame Type"@en ;
+    bsdd:definition "The type of frame used by the damper (e.g., [[Standard]], Single Flange, Single Reversed Flange, Double Flange, etc.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:LeakageCurve a bsdd:Property ;
+    rdfs:label "Leakage Curve"@en ;
+    bsdd:definition "[[Leakage]] versus pressure drop; [[Leakage]] = f (pressure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:LeakageFullyClosed a bsdd:Property ;
+    rdfs:label "Leakage Fully Closed"@en ;
+    bsdd:definition "[[Leakage]] when fully closed."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:LossCoefficentCurve a bsdd:Property ;
+    rdfs:label "Loss Coefficent Curve"@en ;
+    bsdd:definition "Loss coefficient blade position angle curve; ratio of pressure drop to velocity pressure versus blade angle; C = f (blade angle position)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:MaximumAirFlowRate a bsdd:Property ;
+    rdfs:label "Maximum Air Flow Rate"@en ;
+    bsdd:definition "Maximum allowable air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:MaximumWorkingPressure a bsdd:Property ;
+    rdfs:label "Maximum Working Pressure"@en ;
+    bsdd:definition "Maximum pressure that the object is manufactured to withstand."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:NominalAirFlowRate a bsdd:Property ;
+    rdfs:label "Nominal Air Flow Rate"@en ;
+    bsdd:definition "Nominal air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:NumberofBlades a bsdd:Property ;
+    rdfs:label "Number of Blades"@en ;
+    bsdd:definition "Number of blades."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:OpenPressureDrop a bsdd:Property ;
+    rdfs:label "Open Pressure Drop"@en ;
+    bsdd:definition "Total pressure drop across damper."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:Operation a bsdd:Property ;
+    rdfs:label "Operation"@en ;
+    bsdd:definition "The operational mechanism for the damper operation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:Orientation a bsdd:Property ;
+    rdfs:label "Orientation"@en ;
+    bsdd:definition "The intended orientation for the damper as specified by the manufacturer."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:RegeneratedSoundCurve a bsdd:Property ;
+    rdfs:label "Regene Rated Sound Curve"@en ;
+    bsdd:definition "Regenerated sound versus air flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:TemperatureRange a bsdd:Property ;
+    rdfs:label "Temperature Range"@en ;
+    bsdd:definition "Allowable maximum and minimum temperature."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+ex:TemperatureRating a bsdd:Property ;
+    rdfs:label "Temperature Rating"@en ;
+    bsdd:definition "[[Temperature]] rating."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DamperTypeCommon .
+
+pset:Pset_DamperTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_DamperTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DamperTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Damper Type Common"@en ;
+    bsdd:definition "Damper type common attributes."@en .
+

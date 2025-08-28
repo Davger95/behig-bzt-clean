@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FiberMode a bsdd:Property ;
+    rdfs:label "Fiber Mode"@en ;
+    bsdd:definition "Indicates the fiber mode."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+ex:NumberOfFibers a bsdd:Property ;
+    rdfs:label "Number of Fibers"@en ;
+    bsdd:definition "Indicates the number of fibers in the single tube or cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+ex:NumberOfMultiModeFibers a bsdd:Property ;
+    rdfs:label "Number of Multi Mode Fibers"@en ;
+    bsdd:definition "Total number of multi-mode fibers in the optical fiber cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+ex:NumberOfSingleModeFibers a bsdd:Property ;
+    rdfs:label "Number of Single Mode Fibers"@en ;
+    bsdd:definition "Total number of single-mode fibers in the optical fiber cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+ex:NumberOfTubes a bsdd:Property ;
+    rdfs:label "Number of Tube S"@en ;
+    bsdd:definition "Number of fiber tubes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+ex:OpticalCableStructure a bsdd:Property ;
+    rdfs:label "Optical Cable Structure"@en ;
+    bsdd:definition "Distinguishes between different structures of an optical fiber cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeOpticalCableSegment .
+
+pset:Pset_CableSegmentTypeOpticalCableSegment a bsdd:PropertySet ;
+    rdfs:label "Pset_CableSegmentTypeOpticalCableSegment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeOpticalCableSegment> a bsdd:Class ;
+    rdfs:label "Property Set: Cable Segment Type Optical Cable Segment"@en ;
+    bsdd:definition "Properties of optical cables segments. This property set is applicable to a type or occurrence of [[IfcCableSegment]] with predefined type OPTICALCABLESEGMENT."@en .
+

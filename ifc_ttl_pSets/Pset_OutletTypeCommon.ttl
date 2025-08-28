@@ -1,0 +1,32 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:IsPluggableOutlet a bsdd:Property ;
+    rdfs:label "Is Plug Gable Outlet"@en ;
+    bsdd:definition "Indication of whether the outlet accepts a loose plug connection (= TRUE) or whether it is directly connected (= FALSE) or whether the form of connection has not yet been determined (= [[UNKNOWN]])."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_OutletTypeCommon> ;
+    bsdd:propertySet pset:Pset_OutletTypeCommon .
+
+ex:NumberOfSockets a bsdd:Property ;
+    rdfs:label "Number of Sockets"@en ;
+    bsdd:definition "The number of sockets that may be connected. In case of inconsistency, sockets defined on ports take precedence."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_OutletTypeCommon> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_OutletTypeCommon .
+
+ex:Status a bsdd:Property ;
+    rdfs:label "Status"@en ;
+    bsdd:definition "[[Status]] of the element, predominately used in renovation or retrofitting projects. The status can be assigned to as 'New' - element designed as new addition, 'Existing' - element exists and remains, 'Demolish' - element existed but is to be demolished, 'Temporary' - element will exists only temporary (like a temporary support structure)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_OutletTypeCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_OutletTypeCommon .
+
+pset:Pset_OutletTypeCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_OutletTypeCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_OutletTypeCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Outlet Type Common"@en ;
+    bsdd:definition "Common properties for different outlet types."@en .
+

@@ -1,0 +1,7 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CommunicationsApplianceTypeIntelligentPeriphe> a bsdd:Class ;
+    rdfs:label "Property Set: Communications Appliance Type Intelligent Peripheral"@en ;
+    bsdd:definition "Properties common to a intelligent peripheral. This property set is applied to a type or occurrence of [[IfcCommunicationsAppliance]] with predefined type of INTELLIGENT_PERIPHERAL."@en .
+

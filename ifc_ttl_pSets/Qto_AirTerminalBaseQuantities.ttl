@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:GrossWeight a bsdd:Property ;
+    rdfs:label "Gross Weight"@en ;
+    bsdd:definition "Total Gross [[Weight]] of the object without any add-on parts and not taking into account possible processing features (cut-out's, etc.) or openings and recesses."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_AirTerminalBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_AirTerminalBaseQuantities .
+
+ex:Perimeter a bsdd:Property ;
+    rdfs:label "Peri Meter"@en ;
+    bsdd:definition "[[Perimeter]] of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_AirTerminalBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_AirTerminalBaseQuantities .
+
+ex:TotalSurfaceArea a bsdd:Property ;
+    rdfs:label "Total Surface Area"@en ;
+    bsdd:definition "Total surface area of the element."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_AirTerminalBaseQuantities> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Qto_AirTerminalBaseQuantities .
+
+pset:Qto_AirTerminalBaseQuantities a bsdd:PropertySet ;
+    rdfs:label "Qto_AirTerminalBaseQuantities"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Qto_AirTerminalBaseQuantities> a bsdd:Class ;
+    rdfs:label "Quantity Set: Air Terminal Base Quantities"@en ;
+    bsdd:definition "Base quantities that are common to the definition of all types of air terminals."@en .
+

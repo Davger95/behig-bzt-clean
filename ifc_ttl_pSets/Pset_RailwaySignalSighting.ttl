@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:SignalSightingAchievableDistance a bsdd:Property ;
+    rdfs:label "Signal Sighting Achievable Distance"@en ;
+    bsdd:definition "Reading distance of the signal, which is achievable with the help of mitigation works."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalSightingAvailableDistance a bsdd:Property ;
+    rdfs:label "Signal Sighting Available Distance"@en ;
+    bsdd:definition "Reading distance of the signal without having any mitigation works."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalSightingCombinedWithRepeater a bsdd:Property ;
+    rdfs:label "Signal Sighting Combined with Repeater"@en ;
+    bsdd:definition "Combined reading distance for the signal and any associated repeaters."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalSightingMinimum a bsdd:Property ;
+    rdfs:label "Signal Sighting Minimum"@en ;
+    bsdd:definition "Minimal distance in which the signal has to be readable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalSightingPreferred a bsdd:Property ;
+    rdfs:label "Signal Sighting Preferred"@en ;
+    bsdd:definition "Preferred distance in which the signal shall be readable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalSightingRouteIndicator a bsdd:Property ;
+    rdfs:label "Signal Sighting Route Indicator"@en ;
+    bsdd:definition "Required reading distance for the route indicator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+ex:SignalViewingMinimumInFront a bsdd:Property ;
+    rdfs:label "Signal Viewing Minimum In Front"@en ;
+    bsdd:definition "Smallest distance where the signal has to be readable (for train very close to the signal)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_RailwaySignalSighting .
+
+pset:Pset_RailwaySignalSighting a bsdd:PropertySet ;
+    rdfs:label "Pset_RailwaySignalSighting"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_RailwaySignalSighting> a bsdd:Class ;
+    rdfs:label "Property Set: Railway Signal Sighting"@en ;
+    bsdd:definition "Properties that define information about signal sighting or visibility in railways. These properties are applicable to occurrences of [[IfcSignal]] and [[IfcSign]]."@en .
+

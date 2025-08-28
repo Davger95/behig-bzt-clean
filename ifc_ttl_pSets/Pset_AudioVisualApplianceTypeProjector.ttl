@@ -1,0 +1,54 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ProjectorType a bsdd:Property ;
+    rdfs:label "Projector Type"@en ;
+    bsdd:definition "Indicates the type of projector."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+ex:VideoCaptionMode a bsdd:Property ;
+    rdfs:label "Video Caption Mode"@en ;
+    bsdd:definition "Indicates video closed captioning modes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+ex:VideoResolutionHeight a bsdd:Property ;
+    rdfs:label "Video Resolution Height"@en ;
+    bsdd:definition "Indicates the number of vertical pixels (the largest native video resolution height)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+ex:VideoResolutionMode a bsdd:Property ;
+    rdfs:label "Video Resolution Mode"@en ;
+    bsdd:definition "Indicates video resolution modes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+ex:VideoResolutionWidth a bsdd:Property ;
+    rdfs:label "Video Resolution Width"@en ;
+    bsdd:definition "Indicates the number of horizontal pixels (the largest native video resolution width)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+ex:VideoScaleMode a bsdd:Property ;
+    rdfs:label "Video Scale Mode"@en ;
+    bsdd:definition "Indicates video scaling modes."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_AudioVisualApplianceTypeProjector .
+
+pset:Pset_AudioVisualApplianceTypeProjector a bsdd:PropertySet ;
+    rdfs:label "Pset_AudioVisualApplianceTypeProjector"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeProjector> a bsdd:Class ;
+    rdfs:label "Property Set: Audio Visual Appliance Type Projector"@en ;
+    bsdd:definition "An audio-visual projector is a device that projects video to a surface."@en .
+

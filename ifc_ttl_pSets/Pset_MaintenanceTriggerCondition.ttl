@@ -1,0 +1,40 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ConditionDisposalLevel a bsdd:Property ;
+    rdfs:label "Condition Disposal Level"@en ;
+    bsdd:definition "Condition that will trigger a disposal process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceTriggerCondition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionMaintenanceLevel a bsdd:Property ;
+    rdfs:label "Condition Maintenance Level"@en ;
+    bsdd:definition "Condition that will trigger maintenance"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceTriggerCondition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionReplacementLevel a bsdd:Property ;
+    rdfs:label "Condition Re Placement Level"@en ;
+    bsdd:definition "Condition that will trigger a replacement process"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceTriggerCondition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+ex:ConditionTargetPerformance a bsdd:Property ;
+    rdfs:label "Condition Target Performance"@en ;
+    bsdd:definition "Target condition of the asset"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceTriggerCondition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_MaintenanceTriggerCondition .
+
+pset:Pset_MaintenanceTriggerCondition a bsdd:PropertySet ;
+    rdfs:label "Pset_MaintenanceTriggerCondition"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MaintenanceTriggerCondition> a bsdd:Class ;
+    rdfs:label "Property Set: Maintenance Trigger Condition"@en ;
+    bsdd:definition "Trigger levels for an asset that has an inspection-based maintenance strategy"@en .
+

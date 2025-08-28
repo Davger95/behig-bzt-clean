@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:SetPointTemperature a bsdd:Property ;
+    rdfs:label "Set Point Temperature"@en ;
+    bsdd:definition "The temperature value to be sensed. Use IfcPropertyBoundedValue.SetPointValue to set the set point value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeTemperatureSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeTemperatureSensor .
+
+ex:TemperatureSensorType a bsdd:Property ;
+    rdfs:label "Temperature Sensor Type"@en ;
+    bsdd:definition "Enumeration that Identifies the types of temperature sensor that can be specified."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeTemperatureSensor> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SensorTypeTemperatureSensor .
+
+pset:Pset_SensorTypeTemperatureSensor a bsdd:PropertySet ;
+    rdfs:label "Pset_SensorTypeTemperatureSensor"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeTemperatureSensor> a bsdd:Class ;
+    rdfs:label "Property Set: Sensor Type Temperature Sensor"@en ;
+    bsdd:definition "A device that senses or detects temperature."@en .
+

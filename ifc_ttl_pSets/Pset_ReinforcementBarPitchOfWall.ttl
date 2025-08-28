@@ -1,0 +1,47 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BarAllocationType a bsdd:Property ;
+    rdfs:label "Bar Al Location Type"@en ;
+    bsdd:definition "Defines the type of the reinforcement bar allocation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfWall .
+
+ex:Description a bsdd:Property ;
+    rdfs:label "Description"@en ;
+    bsdd:definition "Optional description, provided for exchanging informative comments."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfWall .
+
+ex:HorizontalBarPitch a bsdd:Property ;
+    rdfs:label "Horizontal Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the horizontal bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfWall .
+
+ex:SpacingBarPitch a bsdd:Property ;
+    rdfs:label "Spacing Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the spacing bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfWall .
+
+ex:VerticalBarPitch a bsdd:Property ;
+    rdfs:label "Vertical Bar Pitch"@en ;
+    bsdd:definition "The pitch length of the vertical bar."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ReinforcementBarPitchOfWall .
+
+pset:Pset_ReinforcementBarPitchOfWall a bsdd:PropertySet ;
+    rdfs:label "Pset_ReinforcementBarPitchOfWall"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ReinforcementBarPitchOfWall> a bsdd:Class ;
+    rdfs:label "Property Set: Reinforcement Bar Pitch Of Wall"@en ;
+    bsdd:definition "The pitch length information of reinforcement bar with the wall."@en .
+

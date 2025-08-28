@@ -1,0 +1,61 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ICN60898 a bsdd:Property ;
+    rdfs:label "Icn60898"@en ;
+    bsdd:definition "The nominal breaking capacity in A for an MCB tested in accordance with the IEC 60898 series."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:ICS60898 a bsdd:Property ;
+    rdfs:label "Ics60898"@en ;
+    bsdd:definition "The service breaking capacity in A for an MCB tested in accordance with the IEC 60898 series."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:ICS60947 a bsdd:Property ;
+    rdfs:label "Ics60947"@en ;
+    bsdd:definition "The service breaking capacity in A for an object tested in accordance with the IEC 60947 series."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:ICU60947 a bsdd:Property ;
+    rdfs:label "Icu60947"@en ;
+    bsdd:definition "The ultimate breaking capacity in A for an object tested in accordance with the IEC 60947 series."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:NominalCurrents a bsdd:Property ;
+    rdfs:label "Nominal Currents"@en ;
+    bsdd:definition "A set of values providing information on available modules (chips) for setting the nominal current of the protective device."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:PowerLoss a bsdd:Property ;
+    rdfs:label "Power Loss"@en ;
+    bsdd:definition "The power loss in W."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+ex:VoltageLevel a bsdd:Property ;
+    rdfs:label "Voltage Level"@en ;
+    bsdd:definition "The voltage levels for which the data of the instance is valid. More than one value may be selected in the enumeration."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB .
+
+pset:Pset_ProtectiveDeviceBreakerUnitTypeMCB a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceBreakerUnitTypeMCB"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceBreakerUnitTypeMCB> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Breaker Unit Type Mcb"@en ;
+    bsdd:definition "A coherent set of attributes representing the breaking capacities of an MCB. Note - A protective device may be associated with different instances of this property set providing information related to different basic characteristics."@en .
+

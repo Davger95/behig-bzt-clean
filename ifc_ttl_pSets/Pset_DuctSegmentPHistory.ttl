@@ -1,0 +1,36 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AtmosphericPressure a bsdd:Property ;
+    rdfs:label "Atmospheric Pressure"@en ;
+    bsdd:definition "Ambient atmospheric pressure."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSegmentPHistory> ;
+    bsdd:propertySet pset:Pset_DuctSegmentPHistory .
+
+ex:FluidFlowLeakage a bsdd:Property ;
+    rdfs:label "Fluid Flow Leakage"@en ;
+    bsdd:definition "Volumetric leakage flow rate."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSegmentPHistory> ;
+    bsdd:propertySet pset:Pset_DuctSegmentPHistory .
+
+ex:LeakageCurveHistory a bsdd:Property ;
+    rdfs:label "Leakage Curve History"@en ;
+    bsdd:definition "[[Leakage]] per unit length curve versus working pressure. If a scalar is expressed then it represents [[LeakageClass]] which is flowrate per unit area at a specified pressure rating (e.g., ASHRAE Fundamentals 2001 34.16.)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSegmentPHistory> ;
+    bsdd:propertySet pset:Pset_DuctSegmentPHistory .
+
+ex:LossCoefficient a bsdd:Property ;
+    rdfs:label "Loss Coefficient"@en ;
+    bsdd:definition "Dimensionless loss coefficient used for calculating fluid resistance representing the ratio of total pressure loss to velocity pressure at a referenced cross-section."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSegmentPHistory> ;
+    bsdd:propertySet pset:Pset_DuctSegmentPHistory .
+
+pset:Pset_DuctSegmentPHistory a bsdd:PropertySet ;
+    rdfs:label "Pset_DuctSegmentPHistory"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DuctSegmentPHistory> a bsdd:Class ;
+    rdfs:label "Property Set: Duct Segment Phistory"@en ;
+    bsdd:definition "Duct segment performance history common attributes."@en .
+

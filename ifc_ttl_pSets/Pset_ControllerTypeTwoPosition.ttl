@@ -1,0 +1,39 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:ControlType a bsdd:Property ;
+    rdfs:label "Control Type"@en ;
+    bsdd:definition "The type controller, signal modification effected and applicable ports"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeTwoPosition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeTwoPosition .
+
+ex:Labels a bsdd:Property ;
+    rdfs:label "Labels"@en ;
+    bsdd:definition "Table mapping values to labels"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeTwoPosition> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ControllerTypeTwoPosition .
+
+ex:Polarity a bsdd:Property ;
+    rdfs:label "Polarity"@en ;
+    bsdd:definition "True indicates normal polarity; False indicates reverse polarity."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeTwoPosition> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_ControllerTypeTwoPosition .
+
+ex:Value a bsdd:Property ;
+    rdfs:label "Value"@en ;
+    bsdd:definition "The expected range and default value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeTwoPosition> ;
+    bsdd:propertySet pset:Pset_ControllerTypeTwoPosition .
+
+pset:Pset_ControllerTypeTwoPosition a bsdd:PropertySet ;
+    rdfs:label "Pset_ControllerTypeTwoPosition"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ControllerTypeTwoPosition> a bsdd:Class ;
+    rdfs:label "Property Set: Controller Type Two Position"@en ;
+    bsdd:definition "Properties for signal handling for an analog controller taking disparate valued multiple inputs and creating a single valued binary output."@en .
+

@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:BathType a bsdd:Property ;
+    rdfs:label "Bath Type"@en ;
+    bsdd:definition "The property enumeration defines the types of bath that may be specified within the property set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeBath> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeBath .
+
+ex:DrainSize a bsdd:Property ;
+    rdfs:label "Drain Size"@en ;
+    bsdd:definition "The size of the drain outlet connection from the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeBath> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeBath .
+
+ex:HasGrabHandles a bsdd:Property ;
+    rdfs:label "Has Grab Handles"@en ;
+    bsdd:definition "Indicates whether the bath is fitted with handles that provide assistance to a bather in entering or leaving the bath."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeBath> ;
+    bsdd:hasDataType "Boolean" ;
+    bsdd:propertySet pset:Pset_SanitaryTerminalTypeBath .
+
+pset:Pset_SanitaryTerminalTypeBath a bsdd:PropertySet ;
+    rdfs:label "Pset_SanitaryTerminalTypeBath"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SanitaryTerminalTypeBath> a bsdd:Class ;
+    rdfs:label "Property Set: Sanitary Terminal Type Bath"@en ;
+    bsdd:definition "Sanitary appliance for immersion of the human body or parts of it (BS6100)."@en .
+

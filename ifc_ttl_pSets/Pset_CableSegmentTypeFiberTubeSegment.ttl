@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FiberTubeColour a bsdd:Property ;
+    rdfs:label "Fiber Tube Colour"@en ;
+    bsdd:definition "Indicates the colour of a single fiber tube."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeFiberTubeSegment> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeFiberTubeSegment .
+
+ex:NumberOfFibers a bsdd:Property ;
+    rdfs:label "Number of Fibers"@en ;
+    bsdd:definition "Indicates the number of fibers in the single tube or cable."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeFiberTubeSegment> ;
+    bsdd:hasDataType "Integer" ;
+    bsdd:propertySet pset:Pset_CableSegmentTypeFiberTubeSegment .
+
+pset:Pset_CableSegmentTypeFiberTubeSegment a bsdd:PropertySet ;
+    rdfs:label "Pset_CableSegmentTypeFiberTubeSegment"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_CableSegmentTypeFiberTubeSegment> a bsdd:Class ;
+    rdfs:label "Property Set: Cable Segment Type Fiber Tube Segment"@en ;
+    bsdd:definition "Properties of Fiber tubes segments. This property set is applicable to a type or occurrence of [[IfcCableSegment]] with predefined type FIBERTUBESEGMENT."@en .
+

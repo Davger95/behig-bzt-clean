@@ -1,0 +1,89 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:FirstMullionOffset a bsdd:Property ;
+    rdfs:label "First Mullion Off Set"@en ;
+    bsdd:definition "Offset of the mullion centerline, measured along the x-axis of the window placement coordinate system. An offset value = 0.5 indicates that the mullion is positioned in the middle of the window."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:FirstTransomOffset a bsdd:Property ;
+    rdfs:label "First Transom Off Set"@en ;
+    bsdd:definition "Offset of the transom centerline, measured along the z-axis of the window placement coordinate system. An offset value = 0.5 indicates that the transom is positioned in the middle of the window."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:LiningDepth a bsdd:Property ;
+    rdfs:label "Lining Depth"@en ;
+    bsdd:definition "The depth of the lining."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:LiningOffset a bsdd:Property ;
+    rdfs:label "Lining Off Set"@en ;
+    bsdd:definition "Offset of the lining."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:LiningThickness a bsdd:Property ;
+    rdfs:label "Lining Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the lining."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:LiningToPanelOffsetX a bsdd:Property ;
+    rdfs:label "Lining to Panel Off Set X"@en ;
+    bsdd:definition "Offset between the lining and the panel, measured along the x-axis of the local placement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:LiningToPanelOffsetY a bsdd:Property ;
+    rdfs:label "Lining to Panel Off Set Y"@en ;
+    bsdd:definition "Offset between the lining and the panel, measured along the y-axis of the local placement."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:MullionThickness a bsdd:Property ;
+    rdfs:label "Mullion Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the mullion."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:SecondMullionOffset a bsdd:Property ;
+    rdfs:label "Second Mullion Off Set"@en ;
+    bsdd:definition "Offset of the mullion centerline for the second mullion, measured along the x-axis of the window placement co-ordinate system. An offset value = 0.666 indicates that the second mullion is positioned at two/third of the window."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:SecondTransomOffset a bsdd:Property ;
+    rdfs:label "Second Transom Off Set"@en ;
+    bsdd:definition "Offset of the transom centerline for the second transom, measured along the x-axis of the window placement co-ordinate system. An offset value = 0.666 indicates that the second transom is positioned at two/third of the window."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+ex:TransomThickness a bsdd:Property ;
+    rdfs:label "Transom Thickness"@en ;
+    bsdd:definition "[[Thickness]] of the transom."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_WindowLiningProperties .
+
+pset:Pset_WindowLiningProperties a bsdd:PropertySet ;
+    rdfs:label "Pset_WindowLiningProperties"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_WindowLiningProperties> a bsdd:Class ;
+    rdfs:label "Property Set: Window Lining Properties"@en ;
+    bsdd:definition "Properties of the window lining."@en .
+

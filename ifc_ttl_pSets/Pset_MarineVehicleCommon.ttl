@@ -1,0 +1,68 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AboveDeckProjectedWindEnd a bsdd:Property ;
+    rdfs:label "Above Deck Projected Wind End"@en ;
+    bsdd:definition "End on projected windage area above the main deck"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:AboveDeckProjectedWindSide a bsdd:Property ;
+    rdfs:label "Above Deck Projected Wind Side"@en ;
+    bsdd:definition "[[Side]] on projected windage area above the main deck"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:CargoDeadWeight a bsdd:Property ;
+    rdfs:label "Cargo Dead Weight"@en ;
+    bsdd:definition "[[Weight]] of (bulk) cargo carried"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:Displacement a bsdd:Property ;
+    rdfs:label "Dis Placement"@en ;
+    bsdd:definition "[[Weight]] of water displaced by the vessel"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:LaneMeters a bsdd:Property ;
+    rdfs:label "Lane Meter S"@en ;
+    bsdd:definition "[[Length]] of lanes accommodating vehicles on roll-on, roll-off vessels"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:LengthBetweenPerpendiculars a bsdd:Property ;
+    rdfs:label "Length Between Perpendiculars"@en ;
+    bsdd:definition "[[Length]] of vessel from rudder shaft to crossing point of the bow and the loaded waterline."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:VesselDepth a bsdd:Property ;
+    rdfs:label "Vessel Depth"@en ;
+    bsdd:definition "[[Depth]] of the vessel from the main deck to the keel."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+ex:VesselDraft a bsdd:Property ;
+    rdfs:label "Vessel Draft"@en ;
+    bsdd:definition "[[Depth]] of vessel from the waterline to the keel (LightShip, Ballasted, Maximum)"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_MarineVehicleCommon .
+
+pset:Pset_MarineVehicleCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_MarineVehicleCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_MarineVehicleCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Marine Vehicle Common"@en ;
+    bsdd:definition "Properties common to the definition of all occurrences of [[IfcTransportElement]] and types of IfcTransportElementType with the predefined type set to VEHICLEMARINE."@en .
+

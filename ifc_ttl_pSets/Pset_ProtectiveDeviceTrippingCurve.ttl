@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:TrippingCurve a bsdd:Property ;
+    rdfs:label "Tripping Curve"@en ;
+    bsdd:definition "A curve that establishes the release time of a tripping unit when a particular prospective current is applied.(1) Defining value is the Prospective [[Current]] which is a list of minimum 2 and maximum 16 numbers providing the currents in x In for points in the current/time log/log coordinate space. The curve is drawn as a straight line between two consecutive points.; (2) Defined value is a list of minimum 2 and maximum 16 numbers providing the release_time in s for points in the current/time log/log coordinate space. The curve is drawn as a straight line between two consecutive points. Note that a defined interpolation."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingCurve> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingCurve .
+
+ex:TrippingCurveType a bsdd:Property ;
+    rdfs:label "Tripping Curve Type"@en ;
+    bsdd:definition "The type of tripping curve that is represented by the property set."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingCurve> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_ProtectiveDeviceTrippingCurve .
+
+pset:Pset_ProtectiveDeviceTrippingCurve a bsdd:PropertySet ;
+    rdfs:label "Pset_ProtectiveDeviceTrippingCurve"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTrippingCurve> a bsdd:Class ;
+    rdfs:label "Property Set: Protective Device Tripping Curve"@en ;
+    bsdd:definition "Tripping curves are applied to thermal, thermal magnetic or MCB_RCD tripping units (i.e. tripping units having type property sets for thermal, thermal magnetic or MCB_RCD tripping defined). They are not applied to electronic tripping units."@en .
+

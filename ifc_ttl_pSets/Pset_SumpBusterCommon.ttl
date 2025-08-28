@@ -1,0 +1,19 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:TypeDesignation a bsdd:Property ;
+    rdfs:label "Type Designation"@en ;
+    bsdd:definition "[[Type]] designator for the element. The content depends on local standards. Eg. 'Bull nose', 'Half batter', 'Dropper', 'Chamfer' etc"@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SumpBusterCommon> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SumpBusterCommon .
+
+pset:Pset_SumpBusterCommon a bsdd:PropertySet ;
+    rdfs:label "Pset_SumpBusterCommon"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SumpBusterCommon> a bsdd:Class ;
+    rdfs:label "Property Set: Sump Buster Common"@en ;
+    bsdd:definition "Properties for a sump buster."@en .
+

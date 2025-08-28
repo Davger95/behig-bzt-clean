@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Depth a bsdd:Property ;
+    rdfs:label "Depth"@en ;
+    bsdd:definition "The depth of the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeTrench> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeTrench .
+
+ex:InvertLevel a bsdd:Property ;
+    rdfs:label "Invert Level"@en ;
+    bsdd:definition "Level of the lowest part of the cross section as measured from ground level."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeTrench> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeTrench .
+
+ex:Width a bsdd:Property ;
+    rdfs:label "Width"@en ;
+    bsdd:definition "The width of the object. Only given, if the object has constant thickness (prismatic)."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeTrench> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_DistributionChamberElementTypeTrench .
+
+pset:Pset_DistributionChamberElementTypeTrench a bsdd:PropertySet ;
+    rdfs:label "Pset_DistributionChamberElementTypeTrench"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_DistributionChamberElementTypeTrench> a bsdd:Class ;
+    rdfs:label "Property Set: Distribution Chamber Element Type Trench"@en ;
+    bsdd:definition "Excavation, the length of which greatly exceeds the width."@en .
+

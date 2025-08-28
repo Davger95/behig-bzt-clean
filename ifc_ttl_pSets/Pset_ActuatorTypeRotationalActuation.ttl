@@ -1,0 +1,26 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:RangeAngle a bsdd:Property ;
+    rdfs:label "Range Angle"@en ;
+    bsdd:definition "Indicates the maximum rotation the actuator must traverse."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeRotationalActuation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ActuatorTypeRotationalActuation .
+
+ex:Torque a bsdd:Property ;
+    rdfs:label "Torque"@en ;
+    bsdd:definition "Indicates the maximum close-off torque for the actuator."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeRotationalActuation> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_ActuatorTypeRotationalActuation .
+
+pset:Pset_ActuatorTypeRotationalActuation a bsdd:PropertySet ;
+    rdfs:label "Pset_ActuatorTypeRotationalActuation"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ActuatorTypeRotationalActuation> a bsdd:Class ;
+    rdfs:label "Property Set: Actuator Type Rotational Actuation"@en ;
+    bsdd:definition "Characteristics of rotational actuation of an actuator;Replaces Pset_RotationalActuator"@en .
+

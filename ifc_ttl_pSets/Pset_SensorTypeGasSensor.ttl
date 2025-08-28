@@ -1,0 +1,33 @@
+@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
+@prefix ex: <http://example.org/property/> .
+@prefix pset: <http://example.org/pset/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:CoverageArea a bsdd:Property ;
+    rdfs:label "Coverage Area"@en ;
+    bsdd:definition "The area that is covered by the object."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeGasSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeGasSensor .
+
+ex:GasDetected a bsdd:Property ;
+    rdfs:label "Gas Detected"@en ;
+    bsdd:definition "[[Identification]] of the gas that is being detected, according to chemical formula. For example, carbon monoxide is 'CO', carbon dioxide is 'CO2', oxygen is 'O2'."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeGasSensor> ;
+    bsdd:hasDataType "String" ;
+    bsdd:propertySet pset:Pset_SensorTypeGasSensor .
+
+ex:SetPointConcentration a bsdd:Property ;
+    rdfs:label "Set Point Concentration"@en ;
+    bsdd:definition "The concentration to be sensed. Use IfcPropertyBoundedValue.SetPointValue to set the set point value."@en ;
+    bsdd:domainClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeGasSensor> ;
+    bsdd:hasDataType "Real" ;
+    bsdd:propertySet pset:Pset_SensorTypeGasSensor .
+
+pset:Pset_SensorTypeGasSensor a bsdd:PropertySet ;
+    rdfs:label "Pset_SensorTypeGasSensor"@en .
+
+<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_SensorTypeGasSensor> a bsdd:Class ;
+    rdfs:label "Property Set: Sensor Type Gas Sensor"@en ;
+    bsdd:definition "A device that senses or detects gas."@en .
+
