@@ -1,1 +1,4 @@
 statements.trig
+
+__pycache__/
+*.pyc

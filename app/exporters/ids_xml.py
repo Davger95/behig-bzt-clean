@@ -1,9 +1,15 @@
 # app/exporters/ids_xml.py
 """
 IDS XML Exporter – kompatibel zu zwei Schemas:
-- Neu (aus deiner UI / Modellen):
+- Neu (aus UI/Modellen):
   spec.applicability_entities[0].ifcClass / .predefinedType
-  spec.requirements_properties[ {propertySet, baseName, uri, cardinality, restriction{simpleValue|enumerations|pattern}} ]
+  spec.requirements_properties[
+     {propertySet, baseName, uri, cardinality,
+      restriction{
+        simpleValue|enumerations|pattern|
+        minInclusive|minExclusive|maxInclusive|maxExclusive
+      }}
+  ]
 - Alt (Fallback):
   spec.applicability.entity.name / .predefinedType
   spec.requirements[ {type:'property', property{...}} ]
@@ -40,25 +46,58 @@ def _entity_facet(name_uri: Optional[str], predefined: Optional[str]) -> str:
     return "".join(parts)
 
 def _value_block_from_restriction(restr: Any) -> str:
-    """Support simpleValue / enumerations / pattern (nur 1 Variante ausgeben)."""
+    """
+    Unterstützt:
+      - simpleValue
+      - enumerations (List of simpleValue)
+      - pattern
+      - minInclusive / minExclusive / maxInclusive / maxExclusive
+    Priorität:
+      1) Range (min/max) falls vorhanden
+      2) enumerations
+      3) pattern
+      4) simpleValue
+    """
     if restr is None:
         return ""
     simple = _get(restr, "simpleValue") or _get(restr, "value")
     enums  = _get(restr, "enumerations")
     patt   = _get(restr, "pattern")
-    out: List[str] = []
-    if simple:
-        out.append("<value>"); out.append(_text("simpleValue", simple)); out.append("</value>")
+    minI   = _get(restr, "minInclusive")
+    minE   = _get(restr, "minExclusive")
+    maxI   = _get(restr, "maxInclusive")
+    maxE   = _get(restr, "maxExclusive")
+
+    # 1) Range
+    if any(x is not None and x != "" for x in [minI, minE, maxI, maxE]):
+        out: List[str] = ["<value>"]
+        if minI is not None and minI != "":
+            out.append(_text("minInclusive", minI))
+        if minE is not None and minE != "":
+            out.append(_text("minExclusive", minE))
+        if maxI is not None and maxI != "":
+            out.append(_text("maxInclusive", maxI))
+        if maxE is not None and maxE != "":
+            out.append(_text("maxExclusive", maxE))
+        out.append("</value>")
         return "".join(out)
+
+    # 2) Enumeration
     if isinstance(enums, list) and enums:
-        out.append("<value><list>")
+        out: List[str] = ["<value><list>"]
         for e in enums:
             out.append(_text("simpleValue", e))
         out.append("</list></value>")
         return "".join(out)
+
+    # 3) Pattern
     if patt:
-        out.append("<value>"); out.append(_text("pattern", patt)); out.append("</value>")
-        return "".join(out)
+        return "<value>" + _text("pattern", patt) + "</value>"
+
+    # 4) Simple
+    if simple:
+        return "<value>" + _text("simpleValue", simple) + "</value>"
+
     return ""
 
 def _property_facet(pset: Optional[str], base: Optional[str], uri: Optional[str],
@@ -100,7 +139,7 @@ def to_ids_xml(ids: Any) -> str:
         name = _get(spec, "name", title)
         ifc_schema = _get(spec, "ifcSchema") or _get(spec, "ifcVersion") or "IFC4X3_ADD2"
 
-        # --- Applicability: neu bevorzugt ---
+        # Applicability (neu bevorzugt)
         ent_uri = None
         predef  = None
         ents = _get(spec, "applicability_entities") or []
@@ -117,7 +156,7 @@ def to_ids_xml(ids: Any) -> str:
         out.append(_text("ifcVersion", ifc_schema))
         out.append(_entity_facet(ent_uri, predef))
 
-        # --- Requirements: neu bevorzugt ---
+        # Requirements (neu bevorzugt)
         reqs_out: List[str] = []
         rprops = _get(spec, "requirements_properties") or []
         if rprops:
