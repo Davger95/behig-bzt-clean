@@ -25,6 +25,7 @@
     .grid { display:grid; gap:8px; grid-template-columns: 1fr 1fr; }
     .warn { color:#a06500; }
     .row-compact { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .ok { color:#067306; }
   </style>
 </head>
 <body>
@@ -48,10 +49,14 @@
     <div class="col">
       <h3>2) Klassen (IFC & Referenzen)</h3>
       <div class="grid">
-        <input id="c_code" type="text" placeholder="Class Code (z.B. IfcRail)" />
+        <input id="c_code" type="text" placeholder="Class Code (z.B. WallFireReq)" />
         <input id="c_name" type="text" placeholder="Class Name (required)" />
-        <input id="c_type" type="text" placeholder="ClassType (z.B. Entity)" />
-        <input id="c_doc" type="text" placeholder="DocumentReference (URL empfohlen)" />
+        <input id="c_type" type="text" placeholder="ClassType (z.B. Class)" />
+        <input id="c_doc"  type="text" placeholder="DocumentReference (URL, required)" />
+      </div>
+      <div class="grid" style="margin-top:8px;">
+        <input id="c_usecase" type="text" placeholder="UseCase (URI oder Text, required)" />
+        <input id="c_doc2" type="text" placeholder="Weitere Referenz (optional)" />
       </div>
 
       <div class="row-compact" style="margin-top:8px;">
@@ -66,13 +71,13 @@
         <thead><tr><th>Code</th><th>Name</th><th>IFC Entities</th><th></th></tr></thead>
         <tbody></tbody>
       </table>
-      <p class="hint warn">Hinweis: <i>DocumentReference</i> sollte eine echte URL sein, sonst warnt bSDD.</p>
+      <p class="hint warn">Hinweis: <i>DocumentReference</i> ist Pflicht je Klasse und sollte eine echte URL sein.</p>
     </div>
   </div>
 
   <div class="row" style="margin-top:16px;">
     <div class="col">
-      <h3>3) Properties</h3>
+      <h3>3) Properties (GLOBAL)</h3>
       <div class="grid">
         <input id="p_code" type="text" placeholder="Property Code" />
         <input id="p_name" type="text" placeholder="Property Name (required)" />
@@ -89,14 +94,16 @@
         <input id="p_dim" type="text" placeholder="Dimension (optional)" />
         <input id="p_uri" type="text" placeholder="OwnedUri (optional)" />
       </div>
-      <label class="mini">AllowedValues (CSV) <input id="p_av" type="text" placeholder="A,B,C" /></label>
+      <label class="mini">AllowedValues (CSV, global) <input id="p_av" type="text" placeholder="A,B,C" /></label>
       <div class="grid">
-        <input id="p_min" type="text" placeholder="MinValue (optional)" />
-        <input id="p_max" type="text" placeholder="MaxValue (optional)" />
+        <input id="p_min" type="text" placeholder="Global MinInclusive (optional)" />
+        <input id="p_max" type="text" placeholder="Global MaxInclusive (optional)" />
       </div>
+      <label class="mini">Global Pattern (Regex) <input id="p_pattern" type="text" placeholder="^([A-Z]{2}\\d{3})$" /></label>
+      <label class="mini">DocumentReference (URL, optional) <input id="p_doc" type="text" placeholder="https://…" /></label>
       <div class="right"><button id="add_prop" type="button">Add Property</button></div>
       <table id="tbl_props">
-        <thead><tr><th>Code</th><th>Name</th><th>DataType</th><th>Allowed / Min–Max</th><th></th></tr></thead>
+        <thead><tr><th>Code</th><th>Name</th><th>DataType</th><th>Allowed / Min–Max / Pattern</th><th></th></tr></thead>
         <tbody></tbody>
       </table>
 
@@ -105,29 +112,44 @@
     </div>
 
     <div class="col">
-      <h3>4) ClassProperties</h3>
+      <h3>4) ClassProperties (OVERRIDES)</h3>
       <div class="grid">
         <select id="cp_class_sel"></select>
         <select id="cp_prop_sel"></select>
-        <input id="cp_pset" type="text" placeholder="PropertySet" />
+        <select id="cp_pset_sel"><option value="">-- Load Psets via class --</option></select>
         <select id="cp_req"><option value="true">Required</option><option value="false">Optional</option></select>
-        <input id="cp_cons" type="text" placeholder="Constraints (optional)" />
+      </div>
+      <div class="grid" style="margin-top:8px;">
+        <input id="cp_av_override" type="text" placeholder="AllowedValuesOverride (CSV, subset of global)" />
+        <input id="cp_min_override" type="text" placeholder="MinInclusiveOverride (optional)" />
+        <input id="cp_max_override" type="text" placeholder="MaxInclusiveOverride (optional)" />
+        <input id="cp_pattern_override" type="text" placeholder="PatternOverride (Regex)" />
+      </div>
+      <div class="grid" style="margin-top:8px;">
+        <select id="cp_layer">
+          <option value="">Layer…</option>
+          <option>Harmonised</option>
+          <option>Domain</option>
+          <option>Organisational</option>
+        </select>
+        <input id="cp_remark" type="text" placeholder="Remark / Reference (optional)" />
       </div>
       <div class="right"><button id="add_cp" type="button">Add ClassProperty</button></div>
       <table id="tbl_cp">
-        <thead><tr><th>Class (Code)</th><th>Property (Code)</th><th>PSet</th><th>Required</th><th></th></tr></thead>
+        <thead><tr><th>Class</th><th>Property</th><th>PSet</th><th>Req</th><th></th></tr></thead>
         <tbody></tbody>
       </table>
-      <p class="hint">Dropdowns stellen sicher, dass ClassCode/PropertyCode auf oben Angelegtes zeigen.</p>
+      <p class="hint">Overrides müssen enger als globale Constraints sein (Subset / Min-Max eingeschränkt / Pattern gültig).</p>
     </div>
   </div>
 
   <div class="col" style="margin-top:16px;">
-    <h3>5) Export</h3>
+    <h3>5) Export & Publish</h3>
     <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
       <button id="btn_validate" type="button">Validate</button>
       <button id="btn_export" type="button">Export (save)</button>
       <button id="btn_download" type="button">Download (.json)</button>
+      <button id="btn_publish" type="button" class="light">Publish to GraphDB</button>
     </div>
     <div id="msg" class="hint"></div>
     <div id="errs"></div>
@@ -184,8 +206,6 @@ const UNITS = [
 "N·m²/rad","Ohm·m","Pa·s","A·m²","A·m²/(J·s)","ft·lbs/sec","GJ/yr","kJ/(kg·K)","m/(N·m²)","m²·K/W",
 "Pa·√m","ppmv","W/(m²·K)","W/(m²·K²)","W/(m·K)","Fps","kWh/(m²·a)","l/m","Wh/°C"
 ];
-
-
 /* ===== State ===== */
 const classes = [];
 const props = [];
@@ -196,6 +216,9 @@ let ifcCache = []; // [{label, uri, graph}]
 function v(id){ return (document.getElementById(id).value||"").trim(); }
 function nv(id){ const x=v(id); return x===""?null:x; }
 function splitCSV(s){ return (s||"").split(",").map(x=>x.trim()).filter(Boolean); }
+function selectedOptionData(selectEl){
+  return Array.from(selectEl.selectedOptions).map(o=>({ text:o.textContent, value:o.value, graph:o.dataset.graph }));
+}
 function selectedTexts(selectEl){
   return Array.from(selectEl.selectedOptions).map(o=>o.textContent.split(" — ")[0] || o.textContent);
 }
@@ -247,27 +270,24 @@ function buildPayload(){
 (function seedLanguages(){
   const sel = document.getElementById("lang");
   sel.innerHTML = LANGS.map(l=>`<option value="${l.IsoCode}">${l.IsoCode} — ${l.Name}</option>`).join("");
-  sel.value = "en"; // default
+  sel.value = "en";
 })();
-
 (function seedUnits(){
   const dl = document.getElementById("unitsList");
   dl.innerHTML = (UNITS || []).map(u=>`<option value="${u}"></option>`).join("");
 })();
 
-/* ===== IFC entities loader (used for RelatedIfcEntityNamesList) ===== */
+/* ===== IFC entities loader ===== */
 async function loadIfcEntitiesIntoMulti(){
   const btn = document.getElementById("btn_load_ifc");
   const sel = document.getElementById("ifc_multi");
   try{
     btn.disabled = true; btn.textContent = "Loading…";
-    // Use the existing backend endpoint that serves IFC classes:
     const res = await fetch("/ifc-entities");
-    const j = await res.json(); // expected: [{label, uri, graph}]
+    const j = await res.json(); // [{label, uri, graph}]
     ifcCache = Array.isArray(j) ? j : [];
-    // Sort by label for nicer UX
     ifcCache.sort((a,b)=> (a.label||"").localeCompare(b.label||""));
-    sel.innerHTML = ifcCache.map(x=>`<option value="${x.uri}">${x.label}</option>`).join("");
+    sel.innerHTML = ifcCache.map(x=>`<option value="${x.uri}" data-graph="${x.graph}">${x.label}</option>`).join("");
     btn.textContent = `Loaded ${ifcCache.length}`;
   }catch(e){
     console.error(e);
@@ -277,22 +297,28 @@ async function loadIfcEntitiesIntoMulti(){
     btn.disabled = false;
   }
 }
-// Load on button click (kept as you had)
 document.getElementById("btn_load_ifc").addEventListener("click", loadIfcEntitiesIntoMulti);
-// Also load automatically on page load (as requested)
 window.addEventListener("DOMContentLoaded", loadIfcEntitiesIntoMulti);
 
 /* ===== Add rows ===== */
 document.getElementById("add_class").addEventListener("click", ()=>{
+  if (!v("c_doc")) { alert("DocumentReference ist Pflicht (URL)."); return; }
+  if (!v("c_usecase")) { alert("UseCase ist Pflicht."); return; }
+
   const sel = document.getElementById("ifc_multi");
-  const chosen = selectedTexts(sel); // list of IFC entity names
+  const chosen = selectedTexts(sel);
+  const chosenData = selectedOptionData(sel);
+  const first = chosenData[0] || {value:null, graph:null};
   const c = {
     Code: v("c_code"), Name: v("c_name"), ClassType: v("c_type"),
     DocumentReference: v("c_doc"),
-    RelatedIfcEntityNamesList: chosen
+    UseCases: [ v("c_usecase") ].filter(Boolean),
+    ExtraReference: nv("c_doc2"),
+    RelatedIfcEntityNamesList: chosen,
+    IfcUri: first.value, IfcGraph: first.graph
   };
   classes.push(c); render(); refreshSelectors();
-  ["c_code","c_name","c_type","c_doc"].forEach(id=>document.getElementById(id).value="");
+  ["c_code","c_name","c_type","c_doc","c_usecase","c_doc2"].forEach(id=>document.getElementById(id).value="");
   sel.selectedIndex = -1;
 });
 
@@ -302,38 +328,75 @@ document.getElementById("add_prop").addEventListener("click", ()=>{
     Units: splitCSV(v("p_unit")),
     Dimension: v("p_dim"), OwnedUri: v("p_uri"),
     AllowedValues: splitCSV(v("p_av")),
-    MinInclusive: nv("p_min"), MaxInclusive: nv("p_max")
+    MinInclusive: nv("p_min"), MaxInclusive: nv("p_max"),
+    Pattern: nv("p_pattern"),
+    DocumentReference: nv("p_doc")
   };
   props.push(p); render(); refreshSelectors();
-  ["p_code","p_name","p_dtype","p_unit","p_dim","p_uri","p_av","p_min","p_max"].forEach(id=>document.getElementById(id).value="");
+  ["p_code","p_name","p_dtype","p_unit","p_dim","p_uri","p_av","p_min","p_max","p_pattern","p_doc"].forEach(id=>document.getElementById(id).value="");
 });
 
+async function loadPsetsForSelectedClass(){
+  const cs = document.getElementById("cp_class_sel").value;
+  const cls = classes.find(x=>x.Code===cs);
+  const psetSel = document.getElementById("cp_pset_sel");
+  if (!cls || !cls.IfcUri || !cls.IfcGraph){
+    psetSel.innerHTML = '<option value="">-- No IFC context on class --</option>';
+    return;
+  }
+  try{
+    const qp = new URLSearchParams({ class_uri: cls.IfcUri, graph_uri: cls.IfcGraph });
+    const res = await fetch(`/ifc-psets?${qp.toString()}`);
+    const j = await res.json();
+    const items = (j.psets||[]);
+    if (!items.length){
+      psetSel.innerHTML = '<option value="">-- (no psets) --</option>';
+    } else {
+      psetSel.innerHTML = items.map(x=>`<option value="${x.uri}">${x.label}</option>`).join("");
+    }
+  }catch(e){
+    console.error(e);
+    psetSel.innerHTML = '<option value="">-- failed to load psets --</option>';
+  }
+}
+document.getElementById("cp_class_sel").addEventListener("change", loadPsetsForSelectedClass);
+
 document.getElementById("add_cp").addEventListener("click", ()=>{
+  if (!v("cp_layer")) { alert("Layer ist Pflicht für ClassProperty."); return; }
   const cp = {
     ClassCode: document.getElementById("cp_class_sel").value,
     PropertyCode: document.getElementById("cp_prop_sel").value,
-    PropertySet: v("cp_pset"),
+    PropertySet: document.getElementById("cp_pset_sel").value || "",
     IsRequired: (document.getElementById("cp_req").value==="true"),
-    Constraints: v("cp_cons")
+    AllowedValuesOverride: splitCSV(v("cp_av_override")),
+    MinInclusiveOverride: nv("cp_min_override"),
+    MaxInclusiveOverride: nv("cp_max_override"),
+    PatternOverride: nv("cp_pattern_override"),
+    Remark: nv("cp_remark"),
+    Layer: v("cp_layer")
   };
   cprops.push(cp); render();
-  ["cp_pset","cp_cons"].forEach(id=>document.getElementById(id).value="");
+  ["cp_av_override","cp_min_override","cp_max_override","cp_pattern_override","cp_remark","cp_layer"].forEach(id=>document.getElementById(id).value="");
 });
 
 /* ===== Export buttons ===== */
-document.getElementById("btn_validate").addEventListener("click", async()=>{
+async function validateNow(){
   const msg = document.getElementById("msg"); msg.textContent="Validating…";
   const res = await fetch("/export/bsdd/validate", {
     method:"POST", headers:{ "content-type":"application/json" },
     body: JSON.stringify(buildPayload())
   });
   const j = await res.json();
-  showErrors(j.errors||[]);
-  msg.textContent = j.ok ? "Valid ✅" : "Invalid ⚠️";
+  const errors = j.errors||[];
+  showErrors(errors);
+  msg.textContent = j.ok ? "Valid ✅" : `Invalid ⚠️ (${errors.length} errors)`;
   if (j.ok){ document.getElementById("out").innerHTML = `<pre>${JSON.stringify(buildPayload(), null, 2)}</pre>`; }
-});
+  return j.ok;
+}
+document.getElementById("btn_validate").addEventListener("click", validateNow);
 
 document.getElementById("btn_export").addEventListener("click", async()=>{
+  const ok = await validateNow(); if (!ok) return;
   const msg = document.getElementById("msg"); msg.textContent="Exporting…";
   const res = await fetch("/export/bsdd", {
     method:"POST", headers:{ "content-type":"application/json" },
@@ -346,6 +409,7 @@ document.getElementById("btn_export").addEventListener("click", async()=>{
 });
 
 document.getElementById("btn_download").addEventListener("click", async()=>{
+  const ok = await validateNow(); if (!ok) return;
   const res = await fetch("/export/bsdd/download", {
     method:"POST", headers:{ "content-type":"application/json" },
     body: JSON.stringify(buildPayload())
@@ -358,7 +422,77 @@ document.getElementById("btn_download").addEventListener("click", async()=>{
   document.body.appendChild(a); a.click(); a.remove();
 });
 
+/* ===== Publish to GraphDB ===== */
+document.getElementById("btn_publish").addEventListener("click", async()=>{
+  const msg = document.getElementById("msg"); msg.textContent="Publishing to GraphDB…";
+  const org = v("org");
+  const dict = v("code");
+  if (!org){ alert("OrganizationCode ist Pflicht."); return; }
+  if (!dict){ alert("DictionaryCode ist Pflicht."); return; }
+  // einfache UI-Checks für Klassenpflichtfelder
+  for (const c of classes){
+    if (!c.DocumentReference){ alert(`Klasse ${c.Code}: DocumentReference ist Pflicht.`); return; }
+    if (!c.UseCases || !c.UseCases.length){ alert(`Klasse ${c.Code}: UseCase ist Pflicht.`); return; }
+  }
+
+  try{
+    // 1) Properties anlegen
+    for (const p of props){
+      const body = { dictionaryCode: dict, source: org, property: p };
+      const res = await fetch("/graphdb/register-property", {
+        method:"POST", headers:{ "content-type":"application/json" },
+        body: JSON.stringify(body)
+      });
+      if (!res.ok){ throw new Error("register-property failed"); }
+    }
+
+    // 2) ClassProperties anlegen (vererbe Klasse: UseCases + DocumentReference)
+    for (const cp of cprops){
+      const cls = classes.find(x=>x.Code===cp.ClassCode);
+      if (!cls || !cls.IfcUri){ throw new Error(`ClassProperty ${cp.PropertyCode}: fehlender IFC-Kontext (Klasse ${cp.ClassCode})`); }
+      const payload = {
+        classUri: cls.IfcUri,
+        dictionaryCode: dict,
+        propertyCode: cp.PropertyCode,
+        psetUri: cp.PropertySet || null,
+        isRequired: !!cp.IsRequired,
+        layer: cp.Layer || "Organisational",
+        useCases: (cls.UseCases||[]).slice(),
+        norms: [ cls.DocumentReference ].filter(Boolean),
+        overrides: {
+          allowedValues: cp.AllowedValuesOverride||null,
+          minInclusive: cp.MinInclusiveOverride||null,
+          maxInclusive: cp.MaxInclusiveOverride||null,
+          pattern: cp.PatternOverride||null
+        },
+        source: org
+      };
+      const res = await fetch("/graphdb/register-classproperty", {
+        method:"POST", headers:{ "content-type":"application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok){
+        const t = await res.text();
+        throw new Error(`register-classproperty failed: ${t}`);
+      }
+    }
+
+    msg.innerHTML = '<span class="ok">Publish erfolgreich ✓</span>';
+  }catch(e){
+    console.error(e);
+    msg.textContent = `Publish fehlgeschlagen: ${e.message||e}`;
+  }
+});
+
+function render(){ renderTable("#tbl_classes", classes); renderTable("#tbl_props", props); renderTable("#tbl_cp", cprops); }
+function refreshSelectors(){
+  const cs = document.getElementById("cp_class_sel");
+  const ps = document.getElementById("cp_prop_sel");
+  cs.innerHTML = classes.map(c=>`<option value="${c.Code||""}">${(c.Code||"")} — ${(c.Name||"")}</option>`).join("");
+  ps.innerHTML = props.map(p=>`<option value="${p.Code||""}">${(p.Code||"")} — ${(p.Name||"")}</option>`).join("");
+}
 render(); refreshSelectors();
 </script>
 </body>
 </html>
+

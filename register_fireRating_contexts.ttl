@@ -1,0 +1,44 @@
+@prefix ex:   <http://example.org/propdict#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Kontext 1: Normbasiert (SIA)
+<http://example.org/classprop/IfcDoor/FireRating_SIA> a ex:ClassProperty ;
+  ex:ofClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor> ;
+  ex:appliesProperty <http://example.org/property/fire/FireRating> ;
+  ex:isRequired true ;
+  dct:created "2025-09-01"^^xsd:date ;
+  ex:source "SIA" ;
+  ex:norm "SIA 183" ;
+  ex:useCase "Brandverhalten nach SIA 183 dokumentieren" ;
+  ex:catalogueLayer <http://example.org/propdict#Domain> .
+
+# Kontext 2: Produktkontext
+<http://example.org/classprop/IfcDoor/FireRating_Product> a ex:ClassProperty ;
+  ex:ofClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor> ;
+  ex:appliesProperty <http://example.org/property/fire/FireRating> ;
+  ex:isRequired false ;
+  dct:created "2025-09-01"^^xsd:date ;
+  ex:source "ProductData" ;
+  ex:useCase "Produktdatenblatt von Türaufbau erfassen" ;
+  ex:catalogueLayer <http://example.org/propdict#Organisational> .
+
+# Kontext 3: Behördenvorgabe
+<http://example.org/classprop/IfcDoor/FireRating_Approval> a ex:ClassProperty ;
+  ex:ofClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor> ;
+  ex:appliesProperty <http://example.org/property/fire/FireRating> ;
+  ex:isRequired true ;
+  dct:created "2025-09-01"^^xsd:date ;
+  ex:source "ApprovalProcess" ;
+  ex:useCase "Feuerschutzanforderungen für Baueingabe" ;
+  ex:catalogueLayer <http://example.org/propdict#Domain> .
+
+# Kontext 4: Planung / Entwurf
+<http://example.org/classprop/IfcDoor/FireRating_Design> a ex:ClassProperty ;
+  ex:ofClass <https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/IfcDoor> ;
+  ex:appliesProperty <http://example.org/property/fire/FireRating> ;
+  ex:isRequired false ;
+  dct:created "2025-09-01"^^xsd:date ;
+  ex:source "DesignPhase" ;
+  ex:useCase "Vorentwurfsmodell mit Brandschutzinfo ergänzen" ;
+  ex:catalogueLayer <http://example.org/propdict#Domain> .
