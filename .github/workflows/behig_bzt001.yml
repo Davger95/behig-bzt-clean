@@ -2,8 +2,6 @@ name: BehiG BZT_001 Ramp Slope Validation
 
 on:
   push:
-    paths:
-      - "incoming_ifc/**/*"
   workflow_dispatch:
 
 jobs:
