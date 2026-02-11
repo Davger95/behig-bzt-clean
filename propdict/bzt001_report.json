@@ -1,0 +1,15 @@
+{
+  "violations": [
+    {
+      "ramp_uri": "http://linkedbuildingdata.net/ifc/resources20260211_092158/IfcRamp_2328",
+      "slope_max": "0.373419",
+      "isCovered_effective": "false",
+      "limit": "0.10",
+      "status": "FAIL",
+      "rule": "BZT_001_RampenPruefung",
+      "reason": "Slope exceeds limit (covered<=0.12, uncovered<=0.10).",
+      "obj_code": "OBJ_HB_551"
+    }
+  ],
+  "target_obj_code": "OBJ_HB_551"
+}
