@@ -1,0 +1,184 @@
+@prefix behig: <http://example.org/BehiG_metrics/> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# BehiG derived metrics vocabulary (Graph 4)
+# - Intended to annotate IFC ABox individuals (e.g., IfcRamp nodes)
+# - SHACL validates these values, no geometry math in SHACL
+# Conventions:
+# - Slopes are ratios: 0.10 = 10%
+# - Length units are meters (m)
+# - Use xsd:decimal for numeric stability in SHACL engines
+#################################################################
+
+behig: a owl:Ontology ;
+  rdfs:label "BehiG derived metrics vocabulary"@en ;
+  rdfs:comment "Derived metrics for barrier-free ramp checks (BZT_001). Values are computed outside SHACL and attached to IFC instances in RDF."@en .
+
+############################
+# Covered / uncovered status
+############################
+
+behig:isCovered_classification a owl:DatatypeProperty ;
+  rdfs:label "covered by classification"@en ;
+  rdfs:comment "True if a trusted classification or explicit attribute indicates the ramp is covered."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:isCovered_geometry a owl:DatatypeProperty ;
+  rdfs:label "covered by geometry"@en ;
+  rdfs:comment "True if geometry-based analysis indicates the ramp lies under a roof element."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:isCovered_effective a owl:DatatypeProperty ;
+  rdfs:label "covered effective"@en ;
+  rdfs:comment "Final covered decision used for validation. Typically classification takes precedence over geometry."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:covered_mismatch a owl:DatatypeProperty ;
+  rdfs:label "covered mismatch"@en ;
+  rdfs:comment "True if classification-based and geometry-based covered assessment disagree."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:covered_mismatch_severity a owl:DatatypeProperty ;
+  rdfs:label "covered mismatch severity"@en ;
+  rdfs:comment "Policy hint for reporting. Suggested controlled values: \"WARN\" or \"FAIL\"."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:string .
+
+#####################################
+# Longitudinal slope (ratio, not %)
+#####################################
+
+behig:slope_max a owl:DatatypeProperty ;
+  rdfs:label "maximum longitudinal slope (ratio)"@en ;
+  rdfs:comment "Maximum longitudinal slope along walking direction. Ratio, e.g. 0.10 = 10%."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+behig:slope_mean a owl:DatatypeProperty ;
+  rdfs:label "mean longitudinal slope (ratio)"@en ;
+  rdfs:comment "Mean longitudinal slope along walking direction. Ratio, e.g. 0.10 = 10%."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+behig:slope_is_constant a owl:DatatypeProperty ;
+  rdfs:label "slope is constant"@en ;
+  rdfs:comment "True if longitudinal slope variation is within tolerance across the ramp."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:slope_variation_max a owl:DatatypeProperty ;
+  rdfs:label "maximum slope variation (ratio)"@en ;
+  rdfs:comment "Maximum deviation of local longitudinal slope from the reference slope. Ratio."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+behig:slope_computation_method a owl:DatatypeProperty ;
+  rdfs:label "slope computation method"@en ;
+  rdfs:comment "Identifier of the computation approach, e.g. \"mesh_plane_fit\", \"axis_sample\", \"centerline_sample\"."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:string .
+
+############################
+# Crossfall (ratio, not %)
+############################
+
+behig:crossfall_max a owl:DatatypeProperty ;
+  rdfs:label "maximum crossfall (ratio)"@en ;
+  rdfs:comment "Maximum transverse slope across ramp width. Ratio."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+behig:crossfall_exists a owl:DatatypeProperty ;
+  rdfs:label "crossfall exists"@en ;
+  rdfs:comment "True if crossfall exceeds tolerance and is therefore present."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+#####################################
+# Clearance metrics (meters)
+#####################################
+
+behig:clear_width_min_m a owl:DatatypeProperty ;
+  rdfs:label "minimum clear width (m)"@en ;
+  rdfs:comment "Minimum clear width orthogonal to walking direction, in meters."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+behig:clear_height_min_m a owl:DatatypeProperty ;
+  rdfs:label "minimum clear height (m)"@en ;
+  rdfs:comment "Minimum clear height or clearance above the ramp, in meters."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:decimal .
+
+############################
+# Walking direction metadata
+############################
+
+behig:walking_direction_known a owl:DatatypeProperty ;
+  rdfs:label "walking direction known"@en ;
+  rdfs:comment "True if a reliable walking direction could be determined for slope and width computations."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:boolean .
+
+behig:walking_direction_source a owl:DatatypeProperty ;
+  rdfs:label "walking direction source"@en ;
+  rdfs:comment "How walking direction was determined. Suggested values: \"axis\", \"placement\", \"principal_component\", \"unknown\"."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:string .
+
+#############################################
+# Optional: derived landing segments (Graph 4)
+#############################################
+
+behig:LandingSegment a owl:Class ;
+  rdfs:label "Landing segment"@en ;
+  rdfs:comment "A derived segment representing a near-horizontal landing area along a single-element IfcRamp."@en .
+
+behig:hasLandingSegment a owl:ObjectProperty ;
+  rdfs:label "has landing segment"@en ;
+  rdfs:comment "Links a ramp instance to one or more derived landing segment nodes."@en ;
+  rdfs:domain owl:Thing ;
+  rdfs:range behig:LandingSegment .
+
+behig:segment_index a owl:DatatypeProperty ;
+  rdfs:label "segment index"@en ;
+  rdfs:comment "Index of the landing segment (0-based or 1-based, define in implementation and keep consistent)."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:integer .
+
+behig:segment_is_horizontal a owl:DatatypeProperty ;
+  rdfs:label "segment is horizontal"@en ;
+  rdfs:comment "True if the derived landing segment is within horizontal tolerance."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:boolean .
+
+behig:segment_slope_max a owl:DatatypeProperty ;
+  rdfs:label "segment maximum slope (ratio)"@en ;
+  rdfs:comment "Maximum longitudinal slope within the landing segment. Ratio."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:decimal .
+
+behig:segment_length_along_path_m a owl:DatatypeProperty ;
+  rdfs:label "segment length along path (m)"@en ;
+  rdfs:comment "Length of the landing segment along the inferred walking path, in meters."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:decimal .
+
+behig:segment_clear_width_min_m a owl:DatatypeProperty ;
+  rdfs:label "segment minimum clear width (m)"@en ;
+  rdfs:comment "Minimum clear width of the landing segment, in meters."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:decimal .
+
+behig:segment_clear_height_min_m a owl:DatatypeProperty ;
+  rdfs:label "segment minimum clear height (m)"@en ;
+  rdfs:comment "Minimum clear height of the landing segment, in meters."@en ;
+  rdfs:domain behig:LandingSegment ;
+  rdfs:range xsd:decimal .

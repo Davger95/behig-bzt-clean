@@ -1,0 +1,59 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix ifc:   <http://standards.buildingsmart.org/IFC/DEV/IFC4/ADD2_TC1/OWL#> .
+@prefix behig: <http://example.org/BehiG_metrics/> .
+
+behig:BZT_001_IfcRamp_SlopeShape
+  a sh:NodeShape ;
+  sh:targetClass ifc:IfcRamp ;
+
+  sh:sparql [
+    a sh:SPARQLConstraint ;
+    sh:message "BZT_001: Missing behig:slope_max for this IfcRamp (required for slope validation)."@en ;
+    sh:select """
+      PREFIX behig: <http://example.org/BehiG_metrics/>
+
+      SELECT $this WHERE {
+        FILTER NOT EXISTS {
+          GRAPH <urn:behig:metrics> { $this behig:slope_max ?s . }
+        }
+      }
+    """ ;
+  ] ;
+
+  sh:sparql [
+    a sh:SPARQLConstraint ;
+    sh:message "BZT_001: Missing behig:isCovered_effective for this IfcRamp (required to choose 10% vs 12%)."@en ;
+    sh:select """
+      PREFIX behig: <http://example.org/BehiG_metrics/>
+
+      SELECT $this WHERE {
+        FILTER NOT EXISTS {
+          GRAPH <urn:behig:metrics> { $this behig:isCovered_effective ?c . }
+        }
+      }
+    """ ;
+  ] ;
+
+  sh:sparql [
+    a sh:SPARQLConstraint ;
+    sh:message "BZT_001: Ramp slope exceeds limit (covered: <= 0.12, uncovered: <= 0.10)."@en ;
+    sh:select """
+      PREFIX behig: <http://example.org/BehiG_metrics/>
+      PREFIX xsd:   <http://www.w3.org/2001/XMLSchema#>
+
+      SELECT $this WHERE {
+        GRAPH <urn:behig:metrics> {
+          $this behig:slope_max ?slope ;
+                behig:isCovered_effective ?covered .
+        }
+
+        BIND(xsd:decimal(?slope) AS ?s)
+
+        FILTER (
+          ( ?covered = true  && ?s > 0.12 ) ||
+          ( ?covered = false && ?s > 0.10 )
+        )
+      }
+    """ ;
+  ] .
