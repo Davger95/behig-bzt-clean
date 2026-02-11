@@ -1,0 +1,6 @@
+[submodule "EXPRESStoOWL"]
+	path = EXPRESStoOWL
+	url = https://github.com/Merkmalservice/EXPRESStoOWL.git
+[submodule "IFCtoRDF"]
+	path = IFCtoRDF
+	url = https://github.com/Merkmalservice/IFCtoRDF.git
