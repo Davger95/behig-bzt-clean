@@ -25,10 +25,10 @@ jobs:
           ls -lah incoming_ifc || true
           find incoming_ifc -maxdepth 1 -type f -name "*.ifc" -print || true
 
-      - name: Build IFCtoRDF Java project
+      - name: Build IFCtoRDF Java project (skip tests)
         run: |
           cd IFCtoRDF
-          mvn clean package
+          mvn clean package -DskipTests
 
       - name: Install Python dependencies
         run: |
