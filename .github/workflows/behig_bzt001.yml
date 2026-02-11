@@ -1,0 +1,71 @@
+name: BehiG BZT_001 Ramp Slope Validation
+
+on:
+  push:
+    paths:
+      - "incoming_ifc/**.ifc"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: self-hosted
+
+    steps:
+        - name: Checkout
+          uses: actions/checkout@v4
+          with:
+          submodules: recursive
+
+      
+
+      - name: Show incoming IFC files
+        run: |
+          ls -lah incoming_ifc || true
+          find incoming_ifc -maxdepth 1 -type f -name "*.ifc" -print || true
+
+      - name: Convert IFC to RDF (ABox) and import into GraphDB
+        run: |
+          set -e
+          DATE=$(date +%Y%m%d_%H%M%S)
+
+          IFC_FILE=$(find incoming_ifc -maxdepth 1 -type f -name "*.ifc" | head -n 1)
+          echo "Using IFC file: $IFC_FILE"
+
+          cd IFCtoRDF
+          java -jar target/ifctordf-0.5-SNAPSHOT-shaded.jar "../$IFC_FILE" "../artifacts/ifc_model_$DATE.ttl"
+
+          echo "Clearing old model graph..."
+          curl -s -X POST -H "Content-Type: application/sparql-update" \
+            --data 'CLEAR GRAPH <urn:behig:ifc:model>' \
+            http://localhost:7200/repositories/ifc4x3_ADD2/statements
+
+          echo "Importing new model graph..."
+          curl -s -X POST -H "Content-Type: text/turtle" \
+            --data-binary @../artifacts/ifc_model_$DATE.ttl \
+            "http://localhost:7200/repositories/ifc4x3_ADD2/rdf-graphs/service?graph=urn:behig:ifc:model"
+
+      - name: Compute metrics + run rule evaluation + write report
+        run: |
+          set -e
+          DATE=$(date +%Y%m%d_%H%M%S)
+
+          cd propdict
+          python3 compute_ramp_metrics.py
+
+          # Expect the script to write bzt001_report.json in current dir
+          if [ -f bzt001_report.json ]; then
+            cp bzt001_report.json "../reports/bzt001_report_$DATE.json"
+          fi
+
+          if [ -f missing_selector_report.json ]; then
+            cp missing_selector_report.json "../reports/missing_selector_report_$DATE.json"
+          fi
+
+      - name: Upload reports as artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: behig-bzt001-reports
+          path: |
+            reports/*.json
+            artifacts/*.ttl
+
