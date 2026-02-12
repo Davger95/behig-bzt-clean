@@ -330,5 +330,10 @@ def main(ifc_path: str):
     else:
         print(f"BZT_001: PASS. Report: {out_path}")
 
+import sys
 if __name__ == "__main__":
-    main("/home/davger95/propdict-project/IFCtoRDF/Ifc_Input/TestIfcRampBehiG.ifc")
+    if len(sys.argv) > 1:
+        main(sys.argv[1])
+    else:
+        raise RuntimeError("Please provide an IFC file path as argument.")
+
