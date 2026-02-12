@@ -291,4 +291,153 @@ def compute_slope_ratio_top_surface(
 
     w = max(3, int(0.02 * n))
 
-    lo_slice = z_sorted_by_t[max(0]()
+    lo_slice = z_sorted_by_t[max(0, i_lo - w): min(n, i_lo + w)]
+    hi_slice = z_sorted_by_t[max(0, i_hi - w): min(n, i_hi + w)]
+    if not lo_slice or not hi_slice:
+        raise RuntimeError("Empty slice when computing robust z endpoints.")
+
+    z_lo = statistics.median(lo_slice)
+    z_hi = statistics.median(hi_slice)
+
+    slope = abs((z_hi - z_lo) / dt)
+    return float(slope), direction_source
+
+
+def compute_slope_max_ratio_from_mesh_legacy(
+    verts_xyz: List[Tuple[float, float, float]],
+    nbins: int = 40,
+    min_dt: float = 1e-6,
+) -> Tuple[float, str]:
+    """
+    Your original approach (kept as fallback):
+      1) PCA axis from ALL vertices XY
+      2) project -> t
+      3) bin -> median z
+      4) take max abs(dz/dt) between bins
+    This can be inflated by vertical faces/end caps, hence fallback only.
+    """
+    xy = [(x, y) for (x, y, z) in verts_xyz]
+    vx, vy = _principal_axis_xy(xy)
+    direction_source = "pca_xy_legacy"
+
+    tz = []
+    for x, y, z in verts_xyz:
+        t = x * vx + y * vy
+        tz.append((t, z))
+
+    t_values = [t for (t, z) in tz]
+    tmin, tmax = min(t_values), max(t_values)
+    span = tmax - tmin
+    if span <= min_dt:
+        raise RuntimeError("Ramp projection span too small to compute slope.")
+
+    bin_w = span / nbins
+    bins: List[List[float]] = [[] for _ in range(nbins)]
+    for t, z in tz:
+        idx = int((t - tmin) / bin_w)
+        if idx < 0:
+            idx = 0
+        if idx >= nbins:
+            idx = nbins - 1
+        bins[idx].append(z)
+
+    samples: List[Tuple[float, float]] = []
+    for i, zs in enumerate(bins):
+        if not zs:
+            continue
+        t_center = tmin + (i + 0.5) * bin_w
+        z_med = statistics.median(zs)
+        samples.append((t_center, z_med))
+
+    if len(samples) < 3:
+        raise RuntimeError("Not enough binned samples to compute slope.")
+
+    slope_max = 0.0
+    for (t1, z1), (t2, z2) in zip(samples[:-1], samples[1:]):
+        dt = t2 - t1
+        if abs(dt) <= min_dt:
+            continue
+        slope = abs((z2 - z1) / dt)
+        if slope > slope_max:
+            slope_max = slope
+
+    return float(slope_max), direction_source
+
+
+# -------------------------
+# Graph insertion
+# -------------------------
+
+def insert_metrics(ramp_uri: str, slope_max: float, walking_direction_source: str):
+    slope_str = f"{slope_max:.6f}".rstrip("0").rstrip(".") if slope_max is not None else "0"
+
+    update = f"""
+    INSERT DATA {{
+      GRAPH <{GRAPH_METRICS}> {{
+        <{ramp_uri}>
+          behig:slope_max "{slope_str}"^^xsd:decimal ;
+          behig:slope_is_constant "true"^^xsd:boolean ;
+          behig:crossfall_exists "false"^^xsd:boolean ;
+          behig:clear_width_min_m "2.50"^^xsd:decimal ;
+          behig:clear_height_min_m "2.50"^^xsd:decimal ;
+          behig:isCovered_geometry "false"^^xsd:boolean ;
+          behig:isCovered_effective "false"^^xsd:boolean ;
+          behig:walking_direction_known "true"^^xsd:boolean ;
+          behig:walking_direction_source "{walking_direction_source}"^^xsd:string .
+      }}
+    }}
+    """
+    sparql_update(update)
+
+
+def main(ifc_path: str):
+    ifc = ifcopenshell.open(ifc_path)
+
+    ramps = ifc.by_type("IfcRamp")
+    print(f"Found {len(ramps)} IfcRamp elements")
+
+    for ramp in ramps:
+        global_id = ramp.GlobalId
+        print(f"Processing IfcRamp GlobalId={global_id}")
+
+        ramp_uri = resolve_ramp_uri_by_globalid(global_id)
+        print(f"  RDF URI = {ramp_uri}")
+
+        verts, faces = _mesh_vertices_and_faces_world(ramp)
+
+        try:
+            slope_max, dir_source = compute_slope_ratio_top_surface(verts, faces)
+            print(f"  Computed slope_max (ratio) [TOP SURFACE] = {slope_max}")
+        except Exception as e:
+            # Do not crash workflow: fallback to legacy
+            print(f"  WARNING: top-surface slope failed, falling back to legacy method. Reason: {e}")
+            slope_max, dir_source = compute_slope_max_ratio_from_mesh_legacy(verts)
+            print(f"  Computed slope_max (ratio) [LEGACY] = {slope_max}")
+
+        delete_existing_metrics(ramp_uri)
+        insert_metrics(ramp_uri, slope_max=slope_max, walking_direction_source=dir_source)
+        print("  Metrics inserted")
+
+    violations = validate_bzt001_slope()
+
+    import json
+    out_path = "bzt001_report.json"
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump({"violations": violations}, f, indent=2)
+
+    if violations:
+        print(f"BZT_001: FAIL ({len(violations)} ramp(s) violated). Report: {out_path}")
+        for v in violations:
+            print(
+                f"  - {v['ramp_uri']} slope={v['slope_max']} "
+                f"covered={v['isCovered_effective']} limit={v['limit']}"
+            )
+    else:
+        print(f"BZT_001: PASS. Report: {out_path}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1].strip():
+        main(sys.argv[1])
+    else:
+        raise RuntimeError("Please provide an IFC file path as argument.")
