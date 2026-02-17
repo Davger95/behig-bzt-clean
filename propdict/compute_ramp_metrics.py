@@ -53,38 +53,6 @@ def sparql_update(update: str):
     r.raise_for_status()
 
 
-def _triangle_normal(a, b, c) -> Tuple[float, float, float]:
-    ax, ay, az = a
-    bx, by, bz = b
-    cx, cy, cz = c
-    ux, uy, uz = (bx - ax, by - ay, bz - az)
-    vx, vy, vz = (cx - ax, cy - ay, cz - az)
-    nx = uy * vz - uz * vy
-    ny = uz * vx - ux * vz
-    nz = ux * vy - uy * vx
-    n = math.sqrt(nx * nx + ny * ny + nz * nz)
-    if n == 0.0:
-        return (0.0, 0.0, 0.0)
-    return (nx / n, ny / n, nz / n)
-
-
-def _percentile(sorted_vals: List[float], p: float) -> float:
-    if not sorted_vals:
-        raise RuntimeError("Empty list in percentile()")
-    if p <= 0.0:
-        return sorted_vals[0]
-    if p >= 1.0:
-        return sorted_vals[-1]
-    n = len(sorted_vals)
-    x = (n - 1) * p
-    i = int(math.floor(x))
-    j = int(math.ceil(x))
-    if i == j:
-        return sorted_vals[i]
-    t = x - i
-    return sorted_vals[i] * (1.0 - t) + sorted_vals[j] * t
-
-
 def validate_bzt001_slope() -> list[dict]:
     """
     Logic:
@@ -162,53 +130,34 @@ def delete_existing_metrics(ramp_uri: str):
 
 
 # -------------------------
-# Geometry / slope computation
+# Geometry helpers
 # -------------------------
 
-def _normalize2(vx: float, vy: float) -> Tuple[float, float]:
-    n = math.sqrt(vx * vx + vy * vy)
+def _triangle_normal(a, b, c) -> Tuple[float, float, float]:
+    ax, ay, az = a
+    bx, by, bz = b
+    cx, cy, cz = c
+    ux, uy, uz = (bx - ax, by - ay, bz - az)
+    vx, vy, vz = (cx - ax, cy - ay, cz - az)
+    nx = uy * vz - uz * vy
+    ny = uz * vx - ux * vz
+    nz = ux * vy - uy * vx
+    n = math.sqrt(nx * nx + ny * ny + nz * nz)
     if n == 0.0:
-        return 1.0, 0.0
-    return vx / n, vy / n
+        return (0.0, 0.0, 0.0)
+    return (nx / n, ny / n, nz / n)
 
 
-def _principal_axis_xy(points: List[Tuple[float, float]]) -> Tuple[float, float]:
-    """
-    2D PCA major axis from XY points without numpy.
-    Returns normalized (vx, vy).
-    """
-    if len(points) < 3:
-        return 1.0, 0.0
-
-    mx = sum(p[0] for p in points) / len(points)
-    my = sum(p[1] for p in points) / len(points)
-
-    a = 0.0  # var(x)
-    b = 0.0  # cov(x,y)
-    c = 0.0  # var(y)
-    for x, y in points:
-        dx = x - mx
-        dy = y - my
-        a += dx * dx
-        b += dx * dy
-        c += dy * dy
-    a /= len(points)
-    b /= len(points)
-    c /= len(points)
-
-    disc = math.sqrt((a - c) * (a - c) + 4.0 * b * b)
-    lam1 = (a + c + disc) / 2.0  # largest
-
-    if abs(b) > 1e-12:
-        vx = lam1 - c
-        vy = b
-    else:
-        if a >= c:
-            vx, vy = 1.0, 0.0
-        else:
-            vx, vy = 0.0, 1.0
-
-    return _normalize2(vx, vy)
+def _triangle_area(a, b, c) -> float:
+    ax, ay, az = a
+    bx, by, bz = b
+    cx, cy, cz = c
+    ux, uy, uz = (bx - ax, by - ay, bz - az)
+    vx, vy, vz = (cx - ax, cy - ay, cz - az)
+    cxp = uy * vz - uz * vy
+    cyp = uz * vx - ux * vz
+    czp = ux * vy - uy * vx
+    return 0.5 * math.sqrt(cxp * cxp + cyp * cyp + czp * czp)
 
 
 def _mesh_vertices_and_faces_world(element) -> Tuple[List[Tuple[float, float, float]], List[Tuple[int, int, int]]]:
@@ -238,69 +187,109 @@ def _mesh_vertices_and_faces_world(element) -> Tuple[List[Tuple[float, float, fl
     return v, f
 
 
-def compute_slope_ratio_top_surface(
+# -------------------------
+# Slope computation (authority-grade)
+# - slope from triangle normals (exact)
+# - ignore tiny triangles (mesh artifacts)
+# -------------------------
+
+def compute_slope_top_surface_from_normals(
     verts_xyz: List[Tuple[float, float, float]],
     faces_tri: List[Tuple[int, int, int]],
     normal_z_threshold: float = 0.7,
-    p_lo: float = 0.05,
-    p_hi: float = 0.95,
-) -> Tuple[float, str]:
+    area_min_m2: float = 0.02,   # ignore tiny triangles (tune if needed)
+) -> Tuple[float, str, float]:
     """
-    Robust slope estimate from upward-facing triangles only.
-    Helps avoid vertical end caps / side faces inflating the slope.
+    Returns:
+      slope_max_filtered, source, slope_max_raw
+
+    For each upward-facing triangle:
+      slope_ratio = sqrt(nx^2 + ny^2) / |nz|  (tan(theta))
+    Then:
+      slope_max_raw = max over all top triangles
+      slope_max_filtered = max over top triangles with area >= area_min_m2
     """
-    top_idx = set()
+    slope_max_raw = 0.0
+    slope_max_filtered = 0.0
+    used_any = False
 
     for i0, i1, i2 in faces_tri:
         a = verts_xyz[i0]
         b = verts_xyz[i1]
         c = verts_xyz[i2]
+
         nx, ny, nz = _triangle_normal(a, b, c)
-        if nz >= normal_z_threshold:
-            top_idx.add(i0)
-            top_idx.add(i1)
-            top_idx.add(i2)
+        if nz < normal_z_threshold:
+            continue
 
-    if len(top_idx) < 10:
-        raise RuntimeError("Too few top-surface vertices after normal filtering.")
+        if abs(nz) < 1e-12:
+            continue
 
-    top_verts = [verts_xyz[i] for i in top_idx]
+        used_any = True
+        slope = math.sqrt(nx * nx + ny * ny) / abs(nz)
 
-    xy = [(x, y) for (x, y, z) in top_verts]
-    vx, vy = _principal_axis_xy(xy)
-    direction_source = "top_surface_pca_xy"
+        if slope > slope_max_raw:
+            slope_max_raw = slope
 
-    tz = []
-    for x, y, z in top_verts:
-        t = x * vx + y * vy
-        tz.append((t, z))
-    tz.sort(key=lambda x: x[0])
+        area = _triangle_area(a, b, c)
+        if area >= area_min_m2:
+            if slope > slope_max_filtered:
+                slope_max_filtered = slope
 
-    t_sorted = [t for (t, z) in tz]
-    z_sorted_by_t = [z for (t, z) in tz]
+    if not used_any:
+        raise RuntimeError("No usable top-surface triangles found for slope computation (check normal_z_threshold).")
 
-    t_lo = _percentile(t_sorted, p_lo)
-    t_hi = _percentile(t_sorted, p_hi)
-    dt = t_hi - t_lo
-    if dt <= 1e-6:
-        raise RuntimeError("Projection span too small on top surface.")
+    # If everything got filtered out (rare), fall back to raw rather than crashing.
+    if slope_max_filtered == 0.0 and slope_max_raw > 0.0:
+        slope_max_filtered = slope_max_raw
 
-    n = len(tz)
-    i_lo = max(0, int((n - 1) * p_lo))
-    i_hi = min(n - 1, int((n - 1) * p_hi))
+    return float(slope_max_filtered), "top_surface_normals_area_filtered", float(slope_max_raw)
 
-    w = max(3, int(0.02 * n))
 
-    lo_slice = z_sorted_by_t[max(0, i_lo - w): min(n, i_lo + w)]
-    hi_slice = z_sorted_by_t[max(0, i_hi - w): min(n, i_hi + w)]
-    if not lo_slice or not hi_slice:
-        raise RuntimeError("Empty slice when computing robust z endpoints.")
+# -------------------------
+# Legacy slope fallback (kept to avoid workflow crashes)
+# -------------------------
 
-    z_lo = statistics.median(lo_slice)
-    z_hi = statistics.median(hi_slice)
+def _normalize2(vx: float, vy: float) -> Tuple[float, float]:
+    n = math.sqrt(vx * vx + vy * vy)
+    if n == 0.0:
+        return 1.0, 0.0
+    return vx / n, vy / n
 
-    slope = abs((z_hi - z_lo) / dt)
-    return float(slope), direction_source
+
+def _principal_axis_xy(points: List[Tuple[float, float]]) -> Tuple[float, float]:
+    if len(points) < 3:
+        return 1.0, 0.0
+
+    mx = sum(p[0] for p in points) / len(points)
+    my = sum(p[1] for p in points) / len(points)
+
+    a = 0.0
+    b = 0.0
+    c = 0.0
+    for x, y in points:
+        dx = x - mx
+        dy = y - my
+        a += dx * dx
+        b += dx * dy
+        c += dy * dy
+    a /= len(points)
+    b /= len(points)
+    c /= len(points)
+
+    disc = math.sqrt((a - c) * (a - c) + 4.0 * b * b)
+    lam1 = (a + c + disc) / 2.0
+
+    if abs(b) > 1e-12:
+        vx = lam1 - c
+        vy = b
+    else:
+        if a >= c:
+            vx, vy = 1.0, 0.0
+        else:
+            vx, vy = 0.0, 1.0
+
+    return _normalize2(vx, vy)
 
 
 def compute_slope_max_ratio_from_mesh_legacy(
@@ -308,14 +297,6 @@ def compute_slope_max_ratio_from_mesh_legacy(
     nbins: int = 40,
     min_dt: float = 1e-6,
 ) -> Tuple[float, str]:
-    """
-    Your original approach (kept as fallback):
-      1) PCA axis from ALL vertices XY
-      2) project -> t
-      3) bin -> median z
-      4) take max abs(dz/dt) between bins
-    This can be inflated by vertical faces/end caps, hence fallback only.
-    """
     xy = [(x, y) for (x, y, z) in verts_xyz]
     vx, vy = _principal_axis_xy(xy)
     direction_source = "pca_xy_legacy"
@@ -365,11 +346,58 @@ def compute_slope_max_ratio_from_mesh_legacy(
 
 
 # -------------------------
+# Coverage computation (IfcSlab above ramp)
+# -------------------------
+
+def bbox_xyz(verts):
+    xs = [v[0] for v in verts]
+    ys = [v[1] for v in verts]
+    zs = [v[2] for v in verts]
+    return (min(xs), max(xs)), (min(ys), max(ys)), (min(zs), max(zs))
+
+
+def boxes_overlap_1d(a_min, a_max, b_min, b_max, tol=0.0):
+    return (a_min - tol) <= b_max and (b_min - tol) <= a_max
+
+
+def is_ramp_covered_by_slabs(ifc, ramp_verts, gap_min=0.05, gap_max=2.0, xy_tol=0.02):
+    (rx0, rx1), (ry0, ry1), (_rz0, rz1) = bbox_xyz(ramp_verts)
+    ramp_top_z = rz1
+
+    for slab in ifc.by_type("IfcSlab"):
+        try:
+            slab_verts, _ = _mesh_vertices_and_faces_world(slab)
+        except Exception:
+            continue
+
+        (sx0, sx1), (sy0, sy1), (sz0, _sz1) = bbox_xyz(slab_verts)
+
+        if not boxes_overlap_1d(rx0, rx1, sx0, sx1, tol=xy_tol):
+            continue
+        if not boxes_overlap_1d(ry0, ry1, sy0, sy1, tol=xy_tol):
+            continue
+
+        # slab bottom above ramp top within gap window
+        if (ramp_top_z + gap_min) < sz0 < (ramp_top_z + gap_max):
+            return True
+
+    return False
+
+
+# -------------------------
 # Graph insertion
 # -------------------------
 
-def insert_metrics(ramp_uri: str, slope_max: float, walking_direction_source: str):
+def insert_metrics(
+    ramp_uri: str,
+    slope_max: float,
+    walking_direction_source: str,
+    covered_geometry: bool,
+    covered_effective: bool,
+):
     slope_str = f"{slope_max:.6f}".rstrip("0").rstrip(".") if slope_max is not None else "0"
+    cov_geom_str = "true" if covered_geometry else "false"
+    cov_eff_str = "true" if covered_effective else "false"
 
     update = f"""
     INSERT DATA {{
@@ -380,8 +408,8 @@ def insert_metrics(ramp_uri: str, slope_max: float, walking_direction_source: st
           behig:crossfall_exists "false"^^xsd:boolean ;
           behig:clear_width_min_m "2.50"^^xsd:decimal ;
           behig:clear_height_min_m "2.50"^^xsd:decimal ;
-          behig:isCovered_geometry "false"^^xsd:boolean ;
-          behig:isCovered_effective "false"^^xsd:boolean ;
+          behig:isCovered_geometry "{cov_geom_str}"^^xsd:boolean ;
+          behig:isCovered_effective "{cov_eff_str}"^^xsd:boolean ;
           behig:walking_direction_known "true"^^xsd:boolean ;
           behig:walking_direction_source "{walking_direction_source}"^^xsd:string .
       }}
@@ -405,17 +433,35 @@ def main(ifc_path: str):
 
         verts, faces = _mesh_vertices_and_faces_world(ramp)
 
+        # --- Slope ---
         try:
-            slope_max, dir_source = compute_slope_ratio_top_surface(verts, faces)
-            print(f"  Computed slope_max (ratio) [TOP SURFACE] = {slope_max}")
+            slope_max, slope_source, slope_raw = compute_slope_top_surface_from_normals(
+                verts,
+                faces,
+                normal_z_threshold=0.7,
+                area_min_m2=0.02,
+            )
+            print(f"  slope_max_filtered = {slope_max:.6f} ({slope_max*100:.2f}%)")
+            print(f"  slope_max_raw      = {slope_raw:.6f} ({slope_raw*100:.2f}%)")
+            dir_source = slope_source
         except Exception as e:
-            # Do not crash workflow: fallback to legacy
-            print(f"  WARNING: top-surface slope failed, falling back to legacy method. Reason: {e}")
+            print(f"  WARNING: normal-based slope failed, falling back to legacy. Reason: {e}")
             slope_max, dir_source = compute_slope_max_ratio_from_mesh_legacy(verts)
-            print(f"  Computed slope_max (ratio) [LEGACY] = {slope_max}")
+            print(f"  slope_max_legacy   = {slope_max:.6f} ({slope_max*100:.2f}%)")
+
+        # --- Coverage ---
+        covered_geom = is_ramp_covered_by_slabs(ifc, verts, gap_min=0.05, gap_max=2.0, xy_tol=0.02)
+        covered_effective = covered_geom
+        print(f"  Covered (geometry) = {covered_geom}")
 
         delete_existing_metrics(ramp_uri)
-        insert_metrics(ramp_uri, slope_max=slope_max, walking_direction_source=dir_source)
+        insert_metrics(
+            ramp_uri,
+            slope_max=slope_max,
+            walking_direction_source=dir_source,
+            covered_geometry=covered_geom,
+            covered_effective=covered_effective,
+        )
         print("  Metrics inserted")
 
     violations = validate_bzt001_slope()

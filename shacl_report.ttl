@@ -1,0 +1,9 @@
+HTTP/1.1 500 
+Cache-Control: no-store
+Server: GraphDB/10.4.2 RDF4J/4.3.8
+Content-Type: text/plain;charset=UTF-8
+Content-Length: 40
+Date: Thu, 22 Jan 2026 11:38:47 GMT
+Connection: close
+
+Internal Server Error (HTTP status 500)
