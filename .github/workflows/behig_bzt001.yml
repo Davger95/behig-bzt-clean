@@ -120,6 +120,10 @@ jobs:
           DATE=$(date +%Y%m%d_%H%M%S)
           IFC_FILE="${{ steps.pick_ifc.outputs.ifc_file }}"
 
+          rm -f propdict/bzt001_report.json || true
+          rm -f propdict/missing_selector_report.json || true
+          rm -f reports/*.json || true
+          
           cd propdict
           python3 compute_ramp_metrics.py "../$IFC_FILE"
 
