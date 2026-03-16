@@ -8,11 +8,10 @@ import ifcopenshell
 import ifcopenshell.geom
 import requests
 
-GRAPHDB_QUERY = "http://localhost:7200/repositories/ifc4x3_ADD2"
-GRAPHDB_UPDATE = "http://localhost:7200/repositories/ifc4x3_ADD2/statements"
-
-GRAPH_IFC = "urn:behig:model"
-GRAPH_METRICS = "urn:behig:metrics"
+GRAPHDB_QUERY = os.getenv("GRAPHDB_QUERY", "http://localhost:7200/repositories/ifc4x3_ADD2")
+GRAPHDB_UPDATE = os.getenv("GRAPHDB_UPDATE", "http://localhost:7200/repositories/ifc4x3_ADD2/statements")
+GRAPH_IFC = os.getenv("GRAPH_IFC", "urn:behig:model")
+GRAPH_METRICS = os.getenv("GRAPH_METRICS", "urn:behig:metrics")
 
 PREFIXES = """
 PREFIX ifc: <http://standards.buildingsmart.org/IFC/DEV/IFC4/ADD2_TC1/OWL#>
