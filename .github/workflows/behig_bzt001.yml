@@ -35,7 +35,6 @@ jobs:
           ls -lah incoming_ifc || true
           find incoming_ifc -maxdepth 1 -type f -name "*.ifc" -print || true
 
-          # If manual input provided, use it (must exist in repo checkout)
           if [ -n "${{ github.event.inputs.ifc_path }}" ]; then
             IFC_FILE="${{ github.event.inputs.ifc_path }}"
             if [ ! -f "$IFC_FILE" ]; then
@@ -43,7 +42,6 @@ jobs:
               exit 1
             fi
           else
-            # Auto-pick first IFC in incoming_ifc/
             IFC_FILE="$(find incoming_ifc -maxdepth 1 -type f -name "*.ifc" | sort | head -n 1 || true)"
             if [ -z "$IFC_FILE" ]; then
               echo "::error::No IFC file found in incoming_ifc/"
@@ -57,7 +55,63 @@ jobs:
       - name: Install Python dependencies
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install ifcopenshell
+          python3 -m pip install ifcopenshell requests
+
+      - name: Build IFCtoRDF Java project (skip tests)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd IFCtoRDF
+          mvn -v
+          mvn clean package -DskipTests
+
+      - name: Convert IFC to RDF (ABox) and import into GraphDB
+        shell: bash
+        run: |
+          set -euo pipefail
+          DATE=$(date +%Y%m%d_%H%M%S)
+          IFC_FILE="${{ steps.pick_ifc.outputs.ifc_file }}"
+          MODEL_GRAPH="urn:behig:model"
+          METRICS_GRAPH="urn:behig:metrics"
+
+          echo "Using IFC file: $IFC_FILE"
+
+          cd IFCtoRDF
+          java -jar target/ifctordf-0.5-SNAPSHOT-shaded.jar "../$IFC_FILE" "../artifacts/ifc_model_$DATE.ttl"
+
+          echo "Clearing old model graph: $MODEL_GRAPH"
+          curl -sS -X POST \
+            -H "Content-Type: application/sparql-update" \
+            --data "CLEAR GRAPH <$MODEL_GRAPH>" \
+            http://localhost:7200/repositories/ifc4x3_ADD2/statements
+
+          echo "Clearing old metrics graph: $METRICS_GRAPH"
+          curl -sS -X POST \
+            -H "Content-Type: application/sparql-update" \
+            --data "CLEAR GRAPH <$METRICS_GRAPH>" \
+            http://localhost:7200/repositories/ifc4x3_ADD2/statements
+
+          echo "Importing new model graph into: $MODEL_GRAPH"
+          curl -sS -X POST \
+            -H "Content-Type: text/turtle" \
+            --data-binary @../artifacts/ifc_model_$DATE.ttl \
+            "http://localhost:7200/repositories/ifc4x3_ADD2/rdf-graphs/service?graph=$MODEL_GRAPH"
+
+      - name: Debug imported ramp URIs
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          curl -sS -X POST \
+            -H "Accept: application/sparql-results+json" \
+            --data-urlencode 'query=
+            PREFIX ifc: <http://standards.buildingsmart.org/IFC/DEV/IFC4/ADD2_TC1/OWL#>
+            SELECT ?ramp WHERE {
+              GRAPH <urn:behig:model> {
+                ?ramp a ifc:IfcRamp .
+              }
+            }' \
+            http://localhost:7200/repositories/ifc4x3_ADD2
 
       - name: Compute metrics + run rule evaluation + write report
         shell: bash
@@ -71,38 +125,13 @@ jobs:
 
           if [ -f bzt001_report.json ]; then
             cp bzt001_report.json "../reports/bzt001_report_$DATE.json"
+          else
+            echo "::warning::bzt001_report.json was not created"
           fi
+
           if [ -f missing_selector_report.json ]; then
             cp missing_selector_report.json "../reports/missing_selector_report_$DATE.json"
           fi
-
-      - name: Build IFCtoRDF Java project (skip tests)
-        run: |
-          cd IFCtoRDF
-          mvn -v
-          mvn clean package -DskipTests
-
-      - name: Convert IFC to RDF (ABox) and import into GraphDB
-        shell: bash
-        run: |
-          set -euo pipefail
-          DATE=$(date +%Y%m%d_%H%M%S)
-          IFC_FILE="${{ steps.pick_ifc.outputs.ifc_file }}"
-
-          echo "Using IFC file: $IFC_FILE"
-
-          cd IFCtoRDF
-          java -jar target/ifctordf-0.5-SNAPSHOT-shaded.jar "../$IFC_FILE" "../artifacts/ifc_model_$DATE.ttl"
-
-          echo "Clearing old model graph..."
-          curl -sS -X POST -H "Content-Type: application/sparql-update" \
-            --data 'CLEAR GRAPH <urn:behig:ifc:model>' \
-            http://localhost:7200/repositories/ifc4x3_ADD2/statements
-
-          echo "Importing new model graph..."
-          curl -sS -X POST -H "Content-Type: text/turtle" \
-            --data-binary @../artifacts/ifc_model_$DATE.ttl \
-            "http://localhost:7200/repositories/ifc4x3_ADD2/rdf-graphs/service?graph=urn:behig:ifc:model"
 
       - name: Upload reports as artifacts
         uses: actions/upload-artifact@v4
@@ -111,4 +140,4 @@ jobs:
           path: |
             reports/*.json
             artifacts/*.ttl
-
+          if-no-files-found: warn
