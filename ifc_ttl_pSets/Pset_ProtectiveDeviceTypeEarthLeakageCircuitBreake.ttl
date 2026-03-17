@@ -1,7 +1,0 @@
-@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeEarthLeakageCircuitBreake> a bsdd:Class ;
-    rdfs:label "Property Set: Protective Device Type Earth Leakage Circuit Breaker"@en ;
-    bsdd:definition "An earth failure device acts to protect people and equipment from the effects of current leakage."@en .
-

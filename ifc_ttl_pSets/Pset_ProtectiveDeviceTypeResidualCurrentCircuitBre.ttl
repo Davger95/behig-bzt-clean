@@ -1,7 +1,0 @@
-@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_ProtectiveDeviceTypeResidualCurrentCircuitBre> a bsdd:Class ;
-    rdfs:label "Property Set: Protective Device Type Residual Current Circuit Breaker"@en ;
-    bsdd:definition "A residual current circuit breaker opens, closes or isolates a circuit and has short circuit and overload protection."@en .
-

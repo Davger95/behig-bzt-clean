@@ -1,7 +1,0 @@
-@prefix bsdd: <https://identifier.buildingsmart.org/def/bsdd/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-
-<https://identifier.buildingsmart.org/uri/buildingsmart/ifc/4.3/class/Pset_AudioVisualApplianceTypeRailwayCommunicationT> a bsdd:Class ;
-    rdfs:label "Property Set: Audio Visual Appliance Type Railway Communication Terminal"@en ;
-    bsdd:definition "Properties used for railway communication terminals."@en .
-
