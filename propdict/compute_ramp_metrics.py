@@ -731,6 +731,8 @@ def main(ifc_path: str):
     ramps = ifc.by_type("IfcRamp")
     print(f"Found {len(ramps)} IfcRamp elements")
 
+    ramp_metrics_rows = []
+
     for ramp in ramps:
         global_id = ramp.GlobalId
         print(f"Processing IfcRamp GlobalId={global_id}")
@@ -771,6 +773,29 @@ def main(ifc_path: str):
         insert_metrics(ramp_uri, slope=slope, coverage=coverage)
         print("  Metrics inserted")
 
+        limit = 0.12 if coverage.is_covered_effective else 0.10
+        status = "FAIL" if slope.slope_written_ratio > limit else "PASS"
+
+        ramp_metrics_rows.append({
+            "global_id": global_id,
+            "ramp_uri": ramp_uri,
+            "slope_global_ratio": slope.slope_global_ratio,
+            "slope_local_p95_ratio": slope.slope_p95_local_ratio,
+            "slope_written_ratio": slope.slope_written_ratio,
+            "slope_is_constant": slope.slope_is_constant,
+            "slope_method": slope.slope_method,
+            "walking_direction_source": slope.walking_direction_source,
+            "coverage_ratio": coverage.coverage_ratio,
+            "isCovered_geometry": coverage.is_covered_geometry,
+            "isCovered_effective": coverage.is_covered_effective,
+            "clear_height_min_m": coverage.clear_height_min_m,
+            "clear_height_median_m": coverage.clear_height_median_m,
+            "coverage_candidate_triangles": coverage.candidate_object_count,
+            "coverage_sample_count": coverage.sample_count,
+            "bzt001_limit": limit,
+            "bzt001_status": status
+        })
+
     # Validate AFTER all metrics were inserted
     violations = validate_bzt001_slope()
 
@@ -779,6 +804,12 @@ def main(ifc_path: str):
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump({"violations": violations}, f, indent=2)
 
+    metrics_out_path = "ramp_metrics_report.json"
+    with open(metrics_out_path, "w", encoding="utf-8") as f:
+        json.dump({"ramps": ramp_metrics_rows}, f, indent=2)
+
+    print(f"Wrote metrics report: {metrics_out_path}")
+    
     if violations:
         print(f"BZT_001: FAIL ({len(violations)} ramp(s) violated). Report: {out_path}")
         for v in violations:
