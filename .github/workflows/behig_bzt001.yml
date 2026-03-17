@@ -1,5 +1,4 @@
 name: BehiG BZT_001 Ramp Slope Validation
-
 on:
   push:
     paths:
@@ -10,11 +9,13 @@ on:
         description: "Optional: IFC path relative to repo (leave empty = auto-pick first in incoming_ifc/)"
         required: false
         default: ""
+env:
+  GRAPHDB_QUERY: http://localhost:7200/repositories/ifc4x3_ADD2
+  GRAPHDB_UPDATE: http://localhost:7200/repositories/ifc4x3_ADD2/statements
 
 jobs:
   validate:
     runs-on: self-hosted
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -32,11 +33,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-
           echo "Incoming IFC files:"
           ls -lah incoming_ifc || true
           find incoming_ifc -maxdepth 1 -type f -name "*.ifc" -print || true
-
           if [ -n "${{ github.event.inputs.ifc_path }}" ]; then
             IFC_FILE="${{ github.event.inputs.ifc_path }}"
             if [ ! -f "$IFC_FILE" ]; then
@@ -50,7 +49,6 @@ jobs:
               exit 1
             fi
           fi
-
           echo "Using IFC file: $IFC_FILE"
           echo "ifc_file=$IFC_FILE" >> "$GITHUB_OUTPUT"
 
@@ -75,45 +73,39 @@ jobs:
           IFC_FILE="${{ steps.pick_ifc.outputs.ifc_file }}"
           MODEL_GRAPH="urn:behig:model"
           METRICS_GRAPH="urn:behig:metrics"
-
           echo "Using IFC file: $IFC_FILE"
-
           cd IFCtoRDF
           java -jar target/ifctordf-0.5-SNAPSHOT-shaded.jar "../$IFC_FILE" "../artifacts/ifc_model_$DATE.ttl"
-
           echo "Clearing old model graph: $MODEL_GRAPH"
           curl -sS -X POST \
-            -H "Content-Type: application/sparql-update" \
-            --data "CLEAR GRAPH <$MODEL_GRAPH>" \
-            http://localhost:7200/repositories/ifc4x3_ADD2/statements
-
+          -H "Content-Type: application/sparql-update" \
+          --data "CLEAR GRAPH <$MODEL_GRAPH>" \
+          "$GRAPHDB_UPDATE"
           echo "Clearing old metrics graph: $METRICS_GRAPH"
           curl -sS -X POST \
-            -H "Content-Type: application/sparql-update" \
-            --data "CLEAR GRAPH <$METRICS_GRAPH>" \
-            http://localhost:7200/repositories/ifc4x3_ADD2/statements
-
+          -H "Content-Type: application/sparql-update" \
+          --data "CLEAR GRAPH <$METRICS_GRAPH>" \
+          "$GRAPHDB_UPDATE"
           echo "Importing new model graph into: $MODEL_GRAPH"
           curl -sS -X POST \
-            -H "Content-Type: text/turtle" \
-            --data-binary @../artifacts/ifc_model_$DATE.ttl \
-            "http://localhost:7200/repositories/ifc4x3_ADD2/rdf-graphs/service?graph=$MODEL_GRAPH"
+          -H "Content-Type: text/turtle" \
+          --data-binary @../artifacts/ifc_model_$DATE.ttl \
+          "$GRAPHDB_QUERY/rdf-graphs/service?graph=$MODEL_GRAPH"
 
       - name: Debug imported ramp URIs
         shell: bash
         run: |
           set -euo pipefail
-
           curl -sS -X POST \
-            -H "Accept: application/sparql-results+json" \
-            --data-urlencode 'query=
-            PREFIX ifc: <http://standards.buildingsmart.org/IFC/DEV/IFC4/ADD2_TC1/OWL#>
-            SELECT ?ramp WHERE {
-              GRAPH <urn:behig:model> {
-                ?ramp a ifc:IfcRamp .
-              }
-            }' \
-            http://localhost:7200/repositories/ifc4x3_ADD2
+          -H "Accept: application/sparql-results+json" \
+          --data-urlencode 'query=
+          PREFIX ifc: <http://standards.buildingsmart.org/IFC/DEV/IFC4/ADD2_TC1/OWL#>
+          SELECT ?ramp WHERE {
+            GRAPH <urn:behig:model> {
+              ?ramp a ifc:IfcRamp .
+            }
+          }' \
+          "$GRAPHDB_QUERY"
 
       - name: Compute metrics + run rule evaluation + write report
         shell: bash
@@ -121,20 +113,16 @@ jobs:
           set -euo pipefail
           DATE=$(date +%Y%m%d_%H%M%S)
           IFC_FILE="${{ steps.pick_ifc.outputs.ifc_file }}"
-
           rm -f propdict/bzt001_report.json || true
           rm -f propdict/ramp_metrics_report.json || true
           rm -f reports/*.json || true
-          
           cd propdict
           python3 compute_ramp_metrics.py "../$IFC_FILE"
-
           if [ -f bzt001_report.json ]; then
             cp bzt001_report.json "../reports/bzt001_report_$DATE.json"
           else
             echo "::warning::bzt001_report.json was not created"
           fi
-
           if [ -f ramp_metrics_report.json ]; then
             cp ramp_metrics_report.json "../reports/ramp_metrics_report_$DATE.json"
           else
